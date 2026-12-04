@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 1.4 - Conceitos essenciais: shell, comandos, pipes, JSON | CLI-x</title>
+    <title>Módulo 1.4 - Conceitos essenciais: shell, comandos, pipes, JSON | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -70,35 +70,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -108,11 +80,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10">
@@ -131,7 +103,7 @@
                         <span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span>
                     </a>
                     <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors">
-                        <span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span>
+                        <span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span>
                     </a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -146,25 +118,25 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-emerald-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-emerald-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-emerald-400 transition-colors">Trilha 1</a>
             <span>/</span>
-            <span class="text-emerald-400">MêÂ³dulo 1.4</span>
+            <span class="text-emerald-400">Módulo 1.4</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-emerald-900/30 to-transparent rounded-2xl p-8 mb-12 border border-emerald-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 1.4</span>
-                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">PrêÂ¡tico</span>
+                <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 1.4</span>
+                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Prático</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Conceitos essenciais: shell, comandos, pipes, JSON</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Domine os fundamentos prêÂ¡ticos que todo usuêÂ¡rio de CLI precisa: anatomia de comandos, pipes e redirecionamento, processamento de JSON, navegaêÂ§êÂ£o de arquivos, busca/filtragem e variêÂ¡veis de ambiente.</p>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Domine os fundamentos práticos que todo usuário de CLI precisa: anatomia de comandos, pipes e redirecionamento, processamento de JSON, navegação de arquivos, busca/filtragem e variáveis de ambiente.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">30</span>
@@ -172,10 +144,10 @@
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">Iniciante</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-emerald-400 font-bold">PrêÂ¡tico</span>
+                    <span class="text-emerald-400 font-bold">Prático</span>
                     <span class="text-neutral-400 text-sm">Tipo</span>
                 </div>
             </div>
@@ -188,8 +160,8 @@
                     <span class="text-emerald-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ Anatomia de um comando</h2>
-                    <p class="text-neutral-300 leading-relaxed">Todo comando no terminal segue uma <span class="text-emerald-400 font-semibold">estrutura consistente</span>. Entender essa anatomia êÂ© como aprender a gramêÂ¡tica de uma lêÂ­ngua ê¢â¬â uma vez que vocêÂª domina a estrutura, qualquer comando novo se torna intuitivo.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📝 Anatomia de um comando</h2>
+                    <p class="text-neutral-300 leading-relaxed">Todo comando no terminal segue uma <span class="text-emerald-400 font-semibold">estrutura consistente</span>. Entender essa anatomia é como aprender a gramática de uma língua — uma vez que você domina a estrutura, qualquer comando novo se torna intuitivo.</p>
                 </div>
             </div>
 
@@ -212,7 +184,7 @@
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-3 text-center border border-dark-600">
                             <p class="text-sky-400 font-bold text-sm">Subcomando</p>
-                            <p class="text-neutral-400 text-xs">A aêÂ§êÂ£o</p>
+                            <p class="text-neutral-400 text-xs">A ação</p>
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-3 text-center border border-dark-600">
                             <p class="text-primary font-bold text-sm">Flags</p>
@@ -225,12 +197,12 @@
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Flags curtas usam um traêÂ§o (<code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">-v</code>) e podem ser combinadas (<code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">-la</code> = <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">-l -a</code>). Flags longas usam dois traêÂ§os (<code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">--verbose</code>) e sêÂ£o mais legêÂ­veis. Use <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">--help</code> em qualquer comando para ver as opêÂ§êÂµes disponêÂ­veis, e <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">man comando</code> para a documentaêÂ§êÂ£o completa.</p>
+                <p class="text-neutral-300 leading-relaxed">Flags curtas usam um traço (<code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">-v</code>) e podem ser combinadas (<code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">-la</code> = <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">-l -a</code>). Flags longas usam dois traços (<code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">--verbose</code>) e são mais legíveis. Use <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">--help</code> em qualquer comando para ver as opções disponíveis, e <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">man comando</code> para a documentação completa.</p>
 
-                <!-- Dica PrêÂ¡tica -->
+                <!-- Dica Prática -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Quando encontrar um comando desconhecido, use <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">tldr comando</code> (instale via <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">npm install -g tldr</code>) para ver exemplos prêÂ¡ticos resumidos. êâ° muito mais rêÂ¡pido que ler a man page completa e suficiente para 90% dos casos.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Quando encontrar um comando desconhecido, use <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">tldr comando</code> (instale via <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">npm install -g tldr</code>) para ver exemplos práticos resumidos. É muito mais rápido que ler a man page completa e suficiente para 90% dos casos.</p>
                 </div>
             </div>
         </section>
@@ -242,8 +214,8 @@
                     <span class="text-emerald-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ Pipes e redirecionamento</h2>
-                    <p class="text-neutral-300 leading-relaxed">Pipes e redirecionamento sêÂ£o o <span class="text-emerald-400 font-semibold">superpoder da CLI</span>. Eles permitem conectar programas simples em pipelines complexas e controlar para onde vai a saêÂ­da de cada comando.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔗 Pipes e redirecionamento</h2>
+                    <p class="text-neutral-300 leading-relaxed">Pipes e redirecionamento são o <span class="text-emerald-400 font-semibold">superpoder da CLI</span>. Eles permitem conectar programas simples em pipelines complexas e controlar para onde vai a saída de cada comando.</p>
                 </div>
             </div>
 
@@ -257,7 +229,7 @@
                                 <code class="text-emerald-400 font-bold text-lg">|</code>
                                 <span class="text-neutral-200 font-semibold">Pipe</span>
                             </div>
-                            <p class="text-neutral-400 text-sm">Conecta a saêÂ­da (stdout) de um comando êÂ  entrada (stdin) do prêÂ³ximo.</p>
+                            <p class="text-neutral-400 text-sm">Conecta a saída (stdout) de um comando à entrada (stdin) do próximo.</p>
                             <p class="text-emerald-400 font-mono text-sm mt-2">ls -la | grep ".js" | wc -l</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
@@ -265,7 +237,7 @@
                                 <code class="text-emerald-400 font-bold text-lg">></code>
                                 <span class="text-neutral-200 font-semibold">Redireciona (sobrescreve)</span>
                             </div>
-                            <p class="text-neutral-400 text-sm">Envia a saêÂ­da para um arquivo, substituindo o conteêÂºdo existente.</p>
+                            <p class="text-neutral-400 text-sm">Envia a saída para um arquivo, substituindo o conteúdo existente.</p>
                             <p class="text-emerald-400 font-mono text-sm mt-2">echo "hello" > arquivo.txt</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
@@ -273,7 +245,7 @@
                                 <code class="text-emerald-400 font-bold text-lg">>></code>
                                 <span class="text-neutral-200 font-semibold">Redireciona (append)</span>
                             </div>
-                            <p class="text-neutral-400 text-sm">Adiciona a saêÂ­da ao final de um arquivo, sem substituir.</p>
+                            <p class="text-neutral-400 text-sm">Adiciona a saída ao final de um arquivo, sem substituir.</p>
                             <p class="text-emerald-400 font-mono text-sm mt-2">echo "nova linha" >> log.txt</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
@@ -281,7 +253,7 @@
                                 <code class="text-emerald-400 font-bold text-lg">2>&1</code>
                                 <span class="text-neutral-200 font-semibold">Stderr para stdout</span>
                             </div>
-                            <p class="text-neutral-400 text-sm">Redireciona mensagens de erro para a mesma saêÂ­da do stdout. êÅ¡til para capturar tudo em logs.</p>
+                            <p class="text-neutral-400 text-sm">Redireciona mensagens de erro para a mesma saída do stdout. Útil para capturar tudo em logs.</p>
                             <p class="text-emerald-400 font-mono text-sm mt-2">npm build 2>&1 | tee build.log</p>
                         </div>
                     </div>
@@ -296,23 +268,23 @@
                     <span class="text-emerald-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÅ  JSON no terminal</h2>
-                    <p class="text-neutral-300 leading-relaxed">JSON êÂ© o formato que conecta humanos, APIs e agentes de IA. Dominar ferramentas de <span class="text-emerald-400 font-semibold">processamento de JSON no terminal</span> êÂ© uma das habilidades mais valiosas na era dos agentes.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📊 JSON no terminal</h2>
+                    <p class="text-neutral-300 leading-relaxed">JSON é o formato que conecta humanos, APIs e agentes de IA. Dominar ferramentas de <span class="text-emerald-400 font-semibold">processamento de JSON no terminal</span> é uma das habilidades mais valiosas na era dos agentes.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <!-- Conceito Principal -->
                 <div class="bg-gradient-to-r from-emerald-900/30 to-transparent border border-emerald-500/30 rounded-xl p-6">
-                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">jq ê¢â¬â O "sed para JSON"</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4"><code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">jq</code> êÂ© a ferramenta essencial para filtrar, transformar e extrair dados de JSON no terminal:</p>
+                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">jq — O "sed para JSON"</h3>
+                    <p class="text-neutral-200 leading-relaxed mb-4"><code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">jq</code> é a ferramenta essencial para filtrar, transformar e extrair dados de JSON no terminal:</p>
                     <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 font-mono text-sm space-y-3">
                         <div>
-                            <p class="text-neutral-500"># Extrair nomes de todos os usuêÂ¡rios</p>
+                            <p class="text-neutral-500"># Extrair nomes de todos os usuários</p>
                             <p class="text-emerald-400">cat dados.json | jq '.users[].name'</p>
                         </div>
                         <div>
-                            <p class="text-neutral-500"># Filtrar usuêÂ¡rios com mais de 30 anos</p>
+                            <p class="text-neutral-500"># Filtrar usuários com mais de 30 anos</p>
                             <p class="text-emerald-400">cat dados.json | jq '.users[] | select(.age > 30)'</p>
                         </div>
                         <div>
@@ -328,27 +300,27 @@
 
                 <!-- Dados -->
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Ferramentas JSON</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Ferramentas JSON</h3>
                     <div class="space-y-3">
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">jq</span> ê¢â¬â Processador de JSON via CLI. Filtra, transforma, formata. Essencial e onipresente.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">jq</span> — Processador de JSON via CLI. Filtra, transforma, formata. Essencial e onipresente.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">fx</span> ê¢â¬â Visualizador interativo de JSON. Navegue pela estrutura com o teclado e aplique filtros em tempo real.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">fx</span> — Visualizador interativo de JSON. Navegue pela estrutura com o teclado e aplique filtros em tempo real.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">jless</span> ê¢â¬â Pager para JSON, como o less êÂ© para texto. Ideal para explorar JSONs grandes.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">jless</span> — Pager para JSON, como o less é para texto. Ideal para explorar JSONs grandes.</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Dica PrêÂ¡tica -->
+                <!-- Dica Prática -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Agentes de IA operam com JSON internamente ê¢â¬â dominar <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">jq</code> êÂ© essencial para inspecionar, debugar e validar o que agentes estêÂ£o fazendo. Quando um agente retorna dados estruturados, <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">jq</code> permite que vocêÂª verifique rapidamente se o resultado estêÂ¡ correto.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Agentes de IA operam com JSON internamente — dominar <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">jq</code> é essencial para inspecionar, debugar e validar o que agentes estão fazendo. Quando um agente retorna dados estruturados, <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">jq</code> permite que você verifique rapidamente se o resultado está correto.</p>
                 </div>
             </div>
         </section>
@@ -360,46 +332,46 @@
                     <span class="text-emerald-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ NavegaêÂ§êÂ£o e manipulaêÂ§êÂ£o de arquivos</h2>
-                    <p class="text-neutral-300 leading-relaxed">Navegar e manipular arquivos pelo terminal êÂ© mais rêÂ¡pido que qualquer file manager grêÂ¡fico ê¢â¬â especialmente quando combinado com ferramentas modernas que <span class="text-emerald-400 font-semibold">substituem os utilitêÂ¡rios clêÂ¡ssicos</span> por versêÂµes mais rêÂ¡pidas e informativas.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📁 Navegação e manipulação de arquivos</h2>
+                    <p class="text-neutral-300 leading-relaxed">Navegar e manipular arquivos pelo terminal é mais rápido que qualquer file manager gráfico — especialmente quando combinado com ferramentas modernas que <span class="text-emerald-400 font-semibold">substituem os utilitários clássicos</span> por versões mais rápidas e informativas.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <!-- Dados -->
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Comandos Essenciais</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Comandos Essenciais</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
                             <code class="text-sky-400 font-bold">ls / eza</code>
-                            <p class="text-neutral-400 text-xs mt-1">Listar arquivos. eza êÂ© o substituto moderno com êÂ­cones e cores.</p>
+                            <p class="text-neutral-400 text-xs mt-1">Listar arquivos. eza é o substituto moderno com ícones e cores.</p>
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
                             <code class="text-sky-400 font-bold">cd / z</code>
-                            <p class="text-neutral-400 text-xs mt-1">Navegar entre diretêÂ³rios. z (zoxide) aprende seus caminhos frequentes.</p>
+                            <p class="text-neutral-400 text-xs mt-1">Navegar entre diretórios. z (zoxide) aprende seus caminhos frequentes.</p>
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
                             <code class="text-sky-400 font-bold">mkdir / cp / mv / rm</code>
-                            <p class="text-neutral-400 text-xs mt-1">Criar diretêÂ³rios, copiar, mover e remover arquivos.</p>
+                            <p class="text-neutral-400 text-xs mt-1">Criar diretórios, copiar, mover e remover arquivos.</p>
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
                             <code class="text-sky-400 font-bold">find / fd</code>
-                            <p class="text-neutral-400 text-xs mt-1">Buscar arquivos. fd êÂ© mais rêÂ¡pido e com sintaxe mais simples.</p>
+                            <p class="text-neutral-400 text-xs mt-1">Buscar arquivos. fd é mais rápido e com sintaxe mais simples.</p>
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
                             <code class="text-sky-400 font-bold">tree</code>
-                            <p class="text-neutral-400 text-xs mt-1">Visualizar estrutura de diretêÂ³rios em êÂ¡rvore.</p>
+                            <p class="text-neutral-400 text-xs mt-1">Visualizar estrutura de diretórios em árvore.</p>
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
                             <code class="text-sky-400 font-bold">pwd</code>
-                            <p class="text-neutral-400 text-xs mt-1">Mostrar o diretêÂ³rio atual (print working directory).</p>
+                            <p class="text-neutral-400 text-xs mt-1">Mostrar o diretório atual (print working directory).</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Dica -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
                     <p class="text-neutral-200 leading-relaxed">Use <strong class="text-primary">aliases</strong> para comandos frequentes. Adicione ao seu <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">.zshrc</code>: <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">alias ll='eza -la --git'</code>, <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">alias ..='cd ..'</code>. Cada segundo economizado por comando se multiplica ao longo do dia.</p>
                 </div>
             </div>
@@ -412,8 +384,8 @@
                     <span class="text-emerald-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ Busca e filtragem</h2>
-                    <p class="text-neutral-300 leading-relaxed">Encontrar informaêÂ§êÂ£o rapidamente êÂ© talvez a habilidade mais prêÂ¡tica no terminal. As ferramentas modernas de busca sêÂ£o <span class="text-emerald-400 font-semibold">ordens de magnitude mais rêÂ¡pidas</span> que seus equivalentes grêÂ¡ficos.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔍 Busca e filtragem</h2>
+                    <p class="text-neutral-300 leading-relaxed">Encontrar informação rapidamente é talvez a habilidade mais prática no terminal. As ferramentas modernas de busca são <span class="text-emerald-400 font-semibold">ordens de magnitude mais rápidas</span> que seus equivalentes gráficos.</p>
                 </div>
             </div>
 
@@ -424,17 +396,17 @@
                     <div class="space-y-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold">grep / ripgrep (rg)</p>
-                            <p class="text-neutral-400 text-sm mt-1">Busca por padrêÂ£o dentro de arquivos. Ripgrep êÂ© o substituto moderno: respeita .gitignore, busca recursiva por padrêÂ£o, e êÂ© 10-100x mais rêÂ¡pido que grep em projetos grandes.</p>
+                            <p class="text-neutral-400 text-sm mt-1">Busca por padrão dentro de arquivos. Ripgrep é o substituto moderno: respeita .gitignore, busca recursiva por padrão, e é 10-100x mais rápido que grep em projetos grandes.</p>
                             <p class="text-emerald-400 font-mono text-sm mt-2">rg "TODO" --type js</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold">awk e sed</p>
-                            <p class="text-neutral-400 text-sm mt-1">Processamento de texto avanêÂ§ado. awk para extrair colunas e computar dados; sed para substituiêÂ§êÂµes em massa. Poderosos mas com curva de aprendizado.</p>
+                            <p class="text-neutral-400 text-sm mt-1">Processamento de texto avançado. awk para extrair colunas e computar dados; sed para substituições em massa. Poderosos mas com curva de aprendizado.</p>
                             <p class="text-emerald-400 font-mono text-sm mt-2">awk '{print $1, $3}' dados.txt</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
-                            <p class="text-emerald-400 font-bold">fzf ê¢â¬â Busca fuzzy interativa</p>
-                            <p class="text-neutral-400 text-sm mt-1">Game changer para produtividade. Busca fuzzy em qualquer lista: arquivos, histêÂ³rico de comandos, branches git, processos. Integra-se com qualquer comando.</p>
+                            <p class="text-emerald-400 font-bold">fzf — Busca fuzzy interativa</p>
+                            <p class="text-neutral-400 text-sm mt-1">Game changer para produtividade. Busca fuzzy em qualquer lista: arquivos, histórico de comandos, branches git, processos. Integra-se com qualquer comando.</p>
                             <p class="text-emerald-400 font-mono text-sm mt-2">vim $(fzf)  # Abre arquivo buscado no vim</p>
                         </div>
                     </div>
@@ -442,8 +414,8 @@
 
                 <!-- Dados -->
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Velocidade Comparativa</h3>
-                    <p class="text-neutral-200 leading-relaxed">Em um projeto com 100.000 arquivos, ripgrep (rg) encontra resultados em <span class="text-emerald-400 font-semibold">milissegundos</span> enquanto grep tradicional pode levar segundos. Para agentes que executam dezenas de buscas por sessêÂ£o, essa diferenêÂ§a êÂ© transformadora.</p>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Velocidade Comparativa</h3>
+                    <p class="text-neutral-200 leading-relaxed">Em um projeto com 100.000 arquivos, ripgrep (rg) encontra resultados em <span class="text-emerald-400 font-semibold">milissegundos</span> enquanto grep tradicional pode levar segundos. Para agentes que executam dezenas de buscas por sessão, essa diferença é transformadora.</p>
                 </div>
             </div>
         </section>
@@ -455,8 +427,8 @@
                     <span class="text-emerald-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê¢Å¡â¢ê¯Â¸Â VariêÂ¡veis e ambiente</h2>
-                    <p class="text-neutral-300 leading-relaxed">VariêÂ¡veis de ambiente sêÂ£o o mecanismo que o sistema operacional usa para <span class="text-emerald-400 font-semibold">configurar o comportamento de programas</span> ê¢â¬â incluindo agentes de IA. Entender como elas funcionam êÂ© fundamental para configurar qualquer ferramenta CLI.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">⚙️ Variáveis e ambiente</h2>
+                    <p class="text-neutral-300 leading-relaxed">Variáveis de ambiente são o mecanismo que o sistema operacional usa para <span class="text-emerald-400 font-semibold">configurar o comportamento de programas</span> — incluindo agentes de IA. Entender como elas funcionam é fundamental para configurar qualquer ferramenta CLI.</p>
                 </div>
             </div>
 
@@ -467,30 +439,30 @@
                     <div class="space-y-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold">PATH</p>
-                            <p class="text-neutral-400 text-sm mt-1">A variêÂ¡vel mais importante: lista de diretêÂ³rios onde o shell procura executêÂ¡veis. Quando vocêÂª digita <code class="text-emerald-400">git</code>, o shell procura em cada diretêÂ³rio do PATH atêÂ© encontrar o binêÂ¡rio.</p>
+                            <p class="text-neutral-400 text-sm mt-1">A variável mais importante: lista de diretórios onde o shell procura executáveis. Quando você digita <code class="text-emerald-400">git</code>, o shell procura em cada diretório do PATH até encontrar o binário.</p>
                             <p class="text-emerald-400 font-mono text-sm mt-2">echo $PATH</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold">export e .env</p>
-                            <p class="text-neutral-400 text-sm mt-1"><code class="text-emerald-400">export CHAVE=valor</code> define uma variêÂ¡vel para a sessêÂ£o atual e processos filhos. Arquivos <code class="text-emerald-400">.env</code> armazenam variêÂ¡veis por projeto (API keys, configuraêÂ§êÂµes).</p>
+                            <p class="text-neutral-400 text-sm mt-1"><code class="text-emerald-400">export CHAVE=valor</code> define uma variável para a sessão atual e processos filhos. Arquivos <code class="text-emerald-400">.env</code> armazenam variáveis por projeto (API keys, configurações).</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold">.bashrc / .zshrc</p>
-                            <p class="text-neutral-400 text-sm mt-1">Arquivo de configuraêÂ§êÂ£o que roda toda vez que uma nova sessêÂ£o de shell inicia. Aliases, variêÂ¡veis, funêÂ§êÂµes customizadas ê¢â¬â tudo fica aqui para persistir entre sessêÂµes.</p>
+                            <p class="text-neutral-400 text-sm mt-1">Arquivo de configuração que roda toda vez que uma nova sessão de shell inicia. Aliases, variáveis, funções customizadas — tudo fica aqui para persistir entre sessões.</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Dica PrêÂ¡tica -->
+                <!-- Dica Prática -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Use <strong class="text-primary">direnv</strong> para gerenciar variêÂ¡veis de ambiente por diretêÂ³rio. Quando vocêÂª entra em uma pasta de projeto, direnv carrega automaticamente as variêÂ¡veis do <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">.envrc</code> local. Muito êÂºtil com agentes: cada projeto pode ter sua API key, modelo preferido e configuraêÂ§êÂµes especêÂ­ficas carregadas automaticamente.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Use <strong class="text-primary">direnv</strong> para gerenciar variáveis de ambiente por diretório. Quando você entra em uma pasta de projeto, direnv carrega automaticamente as variáveis do <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">.envrc</code> local. Muito útil com agentes: cada projeto pode ter sua API key, modelo preferido e configurações específicas carregadas automaticamente.</p>
                 </div>
 
                 <!-- Alert Box -->
                 <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">ê¢Å¡Â ê¯Â¸Â Alerta de SeguranêÂ§a</h3>
-                    <p class="text-neutral-200 leading-relaxed">Nunca commite arquivos <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">.env</code> no Git ê¢â¬â eles contêÂªm API keys e segredos. Adicione <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">.env</code> ao seu <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">.gitignore</code> imediatamente. Use <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">.env.example</code> com valores fictêÂ­cios para documentar as variêÂ¡veis necessêÂ¡rias.</p>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">⚠️ Alerta de Segurança</h3>
+                    <p class="text-neutral-200 leading-relaxed">Nunca commite arquivos <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">.env</code> no Git — eles contêm API keys e segredos. Adicione <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">.env</code> ao seu <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">.gitignore</code> imediatamente. Use <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">.env.example</code> com valores fictícios para documentar as variáveis necessárias.</p>
                 </div>
             </div>
         </section>
@@ -501,41 +473,41 @@
                 <h2 class="text-2xl font-bold text-white mb-6">Resumo Final</h2>
                 <div class="space-y-3 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
                         <span class="text-neutral-200">Todo comando segue: comando [subcomando] [flags] [argumentos]</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Pipes (|) e redirecionamento (>, >>) sêÂ£o o superpoder de composiêÂ§êÂ£o da CLI</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Pipes (|) e redirecionamento (>, >>) são o superpoder de composição da CLI</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">jq êÂ© essencial para processar JSON ê¢â¬â a lêÂ­ngua franca dos agentes</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">jq é essencial para processar JSON — a língua franca dos agentes</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Ferramentas modernas (eza, fd, rg, fzf, zoxide) substituem utilitêÂ¡rios clêÂ¡ssicos</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Ferramentas modernas (eza, fd, rg, fzf, zoxide) substituem utilitários clássicos</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">fzf êÂ© um game changer para busca fuzzy interativa em qualquer contexto</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">fzf é um game changer para busca fuzzy interativa em qualquer contexto</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">direnv gerencia variêÂ¡veis de ambiente por projeto ê¢â¬â ideal para agentes</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">direnv gerencia variáveis de ambiente por projeto — ideal para agentes</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-emerald-400 font-semibold">PrêÂ³ximo mêÂ³dulo:</span> Com os fundamentos dominados, vamos colocar a mêÂ£o na massa: instalar seu primeiro agente, conversar com IA no terminal, e entender seguranêÂ§a bêÂ¡sica.</p>
+                    <p class="text-neutral-300"><span class="text-emerald-400 font-semibold">Próximo módulo:</span> Com os fundamentos dominados, vamos colocar a mão na massa: instalar seu primeiro agente, conversar com IA no terminal, e entender segurança básica.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â Voltar para Trilha
+                        ← Voltar para Trilha
                     </a>
                     <a href="modulo-1-5.html" class="flex-1 text-center px-6 py-3 bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/30 rounded-xl text-emerald-400 font-semibold transition-colors">
-                        PrêÂ³ximo MêÂ³dulo ê¢â â
+                        Próximo Módulo →
                     </a>
                 </div>
             </div>

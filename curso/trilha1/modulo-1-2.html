@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 1.2 - A evoluêÂ§êÂ£o: de shell a interface de agentes | CLI-x</title>
+    <title>Módulo 1.2 - A evolução: de shell a interface de agentes | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -70,35 +70,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -108,11 +80,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10">
@@ -131,7 +103,7 @@
                         <span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span>
                     </a>
                     <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors">
-                        <span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span>
+                        <span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span>
                     </a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -146,25 +118,25 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-emerald-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-emerald-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-emerald-400 transition-colors">Trilha 1</a>
             <span>/</span>
-            <span class="text-emerald-400">MêÂ³dulo 1.2</span>
+            <span class="text-emerald-400">Módulo 1.2</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-emerald-900/30 to-transparent rounded-2xl p-8 mb-12 border border-emerald-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 1.2</span>
+                <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 1.2</span>
                 <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Teoria</span>
             </div>
-            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">A evoluêÂ§êÂ£o: de shell a interface de agentes</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Explore como o shell evoluiu de um simples interpretador de comandos para a interface principal de agentes inteligentes ê¢â¬â passando por pipes, composiêÂ§êÂ£o, entrada/saêÂ­da estruturada e memêÂ³ria contextual.</p>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">A evolução: de shell a interface de agentes</h1>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Explore como o shell evoluiu de um simples interpretador de comandos para a interface principal de agentes inteligentes — passando por pipes, composição, entrada/saída estruturada e memória contextual.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">30</span>
@@ -172,7 +144,7 @@
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">Iniciante</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">Teoria</span>
@@ -188,8 +160,8 @@
                     <span class="text-emerald-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ÂÅ¡ O que êÂ© um shell</h2>
-                    <p class="text-neutral-300 leading-relaxed">O shell êÂ© o programa que <span class="text-emerald-400 font-semibold">interpreta os comandos que vocêÂª digita</span> e os traduz em instruêÂ§êÂµes para o sistema operacional. Ele êÂ© a camada entre vocêÂª (ou um agente) e o kernel do computador.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🐚 O que é um shell</h2>
+                    <p class="text-neutral-300 leading-relaxed">O shell é o programa que <span class="text-emerald-400 font-semibold">interpreta os comandos que você digita</span> e os traduz em instruções para o sistema operacional. Ele é a camada entre você (ou um agente) e o kernel do computador.</p>
                 </div>
             </div>
 
@@ -197,7 +169,7 @@
                 <!-- Conceito Principal -->
                 <div class="bg-gradient-to-r from-emerald-900/30 to-transparent border border-emerald-500/30 rounded-xl p-6">
                     <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Conceito Principal</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">Uma distinêÂ§êÂ£o fundamental que muita gente confunde: <strong class="text-emerald-400">shell ê¢â°Â  terminal</strong>.</p>
+                    <p class="text-neutral-200 leading-relaxed mb-4">Uma distinção fundamental que muita gente confunde: <strong class="text-emerald-400">shell ≠ terminal</strong>.</p>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold mb-2">Shell (Interpretador)</p>
@@ -205,30 +177,30 @@
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold mb-2">Terminal (Emulador)</p>
-                            <p class="text-neutral-400 text-sm">A janela onde vocêÂª vêÂª e digita texto. Exemplos: iTerm2, Warp, Windows Terminal, Alacritty. Ele apenas exibe input e output ê¢â¬â o shell faz o trabalho real.</p>
+                            <p class="text-neutral-400 text-sm">A janela onde você vê e digita texto. Exemplos: iTerm2, Warp, Windows Terminal, Alacritty. Ele apenas exibe input e output — o shell faz o trabalho real.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Dados -->
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Os Shells Mais Usados</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Os Shells Mais Usados</h3>
                     <div class="space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Bash</span> ê¢â¬â O mais comum em Linux. Default na maioria das distribuiêÂ§êÂµes e em muitos scripts de CI/CD.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Bash</span> — O mais comum em Linux. Default na maioria das distribuições e em muitos scripts de CI/CD.</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Zsh</span> ê¢â¬â Default no macOS desde Catalina. CompatêÂ­vel com Bash + extensêÂµes poderosas via Oh My Zsh.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Zsh</span> — Default no macOS desde Catalina. Compatível com Bash + extensões poderosas via Oh My Zsh.</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Fish</span> ê¢â¬â Shell moderno com auto-sugestêÂµes, syntax highlighting e configuraêÂ§êÂ£o amigêÂ¡vel out-of-the-box.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Fish</span> — Shell moderno com auto-sugestões, syntax highlighting e configuração amigável out-of-the-box.</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">PowerShell</span> ê¢â¬â Shell da Microsoft, cross-platform, orientado a objetos em vez de texto puro.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">PowerShell</span> — Shell da Microsoft, cross-platform, orientado a objetos em vez de texto puro.</span>
                         </div>
                     </div>
                 </div>
@@ -242,8 +214,8 @@
                     <span class="text-emerald-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ¡ Pipes e composiêÂ§êÂ£o ê¢â¬â A filosofia Unix</h2>
-                    <p class="text-neutral-300 leading-relaxed">A filosofia Unix, formulada nos anos 1970, define um princêÂ­pio que se tornou profêÂ©tico para a era dos agentes: <span class="text-emerald-400 font-semibold">faêÂ§a uma coisa bem feita e componha via pipes</span>. Cada programa êÂ© uma peêÂ§a especializada que se conecta a outras.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📡 Pipes e composição — A filosofia Unix</h2>
+                    <p class="text-neutral-300 leading-relaxed">A filosofia Unix, formulada nos anos 1970, define um princípio que se tornou profético para a era dos agentes: <span class="text-emerald-400 font-semibold">faça uma coisa bem feita e componha via pipes</span>. Cada programa é uma peça especializada que se conecta a outras.</p>
                 </div>
             </div>
 
@@ -251,20 +223,20 @@
                 <!-- Conceito Principal -->
                 <div class="bg-gradient-to-r from-emerald-900/30 to-transparent border border-emerald-500/30 rounded-xl p-6">
                     <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Conceito Principal</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">O pipe (<code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">|</code>) conecta a saêÂ­da de um programa êÂ  entrada do prêÂ³ximo, criando pipelines poderosos:</p>
+                    <p class="text-neutral-200 leading-relaxed mb-4">O pipe (<code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">|</code>) conecta a saída de um programa à entrada do próximo, criando pipelines poderosos:</p>
                     <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 font-mono text-sm">
-                        <p class="text-neutral-400 mb-2"># TrêÂªs programas compostos em uma pipeline:</p>
+                        <p class="text-neutral-400 mb-2"># Três programas compostos em uma pipeline:</p>
                         <p class="text-emerald-400">cat arquivo.txt | grep "erro" | wc -l</p>
-                        <p class="text-neutral-500 mt-2 text-xs">1. cat lêÂª o arquivo ê¢â â 2. grep filtra linhas com "erro" ê¢â â 3. wc conta as linhas</p>
+                        <p class="text-neutral-500 mt-2 text-xs">1. cat lê o arquivo → 2. grep filtra linhas com "erro" → 3. wc conta as linhas</p>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Essa ideia de composiêÂ§êÂ£o voltou com forêÂ§a total na era dos agentes. O <span class="text-emerald-400 font-semibold">Model Context Protocol (MCP)</span> êÂ© essencialmente a versêÂ£o moderna dos pipes Unix: agentes compondo ferramentas diversas em workflows complexos. Um agente pode ler um arquivo, analisar seu conteêÂºdo, buscar na web por soluêÂ§êÂµes e aplicar uma correêÂ§êÂ£o ê¢â¬â tudo composto como uma pipeline inteligente.</p>
+                <p class="text-neutral-300 leading-relaxed">Essa ideia de composição voltou com força total na era dos agentes. O <span class="text-emerald-400 font-semibold">Model Context Protocol (MCP)</span> é essencialmente a versão moderna dos pipes Unix: agentes compondo ferramentas diversas em workflows complexos. Um agente pode ler um arquivo, analisar seu conteúdo, buscar na web por soluções e aplicar uma correção — tudo composto como uma pipeline inteligente.</p>
 
-                <!-- Dica PrêÂ¡tica -->
+                <!-- Dica Prática -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Domine a composiêÂ§êÂ£o de comandos via pipes antes de trabalhar com agentes. Um agente CLI essencialmente faz a mesma coisa ê¢â¬â compêÂµe ferramentas ê¢â¬â mas em uma escala e complexidade muito maiores. Se vocêÂª entende pipes, jêÂ¡ entende metade do que um agente faz.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Domine a composição de comandos via pipes antes de trabalhar com agentes. Um agente CLI essencialmente faz a mesma coisa — compõe ferramentas — mas em uma escala e complexidade muito maiores. Se você entende pipes, já entende metade do que um agente faz.</p>
                 </div>
             </div>
         </section>
@@ -276,8 +248,8 @@
                     <span class="text-emerald-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ¹ Entrada e saêÂ­da estruturada</h2>
-                    <p class="text-neutral-300 leading-relaxed">A entrada e saêÂ­da de dados no terminal evoluiu de <span class="text-emerald-400 font-semibold">texto puro para formatos estruturados</span>. Essa mudanêÂ§a êÂ© crucial: agentes de IA precisam de dados que possam ser processados programaticamente, nêÂ£o apenas lidos por humanos.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📋 Entrada e saída estruturada</h2>
+                    <p class="text-neutral-300 leading-relaxed">A entrada e saída de dados no terminal evoluiu de <span class="text-emerald-400 font-semibold">texto puro para formatos estruturados</span>. Essa mudança é crucial: agentes de IA precisam de dados que possam ser processados programaticamente, não apenas lidos por humanos.</p>
                 </div>
             </div>
 
@@ -285,31 +257,31 @@
                 <!-- Fazer vs Evitar -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ SaêÂ­da Estruturada (JSON)</h3>
+                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Saída Estruturada (JSON)</h3>
                         <div class="bg-dark-800 rounded-lg p-3 font-mono text-xs border border-dark-600">
                             <p class="text-emerald-400">{"status": "ok",</p>
                             <p class="text-emerald-400"> "files": 42,</p>
                             <p class="text-emerald-400"> "errors": 0}</p>
                         </div>
-                        <p class="text-neutral-300 text-sm mt-3">ParseêÂ¡vel, tipada, sem ambiguidade. Agentes processam instantaneamente.</p>
+                        <p class="text-neutral-300 text-sm mt-3">Parseável, tipada, sem ambiguidade. Agentes processam instantaneamente.</p>
                     </div>
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢ÂÅ SaêÂ­da NêÂ£o-Estruturada</h3>
+                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">❌ Saída Não-Estruturada</h3>
                         <div class="bg-dark-800 rounded-lg p-3 font-mono text-xs border border-dark-600">
-                            <p class="text-red-400">Processamento concluêÂ­do!</p>
+                            <p class="text-red-400">Processamento concluído!</p>
                             <p class="text-red-400">42 arquivos encontrados</p>
                             <p class="text-red-400">Nenhum erro detectado :)</p>
                         </div>
-                        <p class="text-neutral-300 text-sm mt-3">LegêÂ­vel para humanos, mas difêÂ­cil de parsear programaticamente.</p>
+                        <p class="text-neutral-300 text-sm mt-3">Legível para humanos, mas difícil de parsear programaticamente.</p>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O <span class="text-emerald-400 font-semibold">JSON êÂ© a lêÂ­ngua franca dos agentes</span>: parseêÂ¡vel, tipado e composêÂ¡vel. Ferramentas modernas como <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">jq</code> transformam JSON no terminal com a mesma naturalidade que <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">grep</code> processa texto. AlêÂ©m de JSON, streams permitem processamento em tempo real de dados que chegam continuamente.</p>
+                <p class="text-neutral-300 leading-relaxed">O <span class="text-emerald-400 font-semibold">JSON é a língua franca dos agentes</span>: parseável, tipado e composável. Ferramentas modernas como <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">jq</code> transformam JSON no terminal com a mesma naturalidade que <code class="text-emerald-400 bg-dark-800 px-2 py-0.5 rounded">grep</code> processa texto. Além de JSON, streams permitem processamento em tempo real de dados que chegam continuamente.</p>
 
-                <!-- Dica PrêÂ¡tica -->
+                <!-- Dica Prática -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Sempre que possêÂ­vel, use flags como <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">--output json</code> ou <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">--format json</code> nos seus comandos. Muitas ferramentas CLI modernas suportam saêÂ­da JSON ê¢â¬â isso torna seus dados consumêÂ­veis tanto por humanos (via <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">jq</code>) quanto por agentes.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Sempre que possível, use flags como <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">--output json</code> ou <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">--format json</code> nos seus comandos. Muitas ferramentas CLI modernas suportam saída JSON — isso torna seus dados consumíveis tanto por humanos (via <code class="text-primary bg-dark-800 px-2 py-0.5 rounded">jq</code>) quanto por agentes.</p>
                 </div>
             </div>
         </section>
@@ -321,8 +293,8 @@
                     <span class="text-emerald-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ De scripts a agentes ê¢â¬â A transiêÂ§êÂ£o</h2>
-                    <p class="text-neutral-300 leading-relaxed">A automaêÂ§êÂ£o no terminal passou por uma evoluêÂ§êÂ£o radical. De scripts determinêÂ­sticos que seguem passos fixos, chegamos a <span class="text-emerald-400 font-semibold">agentes adaptativos que decidem o prêÂ³ximo passo</span> com base no contexto e nos resultados anteriores.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔗 De scripts a agentes — A transição</h2>
+                    <p class="text-neutral-300 leading-relaxed">A automação no terminal passou por uma evolução radical. De scripts determinísticos que seguem passos fixos, chegamos a <span class="text-emerald-400 font-semibold">agentes adaptativos que decidem o próximo passo</span> com base no contexto e nos resultados anteriores.</p>
                 </div>
             </div>
 
@@ -333,43 +305,43 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold mb-2">Script Shell</p>
-                            <p class="text-neutral-400 text-sm">AutomaêÂ§êÂ£o <strong>procedural e determinêÂ­stica</strong>. Cada linha êÂ© executada em sequêÂªncia. Se algo falha inesperadamente, o script para ou segue cegamente. NêÂ£o hêÂ¡ adaptaêÂ§êÂ£o.</p>
+                            <p class="text-neutral-400 text-sm">Automação <strong>procedural e determinística</strong>. Cada linha é executada em sequência. Se algo falha inesperadamente, o script para ou segue cegamente. Não há adaptação.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold mb-2">Agente CLI</p>
-                            <p class="text-neutral-400 text-sm">AutomaêÂ§êÂ£o <strong>inteligente e adaptativa</strong>. O agente analisa o resultado de cada passo e decide o prêÂ³ximo. Se algo falha, ele diagnostica, tenta alternativas e pede ajuda se necessêÂ¡rio.</p>
+                            <p class="text-neutral-400 text-sm">Automação <strong>inteligente e adaptativa</strong>. O agente analisa o resultado de cada passo e decide o próximo. Se algo falha, ele diagnostica, tenta alternativas e pede ajuda se necessário.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Timeline -->
                 <div class="space-y-4">
-                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider">A EvoluêÂ§êÂ£o da AutomaêÂ§êÂ£o</h3>
+                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider">A Evolução da Automação</h3>
                     <div class="relative border-l-2 border-emerald-500/30 pl-6 space-y-5">
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
                             <p class="text-emerald-400 font-bold text-sm">Scripts Shell</p>
-                            <p class="text-neutral-300 text-sm">SequêÂªncias fixas de comandos. Exemplos: backup.sh, deploy.sh. Executam passos predefinidos sem inteligêÂªncia.</p>
+                            <p class="text-neutral-300 text-sm">Sequências fixas de comandos. Exemplos: backup.sh, deploy.sh. Executam passos predefinidos sem inteligência.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
                             <p class="text-emerald-400 font-bold text-sm">Cron Jobs</p>
-                            <p class="text-neutral-300 text-sm">Scripts agendados para execuêÂ§êÂ£o periêÂ³dica. Automatizaram tarefas recorrentes mas sem feedback ou adaptaêÂ§êÂ£o.</p>
+                            <p class="text-neutral-300 text-sm">Scripts agendados para execução periódica. Automatizaram tarefas recorrentes mas sem feedback ou adaptação.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
                             <p class="text-emerald-400 font-bold text-sm">CI/CD Pipelines</p>
-                            <p class="text-neutral-300 text-sm">AutomaêÂ§êÂ£o de build, teste e deploy disparada por eventos (push, PR). Adicionaram condicionais e paralelismo.</p>
+                            <p class="text-neutral-300 text-sm">Automação de build, teste e deploy disparada por eventos (push, PR). Adicionaram condicionais e paralelismo.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
                             <p class="text-emerald-400 font-bold text-sm">Chatbots CLI</p>
-                            <p class="text-neutral-300 text-sm">Assistentes no terminal que respondem perguntas. êÅ¡teis mas nêÂ£o executam aêÂ§êÂµes reais no sistema.</p>
+                            <p class="text-neutral-300 text-sm">Assistentes no terminal que respondem perguntas. Úteis mas não executam ações reais no sistema.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
                             <p class="text-emerald-400 font-bold text-sm">Agentes CLI (2024-2026)</p>
-                            <p class="text-neutral-300 text-sm">InteligêÂªncia + execuêÂ§êÂ£o + contexto. Entendem o projeto, decidem aêÂ§êÂµes, executam com supervisêÂ£o, aprendem com resultados.</p>
+                            <p class="text-neutral-300 text-sm">Inteligência + execução + contexto. Entendem o projeto, decidem ações, executam com supervisão, aprendem com resultados.</p>
                         </div>
                     </div>
                 </div>
@@ -383,8 +355,8 @@
                     <span class="text-emerald-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Â§Â  MemêÂ³ria e contexto</h2>
-                    <p class="text-neutral-300 leading-relaxed">A diferenêÂ§a entre um autocomplete sofisticado e um verdadeiro parceiro de trabalho êÂ© uma sêÂ³: <span class="text-emerald-400 font-semibold">memêÂ³ria</span>. Agentes modernos mantêÂªm estado entre interaêÂ§êÂµes, acumulando contexto sobre o projeto, as decisêÂµes tomadas e os padrêÂµes do desenvolvedor.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🧠 Memória e contexto</h2>
+                    <p class="text-neutral-300 leading-relaxed">A diferença entre um autocomplete sofisticado e um verdadeiro parceiro de trabalho é uma só: <span class="text-emerald-400 font-semibold">memória</span>. Agentes modernos mantêm estado entre interações, acumulando contexto sobre o projeto, as decisões tomadas e os padrões do desenvolvedor.</p>
                 </div>
             </div>
 
@@ -392,39 +364,39 @@
                 <!-- Conceito Principal -->
                 <div class="bg-gradient-to-r from-emerald-900/30 to-transparent border border-emerald-500/30 rounded-xl p-6">
                     <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Conceito Principal</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">Existem dois tipos fundamentais de memêÂ³ria em agentes CLI:</p>
+                    <p class="text-neutral-200 leading-relaxed mb-4">Existem dois tipos fundamentais de memória em agentes CLI:</p>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
-                            <p class="text-emerald-400 font-bold mb-2">MemêÂ³ria de SessêÂ£o</p>
-                            <p class="text-neutral-400 text-sm">Contexto da conversa atual. O agente lembra o que foi discutido, arquivos editados, comandos executados e decisêÂµes tomadas nesta sessêÂ£o. Desaparece quando vocêÂª encerra.</p>
+                            <p class="text-emerald-400 font-bold mb-2">Memória de Sessão</p>
+                            <p class="text-neutral-400 text-sm">Contexto da conversa atual. O agente lembra o que foi discutido, arquivos editados, comandos executados e decisões tomadas nesta sessão. Desaparece quando você encerra.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
-                            <p class="text-emerald-400 font-bold mb-2">MemêÂ³ria Persistente</p>
-                            <p class="text-neutral-400 text-sm">Contexto entre sessêÂµes. O agente lembra preferêÂªncias, padrêÂµes do projeto, decisêÂµes arquiteturais e histêÂ³rico de interaêÂ§êÂµes passadas. Sobrevive entre sessêÂµes.</p>
+                            <p class="text-emerald-400 font-bold mb-2">Memória Persistente</p>
+                            <p class="text-neutral-400 text-sm">Contexto entre sessões. O agente lembra preferências, padrões do projeto, decisões arquiteturais e histórico de interações passadas. Sobrevive entre sessões.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Dados -->
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Como Cada Agente Lida com MemêÂ³ria</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Como Cada Agente Lida com Memória</h3>
                     <div class="space-y-3">
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Claude Code</span> ê¢â¬â Salva contexto do repositêÂ³rio via CLAUDE.md, mantêÂ©m memêÂ³ria de projeto e preferêÂªncias do desenvolvedor entre sessêÂµes.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Claude Code</span> — Salva contexto do repositório via CLAUDE.md, mantém memória de projeto e preferências do desenvolvedor entre sessões.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Gemini CLI</span> ê¢â¬â Usa extensêÂµes e arquivo de contexto para manter estado. Integra-se com Google Cloud para persistêÂªncia.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Gemini CLI</span> — Usa extensões e arquivo de contexto para manter estado. Integra-se com Google Cloud para persistência.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Codex CLI</span> ê¢â¬â Contexto baseado em sessêÂ£o com armazenamento local de preferêÂªncias e instruêÂ§êÂµes do projeto.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Codex CLI</span> — Contexto baseado em sessão com armazenamento local de preferências e instruções do projeto.</span>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Sem memêÂ³ria, um agente êÂ© apenas um autocomplete que responde perguntas isoladas. Com memêÂ³ria, ele se torna um <span class="text-emerald-400 font-semibold">parceiro de trabalho</span> que entende seu projeto, lembra das decisêÂµes tomadas e mantêÂ©m consistêÂªncia ao longo do tempo.</p>
+                <p class="text-neutral-300 leading-relaxed">Sem memória, um agente é apenas um autocomplete que responde perguntas isoladas. Com memória, ele se torna um <span class="text-emerald-400 font-semibold">parceiro de trabalho</span> que entende seu projeto, lembra das decisões tomadas e mantém consistência ao longo do tempo.</p>
             </div>
         </section>
 
@@ -435,8 +407,8 @@
                     <span class="text-emerald-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ SessêÂµes longas ê¢â¬â O terminal que nêÂ£o esquece</h2>
-                    <p class="text-neutral-300 leading-relaxed">O modelo tradicional do terminal era simples: vocêÂª digita um comando, recebe a resposta, e o terminal <span class="text-emerald-400 font-semibold">esquece tudo</span>. O modelo novo êÂ© radicalmente diferente: sessêÂµes longas com contexto acumulado que transformam o terminal em um ambiente de trabalho contêÂ­nuo.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔄 Sessões longas — O terminal que não esquece</h2>
+                    <p class="text-neutral-300 leading-relaxed">O modelo tradicional do terminal era simples: você digita um comando, recebe a resposta, e o terminal <span class="text-emerald-400 font-semibold">esquece tudo</span>. O modelo novo é radicalmente diferente: sessões longas com contexto acumulado que transformam o terminal em um ambiente de trabalho contínuo.</p>
                 </div>
             </div>
 
@@ -446,25 +418,25 @@
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
                         <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">Modelo Antigo</h3>
                         <div class="space-y-3 text-neutral-200 text-sm">
-                            <p><strong>comando ê¢â â resposta ê¢â â esquece</strong></p>
-                            <p>Cada interaêÂ§êÂ£o êÂ© isolada. O terminal nêÂ£o sabe o que vocêÂª fez antes. Se vocêÂª editou um arquivo, precisa re-explicar o contexto no prêÂ³ximo comando.</p>
+                            <p><strong>comando → resposta → esquece</strong></p>
+                            <p>Cada interação é isolada. O terminal não sabe o que você fez antes. Se você editou um arquivo, precisa re-explicar o contexto no próximo comando.</p>
                         </div>
                     </div>
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
                         <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">Modelo Novo</h3>
                         <div class="space-y-3 text-neutral-200 text-sm">
-                            <p><strong>sessêÂ£o longa com contexto acumulado</strong></p>
-                            <p>O agente mantêÂ©m todo o histêÂ³rico da sessêÂ£o. Ele sabe quais arquivos foram editados, quais testes falharam, e quais decisêÂµes foram tomadas.</p>
+                            <p><strong>sessão longa com contexto acumulado</strong></p>
+                            <p>O agente mantém todo o histórico da sessão. Ele sabe quais arquivos foram editados, quais testes falharam, e quais decisões foram tomadas.</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Em sessêÂµes longas, agentes podem revisar trabalho anterior, desfazer mudanêÂ§as, comparar com versêÂµes anteriores e manter um plano de aêÂ§êÂ£o que evolui conforme o projeto avanêÂ§a. Essa continuidade êÂ© o que transforma o terminal de uma ferramenta de <span class="text-emerald-400 font-semibold">execuêÂ§êÂ£o de comandos</span> em um <span class="text-emerald-400 font-semibold">ambiente de desenvolvimento inteligente</span>.</p>
+                <p class="text-neutral-300 leading-relaxed">Em sessões longas, agentes podem revisar trabalho anterior, desfazer mudanças, comparar com versões anteriores e manter um plano de ação que evolui conforme o projeto avança. Essa continuidade é o que transforma o terminal de uma ferramenta de <span class="text-emerald-400 font-semibold">execução de comandos</span> em um <span class="text-emerald-400 font-semibold">ambiente de desenvolvimento inteligente</span>.</p>
 
-                <!-- Dica PrêÂ¡tica -->
+                <!-- Dica Prática -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Use sessêÂµes longas para tarefas complexas que envolvem mêÂºltiplos passos: refatoraêÂ§êÂ£o de cêÂ³digo, debugging de problemas difêÂ­ceis, implementaêÂ§êÂ£o de features que afetam vêÂ¡rios arquivos. Para tarefas simples e pontuais (one-liners), uma interaêÂ§êÂ£o rêÂ¡pida êÂ© suficiente. O poder da sessêÂ£o longa estêÂ¡ na acumulaêÂ§êÂ£o de contexto.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Use sessões longas para tarefas complexas que envolvem múltiplos passos: refatoração de código, debugging de problemas difíceis, implementação de features que afetam vários arquivos. Para tarefas simples e pontuais (one-liners), uma interação rápida é suficiente. O poder da sessão longa está na acumulação de contexto.</p>
                 </div>
             </div>
         </section>
@@ -475,41 +447,41 @@
                 <h2 class="text-2xl font-bold text-white mb-6">Resumo Final</h2>
                 <div class="space-y-3 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Shell êÂ© o interpretador de comandos; terminal êÂ© a janela que exibe ê¢â¬â sêÂ£o coisas diferentes</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Shell é o interpretador de comandos; terminal é a janela que exibe — são coisas diferentes</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Pipes Unix sêÂ£o o ancestral direto da composiêÂ§êÂ£o de ferramentas via MCP</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Pipes Unix são o ancestral direto da composição de ferramentas via MCP</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">JSON êÂ© a lêÂ­ngua franca entre humanos e agentes ê¢â¬â saêÂ­da estruturada êÂ© essencial</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">JSON é a língua franca entre humanos e agentes — saída estruturada é essencial</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Scripts sêÂ£o determinêÂ­sticos; agentes sêÂ£o adaptativos e contextuais</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Scripts são determinísticos; agentes são adaptativos e contextuais</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">MemêÂ³ria transforma um autocomplete em parceiro de trabalho</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Memória transforma um autocomplete em parceiro de trabalho</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">SessêÂµes longas com contexto acumulado sêÂ£o o futuro do trabalho no terminal</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Sessões longas com contexto acumulado são o futuro do trabalho no terminal</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-emerald-400 font-semibold">PrêÂ³ximo mêÂ³dulo:</span> Vamos conhecer os terminais modernos ê¢â¬â Warp, iTerm2, Windows Terminal ê¢â¬â e como configurêÂ¡-los para trabalhar com agentes de IA de forma produtiva.</p>
+                    <p class="text-neutral-300"><span class="text-emerald-400 font-semibold">Próximo módulo:</span> Vamos conhecer os terminais modernos — Warp, iTerm2, Windows Terminal — e como configurá-los para trabalhar com agentes de IA de forma produtiva.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â Voltar para Trilha
+                        ← Voltar para Trilha
                     </a>
                     <a href="modulo-1-3.html" class="flex-1 text-center px-6 py-3 bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/30 rounded-xl text-emerald-400 font-semibold transition-colors">
-                        PrêÂ³ximo MêÂ³dulo ê¢â â
+                        Próximo Módulo →
                     </a>
                 </div>
             </div>

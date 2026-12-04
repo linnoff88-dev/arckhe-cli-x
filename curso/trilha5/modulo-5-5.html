@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 5.5 - Projeto 5: Orquestrando mêÂºltiplos agentes | CLI-x</title>
+    <title>Módulo 5.5 - Projeto 5: Orquestrando múltiplos agentes | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -75,35 +75,7 @@
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
 
         pre code { font-family: 'Menlo', 'Monaco', 'Courier New', monospace; font-size: 0.875rem; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -113,11 +85,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -125,7 +97,7 @@
                     <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CLI-Anything</span></a>
                     <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Ecossistema</span></a>
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span></a>
-                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span></a>
+                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span></a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                         <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -182,8 +154,8 @@
                     <span class="text-teal-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Ââê¯Â¸Â Arquitetura multi-agente</h2>
-                    <p class="text-neutral-300 leading-relaxed">Um agente principal orquestra outros via MCP. <span class="text-teal-400 font-semibold">Cada agente e especialista</span> ê¢â¬â o orquestrador decide quem faz o que.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🏗️ Arquitetura multi-agente</h2>
+                    <p class="text-neutral-300 leading-relaxed">Um agente principal orquestra outros via MCP. <span class="text-teal-400 font-semibold">Cada agente e especialista</span> — o orquestrador decide quem faz o que.</p>
                 </div>
             </div>
 
@@ -216,8 +188,8 @@
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Composicao de capacidades</h3>
-                    <p class="text-neutral-200 leading-relaxed">Cada MCP server adiciona capacidades ao agente. Um server de GitHub permite operar repositorios. Um server de notas permite gerenciar conhecimento. Um server gws permite operar email e calendario. Juntos, o agente pode: ler uma issue, analisar codigo, propor fix, criar PR e notificar o time ê¢â¬â tudo numa unica interacao.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Composicao de capacidades</h3>
+                    <p class="text-neutral-200 leading-relaxed">Cada MCP server adiciona capacidades ao agente. Um server de GitHub permite operar repositorios. Um server de notas permite gerenciar conhecimento. Um server gws permite operar email e calendario. Juntos, o agente pode: ler uma issue, analisar codigo, propor fix, criar PR e notificar o time — tudo numa unica interacao.</p>
                 </div>
             </div>
         </section>
@@ -229,7 +201,7 @@
                     <span class="text-teal-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ Conectando MCP servers</h2>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔗 Conectando MCP servers</h2>
                     <p class="text-neutral-300 leading-relaxed">Configure <span class="text-teal-400 font-semibold">multiplos MCP servers no mesmo agente</span>. O agente ve todas as tools de todos os servers simultaneamente.</p>
                 </div>
             </div>
@@ -260,7 +232,7 @@
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  O que o agente ve</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 O que o agente ve</h3>
                     <p class="text-neutral-200 leading-relaxed mb-3">Com 3 servers conectados, o agente tem acesso a todas as tools simultaneamente:</p>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
@@ -287,7 +259,7 @@
                     <span class="text-teal-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ Workflow completo</h2>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔄 Workflow completo</h2>
                     <p class="text-neutral-300 leading-relaxed">Um pipeline de 7 passos que usa <span class="text-teal-400 font-semibold">multiplos MCP servers em sequencia</span>. De uma issue no GitHub ate a notificacao por email.</p>
                 </div>
             </div>
@@ -365,7 +337,7 @@
                     <span class="text-teal-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÅ  Observabilidade</h2>
+                    <h2 class="text-2xl font-bold text-white mb-2">📊 Observabilidade</h2>
                     <p class="text-neutral-300 leading-relaxed">Sem observabilidade, <span class="text-teal-400 font-semibold">debugging e impossivel</span>. Voce precisa saber o que o agente fez, quanto custou e onde falhou.</p>
                 </div>
             </div>
@@ -409,7 +381,7 @@
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Ferramentas de observabilidade</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Ferramentas de observabilidade</h3>
                     <div class="space-y-2 text-neutral-200 text-sm">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
@@ -435,7 +407,7 @@
                     <span class="text-teal-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê¢Å¡Â ê¯Â¸Â Tratamento de erros</h2>
+                    <h2 class="text-2xl font-bold text-white mb-2">⚠️ Tratamento de erros</h2>
                     <p class="text-neutral-300 leading-relaxed">Agentes falham. APIs caem. Permissoes expiram. <span class="text-teal-400 font-semibold">Lidar com falhas e tao importante quanto o fluxo principal</span>.</p>
                 </div>
             </div>
@@ -489,8 +461,8 @@
                 </div>
 
                 <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">ê¢Å¡Â ê¯Â¸Â Regra de ouro</h3>
-                    <p class="text-neutral-200 leading-relaxed">Nunca ignore erros silenciosamente em producao. Cada falha deve ser logada, categorizada e ê¢â¬â se possivel ê¢â¬â alertada. Um agente que falha em silencio e pior que um agente que nao roda: ele da a falsa impressao de que tudo esta funcionando.</p>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">⚠️ Regra de ouro</h3>
+                    <p class="text-neutral-200 leading-relaxed">Nunca ignore erros silenciosamente em producao. Cada falha deve ser logada, categorizada e — se possivel — alertada. Um agente que falha em silencio e pior que um agente que nao roda: ele da a falsa impressao de que tudo esta funcionando.</p>
                 </div>
             </div>
         </section>
@@ -502,7 +474,7 @@
                     <span class="text-teal-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Å¡â¬ Producao</h2>
+                    <h2 class="text-2xl font-bold text-white mb-2">🚀 Producao</h2>
                     <p class="text-neutral-300 leading-relaxed">Agentes em producao precisam da <span class="text-teal-400 font-semibold">mesma engenharia que microsservicos</span>: idempotencia, rate limiting, circuit breakers e health checks.</p>
                 </div>
             </div>
@@ -556,8 +528,8 @@
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Escalabilidade</h3>
-                    <p class="text-neutral-200 leading-relaxed">Para escalar, rode multiplas instancias de agentes com filas de trabalho (Redis, SQS). Cada instancia puxa uma tarefa da fila, executa o workflow, e reporta o resultado. Isso e exatamente o padrao de workers/consumers de microsservicos ê¢â¬â agentes nao sao diferentes.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Escalabilidade</h3>
+                    <p class="text-neutral-200 leading-relaxed">Para escalar, rode multiplas instancias de agentes com filas de trabalho (Redis, SQS). Cada instancia puxa uma tarefa da fila, executa o workflow, e reporta o resultado. Isso e exatamente o padrao de workers/consumers de microsservicos — agentes nao sao diferentes.</p>
                 </div>
             </div>
         </section>
@@ -573,7 +545,7 @@
                     </div>
                     <div class="flex items-start space-x-3">
                         <span class="text-teal-400 font-bold">&#10003;</span>
-                        <span class="text-neutral-200">Composicao de capacidades: cada server adiciona tools ao agente ê¢â¬â juntos, permitem workflows complexos</span>
+                        <span class="text-neutral-200">Composicao de capacidades: cada server adiciona tools ao agente — juntos, permitem workflows complexos</span>
                     </div>
                     <div class="flex items-start space-x-3">
                         <span class="text-teal-400 font-bold">&#10003;</span>
@@ -590,7 +562,7 @@
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-teal-400 font-semibold">Proxima trilha:</span> Trilha 6 ê¢â¬â Estrategia. Vamos olhar para o futuro: como agentes CLI mudam organizacoes, mercados e carreiras. Da pratica a visao estrategica.</p>
+                    <p class="text-neutral-300"><span class="text-teal-400 font-semibold">Proxima trilha:</span> Trilha 6 — Estrategia. Vamos olhar para o futuro: como agentes CLI mudam organizacoes, mercados e carreiras. Da pratica a visao estrategica.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">

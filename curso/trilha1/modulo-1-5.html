@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 1.5 - Primeiro contato com agentes no terminal | CLI-x</title>
+    <title>Módulo 1.5 - Primeiro contato com agentes no terminal | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -70,35 +70,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -108,11 +80,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10">
@@ -131,7 +103,7 @@
                         <span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span>
                     </a>
                     <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors">
-                        <span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span>
+                        <span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span>
                     </a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -146,25 +118,25 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-emerald-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-emerald-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-emerald-400 transition-colors">Trilha 1</a>
             <span>/</span>
-            <span class="text-emerald-400">MêÂ³dulo 1.5</span>
+            <span class="text-emerald-400">Módulo 1.5</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-emerald-900/30 to-transparent rounded-2xl p-8 mb-12 border border-emerald-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 1.5</span>
-                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">PrêÂ¡tico</span>
+                <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 1.5</span>
+                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Prático</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Primeiro contato com agentes no terminal</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Instale seu primeiro agente CLI, aprenda a conversar com IA no terminal, veja como agentes lêÂªem e editam cêÂ³digo, executam comandos e entenda os fundamentos de seguranêÂ§a.</p>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Instale seu primeiro agente CLI, aprenda a conversar com IA no terminal, veja como agentes lêem e editam código, executam comandos e entenda os fundamentos de segurança.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">25</span>
@@ -172,10 +144,10 @@
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-emerald-400 font-bold">Iniciante</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-emerald-400 font-bold">PrêÂ¡tico</span>
+                    <span class="text-emerald-400 font-bold">Prático</span>
                     <span class="text-neutral-400 text-sm">Tipo</span>
                 </div>
             </div>
@@ -188,22 +160,22 @@
                     <span class="text-emerald-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Â¤â Instalando seu primeiro agente</h2>
-                    <p class="text-neutral-300 leading-relaxed">O primeiro passo prêÂ¡tico êÂ© <span class="text-emerald-400 font-semibold">instalar um agente CLI</span> no seu terminal. Vamos cobrir as trêÂªs principais opêÂ§êÂµes disponêÂ­veis em 2026, com prêÂ©-requisitos e comandos de instalaêÂ§êÂ£o.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🤖 Instalando seu primeiro agente</h2>
+                    <p class="text-neutral-300 leading-relaxed">O primeiro passo prático é <span class="text-emerald-400 font-semibold">instalar um agente CLI</span> no seu terminal. Vamos cobrir as três principais opções disponíveis em 2026, com pré-requisitos e comandos de instalação.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <!-- Dados -->
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  OpêÂ§êÂµes de Agentes CLI</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Opções de Agentes CLI</h3>
                     <div class="space-y-4">
                         <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
                             <p class="text-sky-400 font-bold">Claude Code (Anthropic)</p>
                             <div class="bg-dark-800 rounded-lg p-3 font-mono text-sm mt-2 border border-dark-700">
                                 <p class="text-emerald-400">npm install -g @anthropic-ai/claude-code</p>
                             </div>
-                            <p class="text-neutral-400 text-sm mt-2">PrêÂ©-requisitos: Node.js 18+, conta Anthropic com API key ou plano Max/Team.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Pré-requisitos: Node.js 18+, conta Anthropic com API key ou plano Max/Team.</p>
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
                             <p class="text-sky-400 font-bold">Gemini CLI (Google)</p>
@@ -211,22 +183,22 @@
                                 <p class="text-emerald-400">npm install -g @anthropic-ai/claude-code</p>
                                 <p class="text-neutral-500"># ou via instalador direto do Google</p>
                             </div>
-                            <p class="text-neutral-400 text-sm mt-2">PrêÂ©-requisitos: Node.js, conta Google com acesso ao Gemini API.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Pré-requisitos: Node.js, conta Google com acesso ao Gemini API.</p>
                         </div>
                         <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
                             <p class="text-sky-400 font-bold">Codex CLI (OpenAI)</p>
                             <div class="bg-dark-800 rounded-lg p-3 font-mono text-sm mt-2 border border-dark-700">
                                 <p class="text-emerald-400">npm install -g @openai/codex</p>
                             </div>
-                            <p class="text-neutral-400 text-sm mt-2">PrêÂ©-requisitos: Node.js 22+, conta OpenAI com API key.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Pré-requisitos: Node.js 22+, conta OpenAI com API key.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Dica -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Comece por <strong class="text-primary">um agente apenas</strong>. Domine-o completamente antes de explorar os outros. A curva de aprendizado êÂ© menor quando vocêÂª foca, e os conceitos fundamentais se transferem entre agentes. Recomendamos comeêÂ§ar com Claude Code ou Gemini CLI pela experiêÂªncia mais polida e documentaêÂ§êÂ£o mais completa.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Comece por <strong class="text-primary">um agente apenas</strong>. Domine-o completamente antes de explorar os outros. A curva de aprendizado é menor quando você foca, e os conceitos fundamentais se transferem entre agentes. Recomendamos começar com Claude Code ou Gemini CLI pela experiência mais polida e documentação mais completa.</p>
                 </div>
             </div>
         </section>
@@ -238,8 +210,8 @@
                     <span class="text-emerald-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ¬ Conversando com IA no terminal</h2>
-                    <p class="text-neutral-300 leading-relaxed">Uma vez instalado, interagir com um agente CLI êÂ© como <span class="text-emerald-400 font-semibold">conversar com um colega desenvolvedor</span> que conhece seu projeto. Mas hêÂ¡ têÂ©cnicas para tirar o mêÂ¡ximo proveito dessa interaêÂ§êÂ£o.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">💬 Conversando com IA no terminal</h2>
+                    <p class="text-neutral-300 leading-relaxed">Uma vez instalado, interagir com um agente CLI é como <span class="text-emerald-400 font-semibold">conversar com um colega desenvolvedor</span> que conhece seu projeto. Mas há técnicas para tirar o máximo proveito dessa interação.</p>
                 </div>
             </div>
 
@@ -249,26 +221,26 @@
                     <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Exemplos de Prompts</h3>
                     <div class="space-y-3">
                         <div class="bg-dark-800 rounded-lg p-3 font-mono text-sm border border-dark-600">
-                            <p class="text-neutral-500"># Prompts bêÂ¡sicos ê¢â¬â comeêÂ§ar simples</p>
-                            <p class="text-emerald-400 mt-1">"Explique o que este repositêÂ³rio faz"</p>
+                            <p class="text-neutral-500"># Prompts básicos — começar simples</p>
+                            <p class="text-emerald-400 mt-1">"Explique o que este repositório faz"</p>
                             <p class="text-emerald-400">"Liste os bugs potenciais neste arquivo"</p>
                             <p class="text-emerald-400">"Resuma a arquitetura do projeto"</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 font-mono text-sm border border-dark-600">
-                            <p class="text-neutral-500"># Prompts especêÂ­ficos ê¢â¬â muito mais eficazes</p>
-                            <p class="text-emerald-400 mt-1">"Corrija o bug de null pointer na funêÂ§êÂ£o parseUser em src/utils.ts"</p>
-                            <p class="text-emerald-400">"Adicione validaêÂ§êÂ£o de email no form de cadastro"</p>
+                            <p class="text-neutral-500"># Prompts específicos — muito mais eficazes</p>
+                            <p class="text-emerald-400 mt-1">"Corrija o bug de null pointer na função parseUser em src/utils.ts"</p>
+                            <p class="text-emerald-400">"Adicione validação de email no form de cadastro"</p>
                             <p class="text-emerald-400">"Refatore o componente Dashboard para usar React hooks"</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">A diferenêÂ§a entre <span class="text-emerald-400 font-semibold">chat simples e modo agêÂªntico</span> êÂ© crucial: no chat, o agente apenas responde perguntas. No modo agêÂªntico, ele lêÂª arquivos, propêÂµe ediêÂ§êÂµes, executa comandos e verifica resultados. O modo agêÂªntico êÂ© onde a mêÂ¡gica acontece.</p>
+                <p class="text-neutral-300 leading-relaxed">A diferença entre <span class="text-emerald-400 font-semibold">chat simples e modo agêntico</span> é crucial: no chat, o agente apenas responde perguntas. No modo agêntico, ele lê arquivos, propõe edições, executa comandos e verifica resultados. O modo agêntico é onde a mágica acontece.</p>
 
                 <!-- Dica -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Seja especêÂ­fico nos pedidos. <strong class="text-primary">"Corrija o bug na funêÂ§êÂ£o X do arquivo Y"</strong> êÂ© vastamente mais eficaz que "arrume o cêÂ³digo". Quanto mais contexto vocêÂª dêÂ¡ ao agente, melhor o resultado. Mencione arquivos, funêÂ§êÂµes, comportamento esperado vs atual.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Seja específico nos pedidos. <strong class="text-primary">"Corrija o bug na função X do arquivo Y"</strong> é vastamente mais eficaz que "arrume o código". Quanto mais contexto você dá ao agente, melhor o resultado. Mencione arquivos, funções, comportamento esperado vs atual.</p>
                 </div>
             </div>
         </section>
@@ -280,8 +252,8 @@
                     <span class="text-emerald-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ Agente lendo cêÂ³digo</h2>
-                    <p class="text-neutral-300 leading-relaxed">Quando vocêÂª invoca um agente em um repositêÂ³rio, a primeira coisa que ele faz êÂ© <span class="text-emerald-400 font-semibold">inspecionar o projeto</span>: ler arquivos, entender a estrutura de diretêÂ³rios, identificar dependêÂªncias e mapear os padrêÂµes do cêÂ³digo.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📂 Agente lendo código</h2>
+                    <p class="text-neutral-300 leading-relaxed">Quando você invoca um agente em um repositório, a primeira coisa que ele faz é <span class="text-emerald-400 font-semibold">inspecionar o projeto</span>: ler arquivos, entender a estrutura de diretórios, identificar dependências e mapear os padrões do código.</p>
                 </div>
             </div>
 
@@ -292,29 +264,29 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <span class="text-emerald-400 font-bold text-sm">Estrutura de arquivos</span>
-                            <p class="text-neutral-400 text-xs mt-1">DiretêÂ³rios, organizaêÂ§êÂ£o do projeto, convenêÂ§êÂµes de nomenclatura</p>
+                            <p class="text-neutral-400 text-xs mt-1">Diretórios, organização do projeto, convenções de nomenclatura</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <span class="text-emerald-400 font-bold text-sm">Linguagem e framework</span>
-                            <p class="text-neutral-400 text-xs mt-1">package.json, requirements.txt, Cargo.toml ê¢â¬â identifica o stack</p>
+                            <p class="text-neutral-400 text-xs mt-1">package.json, requirements.txt, Cargo.toml — identifica o stack</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                            <span class="text-emerald-400 font-bold text-sm">DependêÂªncias</span>
-                            <p class="text-neutral-400 text-xs mt-1">Bibliotecas instaladas, versêÂµes, possêÂ­veis conflitos</p>
+                            <span class="text-emerald-400 font-bold text-sm">Dependências</span>
+                            <p class="text-neutral-400 text-xs mt-1">Bibliotecas instaladas, versões, possíveis conflitos</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                            <span class="text-emerald-400 font-bold text-sm">PadrêÂµes do projeto</span>
-                            <p class="text-neutral-400 text-xs mt-1">Estilo de cêÂ³digo, convenêÂ§êÂµes, arquitetura utilizada</p>
+                            <span class="text-emerald-400 font-bold text-sm">Padrões do projeto</span>
+                            <p class="text-neutral-400 text-xs mt-1">Estilo de código, convenções, arquitetura utilizada</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Um insight importante: <span class="text-emerald-400 font-semibold">quanto melhor seu repositêÂ³rio estêÂ¡ organizado, melhor o agente trabalha</span>. Projetos com boa estrutura, README atualizado, testes e cêÂ³digo limpo permitem que o agente entenda rapidamente o contexto e produza resultados mais precisos. Arquivos como CLAUDE.md ou instruêÂ§êÂµes de projeto ajudam o agente a entender preferêÂªncias e convenêÂ§êÂµes especêÂ­ficas.</p>
+                <p class="text-neutral-300 leading-relaxed">Um insight importante: <span class="text-emerald-400 font-semibold">quanto melhor seu repositório está organizado, melhor o agente trabalha</span>. Projetos com boa estrutura, README atualizado, testes e código limpo permitem que o agente entenda rapidamente o contexto e produza resultados mais precisos. Arquivos como CLAUDE.md ou instruções de projeto ajudam o agente a entender preferências e convenções específicas.</p>
 
                 <!-- Dica -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Mantenha um arquivo de contexto no seu projeto (como CLAUDE.md, AGENTS.md ou .cursorrules). Nele, descreva a arquitetura, convenêÂ§êÂµes de cêÂ³digo, comandos para rodar testes e build, e qualquer decisêÂ£o de design relevante. Isso funciona como um "onboarding" instantêÂ¢neo para o agente.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Mantenha um arquivo de contexto no seu projeto (como CLAUDE.md, AGENTS.md ou .cursorrules). Nele, descreva a arquitetura, convenções de código, comandos para rodar testes e build, e qualquer decisão de design relevante. Isso funciona como um "onboarding" instantâneo para o agente.</p>
                 </div>
             </div>
         </section>
@@ -326,35 +298,35 @@
                     <span class="text-emerald-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê¢ÅÂê¯Â¸Â Agente editando arquivos</h2>
-                    <p class="text-neutral-300 leading-relaxed">Uma das capacidades mais poderosas dos agentes CLI êÂ© <span class="text-emerald-400 font-semibold">editar arquivos de cêÂ³digo diretamente</span>. Mas essa capacidade vem com uma responsabilidade: entender o fluxo de revisêÂ£o e aprovaêÂ§êÂ£o.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">✏️ Agente editando arquivos</h2>
+                    <p class="text-neutral-300 leading-relaxed">Uma das capacidades mais poderosas dos agentes CLI é <span class="text-emerald-400 font-semibold">editar arquivos de código diretamente</span>. Mas essa capacidade vem com uma responsabilidade: entender o fluxo de revisão e aprovação.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <!-- Conceito Principal -->
                 <div class="bg-gradient-to-r from-emerald-900/30 to-transparent border border-emerald-500/30 rounded-xl p-6">
-                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Como Funciona a EdiêÂ§êÂ£o</h3>
+                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Como Funciona a Edição</h3>
                     <div class="relative border-l-2 border-emerald-500/30 pl-6 space-y-5">
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
-                            <p class="text-emerald-400 font-bold text-sm">1. Agente analisa o cêÂ³digo</p>
-                            <p class="text-neutral-300 text-sm">LêÂª os arquivos relevantes, entende a lêÂ³gica existente e identifica o que precisa mudar.</p>
+                            <p class="text-emerald-400 font-bold text-sm">1. Agente analisa o código</p>
+                            <p class="text-neutral-300 text-sm">Lê os arquivos relevantes, entende a lógica existente e identifica o que precisa mudar.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
-                            <p class="text-emerald-400 font-bold text-sm">2. PropêÂµe um diff</p>
-                            <p class="text-neutral-300 text-sm">Mostra exatamente o que serêÂ¡ adicionado, removido ou modificado ê¢â¬â linha por linha, com contexto.</p>
+                            <p class="text-emerald-400 font-bold text-sm">2. Propõe um diff</p>
+                            <p class="text-neutral-300 text-sm">Mostra exatamente o que será adicionado, removido ou modificado — linha por linha, com contexto.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
-                            <p class="text-emerald-400 font-bold text-sm">3. VocêÂª revisa e decide</p>
-                            <p class="text-neutral-300 text-sm">Aceita, rejeita ou pede modificaêÂ§êÂµes. O agente sêÂ³ aplica a mudanêÂ§a apêÂ³s sua aprovaêÂ§êÂ£o.</p>
+                            <p class="text-emerald-400 font-bold text-sm">3. Você revisa e decide</p>
+                            <p class="text-neutral-300 text-sm">Aceita, rejeita ou pede modificações. O agente só aplica a mudança após sua aprovação.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
-                            <p class="text-emerald-400 font-bold text-sm">4. MudanêÂ§a aplicada</p>
-                            <p class="text-neutral-300 text-sm">O arquivo êÂ© editado e o agente pode continuar com o prêÂ³ximo passo do plano.</p>
+                            <p class="text-emerald-400 font-bold text-sm">4. Mudança aplicada</p>
+                            <p class="text-neutral-300 text-sm">O arquivo é editado e o agente pode continuar com o próximo passo do plano.</p>
                         </div>
                     </div>
                 </div>
@@ -362,21 +334,21 @@
                 <!-- Fazer vs Evitar -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ Fazer</h3>
+                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Fazer</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>Sempre revise os diffs antes de aceitar</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>PeêÂ§a explicaêÂ§êÂ£o quando nêÂ£o entender uma mudanêÂ§a</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>Use Git para poder reverter se algo der errado</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>Rode testes apêÂ³s as ediêÂ§êÂµes do agente</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Sempre revise os diffs antes de aceitar</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Peça explicação quando não entender uma mudança</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Use Git para poder reverter se algo der errado</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Rode testes após as edições do agente</span></li>
                         </ul>
                     </div>
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢ÂÅ Evitar</h3>
+                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">❌ Evitar</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Nunca aceite mudanêÂ§as cegas em cêÂ³digo de produêÂ§êÂ£o</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>NêÂ£o confie cegamente em refatoraêÂ§êÂµes grandes</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Evite ediêÂ§êÂµes em massa sem backup no Git</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>NêÂ£o ignore warnings do agente sobre riscos</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Nunca aceite mudanças cegas em código de produção</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Não confie cegamente em refatorações grandes</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Evite edições em massa sem backup no Git</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Não ignore warnings do agente sobre riscos</span></li>
                         </ul>
                     </div>
                 </div>
@@ -390,27 +362,27 @@
                     <span class="text-emerald-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ÂÆ Agente executando comandos</h2>
-                    <p class="text-neutral-300 leading-relaxed">AlêÂ©m de ler e editar cêÂ³digo, agentes podem <span class="text-emerald-400 font-semibold">executar comandos no terminal</span> ê¢â¬â rodar testes, builds, linters, e atêÂ© deploys. Essa capacidade êÂ© poderosa mas exige supervisêÂ£o cuidadosa.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🏃 Agente executando comandos</h2>
+                    <p class="text-neutral-300 leading-relaxed">Além de ler e editar código, agentes podem <span class="text-emerald-400 font-semibold">executar comandos no terminal</span> — rodar testes, builds, linters, e até deploys. Essa capacidade é poderosa mas exige supervisão cuidadosa.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <!-- Conceito Principal -->
                 <div class="bg-gradient-to-r from-emerald-900/30 to-transparent border border-emerald-500/30 rounded-xl p-6">
-                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">ExecuêÂ§êÂ£o Supervisionada</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">O padrêÂ£o seguro para execuêÂ§êÂ£o de comandos por agentes êÂ© o <strong class="text-emerald-400">human-in-the-loop</strong>: o agente propêÂµe o comando, explica o que ele faz, e vocêÂª aprova antes da execuêÂ§êÂ£o.</p>
+                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Execução Supervisionada</h3>
+                    <p class="text-neutral-200 leading-relaxed mb-4">O padrão seguro para execução de comandos por agentes é o <strong class="text-emerald-400">human-in-the-loop</strong>: o agente propõe o comando, explica o que ele faz, e você aprova antes da execução.</p>
                     <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 font-mono text-sm">
-                        <p class="text-neutral-500"># O agente propêÂµe:</p>
+                        <p class="text-neutral-500"># O agente propõe:</p>
                         <p class="text-emerald-400 mt-1">Vou executar: npm test -- --coverage</p>
-                        <p class="text-neutral-400 mt-1">Isso roda todos os testes com relatêÂ³rio de cobertura.</p>
-                        <p class="text-neutral-500 mt-2"># VocêÂª: [Aprovar] [Rejeitar] [Editar comando]</p>
+                        <p class="text-neutral-400 mt-1">Isso roda todos os testes com relatório de cobertura.</p>
+                        <p class="text-neutral-500 mt-2"># Você: [Aprovar] [Rejeitar] [Editar comando]</p>
                     </div>
                 </div>
 
                 <!-- Dados -->
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  O Que Agentes Podem Executar</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 O Que Agentes Podem Executar</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5"></span>
@@ -426,15 +398,15 @@
                         </div>
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5"></span>
-                            <span class="text-neutral-200 text-sm"><strong>Git:</strong> status, diff, commit, push (com aprovaêÂ§êÂ£o)</span>
+                            <span class="text-neutral-200 text-sm"><strong>Git:</strong> status, diff, commit, push (com aprovação)</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Alerta -->
                 <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">ê¢Å¡Â ê¯Â¸Â Alerta Importante</h3>
-                    <p class="text-neutral-200 leading-relaxed">Nunca dêÂª acesso irrestrito ao shell sem sandbox. Um agente com <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">rm -rf /</code> disponêÂ­vel êÂ© um risco existencial para seus dados. Sempre configure limites sobre quais comandos o agente pode executar, quais diretêÂ³rios pode acessar e se tem permissêÂ£o de rede.</p>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">⚠️ Alerta Importante</h3>
+                    <p class="text-neutral-200 leading-relaxed">Nunca dê acesso irrestrito ao shell sem sandbox. Um agente com <code class="text-red-400 bg-dark-800 px-2 py-0.5 rounded">rm -rf /</code> disponível é um risco existencial para seus dados. Sempre configure limites sobre quais comandos o agente pode executar, quais diretórios pode acessar e se tem permissão de rede.</p>
                 </div>
             </div>
         </section>
@@ -446,27 +418,27 @@
                     <span class="text-emerald-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ SeguranêÂ§a bêÂ¡sica</h2>
-                    <p class="text-neutral-300 leading-relaxed">SeguranêÂ§a nêÂ£o êÂ© opcional quando se trabalha com agentes que têÂªm poder de execuêÂ§êÂ£o. Os trêÂªs pilares fundamentais sêÂ£o: <span class="text-emerald-400 font-semibold">menor privilêÂ©gio, sandbox e aprovaêÂ§êÂ£o humana</span>.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔒 Segurança básica</h2>
+                    <p class="text-neutral-300 leading-relaxed">Segurança não é opcional quando se trabalha com agentes que têm poder de execução. Os três pilares fundamentais são: <span class="text-emerald-400 font-semibold">menor privilégio, sandbox e aprovação humana</span>.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <!-- Conceito Principal -->
                 <div class="bg-gradient-to-r from-emerald-900/30 to-transparent border border-emerald-500/30 rounded-xl p-6">
-                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Os 3 Pilares da SeguranêÂ§a</h3>
+                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-3">Os 3 Pilares da Segurança</h3>
                     <div class="space-y-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
-                            <p class="text-emerald-400 font-bold">1. PrincêÂ­pio do Menor PrivilêÂ©gio</p>
-                            <p class="text-neutral-400 text-sm mt-1">O agente sêÂ³ deve ter acesso ao que precisa para completar a tarefa atual. Se ele precisa editar cêÂ³digo, nêÂ£o precisa de acesso êÂ  rede. Se precisa rodar testes, nêÂ£o precisa de acesso a arquivos fora do projeto.</p>
+                            <p class="text-emerald-400 font-bold">1. Princípio do Menor Privilégio</p>
+                            <p class="text-neutral-400 text-sm mt-1">O agente só deve ter acesso ao que precisa para completar a tarefa atual. Se ele precisa editar código, não precisa de acesso à rede. Se precisa rodar testes, não precisa de acesso a arquivos fora do projeto.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-emerald-400 font-bold">2. Sandbox</p>
-                            <p class="text-neutral-400 text-sm mt-1">Limitar o ambiente de execuêÂ§êÂ£o do agente. Restrinja acesso a arquivos (apenas o diretêÂ³rio do projeto), rede (apenas quando necessêÂ¡rio) e comandos (whitelist de comandos permitidos).</p>
+                            <p class="text-neutral-400 text-sm mt-1">Limitar o ambiente de execução do agente. Restrinja acesso a arquivos (apenas o diretório do projeto), rede (apenas quando necessário) e comandos (whitelist de comandos permitidos).</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
-                            <p class="text-emerald-400 font-bold">3. AprovaêÂ§êÂ£o Humana (Human-in-the-Loop)</p>
-                            <p class="text-neutral-400 text-sm mt-1">Para aêÂ§êÂµes crêÂ­ticas ê¢â¬â ediêÂ§êÂµes em produêÂ§êÂ£o, commits, deploys, instalaêÂ§êÂ£o de pacotes ê¢â¬â o agente deve pedir aprovaêÂ§êÂ£o explêÂ­cita antes de executar. Nunca automatize completamente aêÂ§êÂµes irreversêÂ­veis.</p>
+                            <p class="text-emerald-400 font-bold">3. Aprovação Humana (Human-in-the-Loop)</p>
+                            <p class="text-neutral-400 text-sm mt-1">Para ações críticas — edições em produção, commits, deploys, instalação de pacotes — o agente deve pedir aprovação explícita antes de executar. Nunca automatize completamente ações irreversíveis.</p>
                         </div>
                     </div>
                 </div>
@@ -474,31 +446,31 @@
                 <!-- Fazer vs Evitar -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ Boas PrêÂ¡ticas</h3>
+                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Boas Práticas</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>Comece com permissêÂµes restritas</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>Abra acesso conforme ganhar confianêÂ§a</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>Use Git para poder reverter qualquer mudanêÂ§a</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>Revise diffs e comandos antes de aprovar</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span>Monitore o que o agente estêÂ¡ fazendo</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Comece com permissões restritas</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Abra acesso conforme ganhar confiança</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Use Git para poder reverter qualquer mudança</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Revise diffs e comandos antes de aprovar</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Monitore o que o agente está fazendo</span></li>
                         </ul>
                     </div>
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢ÂÅ Riscos a Evitar</h3>
+                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">❌ Riscos a Evitar</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Dar acesso root ao agente</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Deixar o agente commitar e pushar sozinho</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Permitir instalaêÂ§êÂ£o de pacotes sem revisêÂ£o</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Expor API keys no contexto do agente</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Ignorar warnings de seguranêÂ§a</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Dar acesso root ao agente</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Deixar o agente commitar e pushar sozinho</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Permitir instalação de pacotes sem revisão</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Expor API keys no contexto do agente</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Ignorar warnings de segurança</span></li>
                         </ul>
                     </div>
                 </div>
 
                 <!-- Dica -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica PrêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Comece com permissêÂµes mêÂ­nimas e abra conforme ganha confianêÂ§a no agente e no seu workflow. êâ° muito mais seguro comeêÂ§ar restrito e relaxar do que comeêÂ§ar aberto e descobrir um problema tarde demais. A Trilha 2 do curso aprofunda arquitetura e seguranêÂ§a de agentes.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica Prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Comece com permissões mínimas e abra conforme ganha confiança no agente e no seu workflow. É muito mais seguro começar restrito e relaxar do que começar aberto e descobrir um problema tarde demais. A Trilha 2 do curso aprofunda arquitetura e segurança de agentes.</p>
                 </div>
             </div>
         </section>
@@ -509,41 +481,41 @@
                 <h2 class="text-2xl font-bold text-white mb-6">Resumo Final</h2>
                 <div class="space-y-3 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Claude Code, Gemini CLI e Codex CLI sêÂ£o as principais opêÂ§êÂµes de agentes em 2026</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Claude Code, Gemini CLI e Codex CLI são as principais opções de agentes em 2026</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Prompts especêÂ­ficos produzem resultados vastamente melhores que prompts genêÂ©ricos</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Prompts específicos produzem resultados vastamente melhores que prompts genéricos</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">RepositêÂ³rios bem organizados permitem que agentes trabalhem melhor</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Repositórios bem organizados permitem que agentes trabalhem melhor</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Sempre revise diffs antes de aceitar ediêÂ§êÂµes do agente</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Sempre revise diffs antes de aceitar edições do agente</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">ExecuêÂ§êÂ£o de comandos deve ser supervisionada (human-in-the-loop)</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Execução de comandos deve ser supervisionada (human-in-the-loop)</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-emerald-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Menor privilêÂ©gio + sandbox + aprovaêÂ§êÂ£o humana = fundamento de seguranêÂ§a</span>
+                        <span class="text-emerald-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Menor privilégio + sandbox + aprovação humana = fundamento de segurança</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-emerald-400 font-semibold">ParabêÂ©ns!</span> VocêÂª completou a Trilha 1 ê¢â¬â Fundamentos da CLI. Agora vocêÂª tem a base necessêÂ¡ria para avanêÂ§ar para a Trilha 2: Arquitetura de Agentes, onde vamos mergulhar na estrutura interna dos agentes, protocolos como MCP, e padrêÂµes de design avanêÂ§ados.</p>
+                    <p class="text-neutral-300"><span class="text-emerald-400 font-semibold">Parabéns!</span> Você completou a Trilha 1 — Fundamentos da CLI. Agora você tem a base necessária para avançar para a Trilha 2: Arquitetura de Agentes, onde vamos mergulhar na estrutura interna dos agentes, protocolos como MCP, e padrões de design avançados.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â Voltar para Trilha
+                        ← Voltar para Trilha
                     </a>
                     <a href="../trilha2/index.html" class="flex-1 text-center px-6 py-3 bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/30 rounded-xl text-emerald-400 font-semibold transition-colors">
-                        Trilha 2: Arquitetura ê¢â â
+                        Trilha 2: Arquitetura →
                     </a>
                 </div>
             </div>

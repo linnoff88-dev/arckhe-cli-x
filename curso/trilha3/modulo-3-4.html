@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 3.4 - ImplementaêÂ§êÂ£o: estado, REPL e saêÂ­da JSON | CLI-x</title>
+    <title>Módulo 3.4 - Implementação: estado, REPL e saída JSON | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -73,35 +73,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -111,11 +83,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -123,7 +95,7 @@
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CLI-Anything</span></a>
                     <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Ecossistema</span></a>
                     <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span></a>
-                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span></a>
+                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span></a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                         <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -137,36 +109,36 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-purple-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-purple-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-purple-400 transition-colors">Trilha 3</a>
             <span>/</span>
-            <span class="text-purple-400">MêÂ³dulo 3.4</span>
+            <span class="text-purple-400">Módulo 3.4</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-purple-900/30 to-transparent rounded-2xl p-8 mb-12 border border-purple-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 3.4</span>
-                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">TêÂ©cnico</span>
+                <span class="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 3.4</span>
+                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Técnico</span>
             </div>
-            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">ImplementaêÂ§êÂ£o: estado, REPL e saêÂ­da JSON</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Como o pipeline gera CLIs com gerenciamento de estado persistente, REPL interativo, saêÂ­da JSON estruturada e integraêÂ§êÂ£o real com o software original.</p>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Implementação: estado, REPL e saída JSON</h1>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Como o pipeline gera CLIs com gerenciamento de estado persistente, REPL interativo, saída JSON estruturada e integração real com o software original.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-purple-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-purple-400 font-bold">40</span>
                     <span class="text-neutral-400 text-sm">Minutos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-purple-400 font-bold">IntermediêÂ¡rio-AvanêÂ§ado</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-purple-400 font-bold">Intermediário-Avançado</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-purple-400 font-bold">TêÂ©cnico</span>
+                    <span class="text-purple-400 font-bold">Técnico</span>
                     <span class="text-neutral-400 text-sm">Tipo</span>
                 </div>
             </div>
@@ -179,23 +151,23 @@
                     <span class="text-purple-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ¾ Gerenciamento de estado</h2>
-                    <p class="text-neutral-300 leading-relaxed">CLIs tradicionais sêÂ£o stateless ê¢â¬â cada comando êÂ© independente. CLI-Anything gera CLIs <span class="text-purple-400 font-semibold">stateful</span>: login persistente, sessêÂ£o mantida, contexto acumulado entre comandos.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">💾 Gerenciamento de estado</h2>
+                    <p class="text-neutral-300 leading-relaxed">CLIs tradicionais são stateless — cada comando é independente. CLI-Anything gera CLIs <span class="text-purple-400 font-semibold">stateful</span>: login persistente, sessão mantida, contexto acumulado entre comandos.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-purple-900/30 to-transparent border border-purple-500/30 rounded-xl p-6">
                     <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider mb-3">Camadas de estado</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">O state management da CLI gerada opera em trêÂªs camadas, do mais efêÂªmero ao mais persistente:</p>
+                    <p class="text-neutral-200 leading-relaxed mb-4">O state management da CLI gerada opera em três camadas, do mais efêmero ao mais persistente:</p>
                     <div class="space-y-3">
                         <div class="flex items-start space-x-3">
                             <div class="bg-purple-500/20 rounded-lg px-3 py-1 flex-shrink-0">
                                 <span class="text-purple-400 font-bold text-sm">L1</span>
                             </div>
                             <div>
-                                <span class="text-neutral-200 font-semibold">SessêÂ£o (memêÂ³ria):</span>
-                                <span class="text-neutral-400 text-sm"> Contexto do REPL atual ê¢â¬â êÂºltimo recurso acessado, resultados em cache, variêÂ¡veis temporêÂ¡rias. Perdido ao fechar o REPL.</span>
+                                <span class="text-neutral-200 font-semibold">Sessão (memória):</span>
+                                <span class="text-neutral-400 text-sm"> Contexto do REPL atual — último recurso acessado, resultados em cache, variáveis temporárias. Perdido ao fechar o REPL.</span>
                             </div>
                         </div>
                         <div class="flex items-start space-x-3">
@@ -204,7 +176,7 @@
                             </div>
                             <div>
                                 <span class="text-neutral-200 font-semibold">Arquivo local (~/.myapp/state.json):</span>
-                                <span class="text-neutral-400 text-sm"> Tokens de auth, preferêÂªncias, projeto ativo, êÂºltimo workspace. Persiste entre sessêÂµes.</span>
+                                <span class="text-neutral-400 text-sm"> Tokens de auth, preferências, projeto ativo, último workspace. Persiste entre sessões.</span>
                             </div>
                         </div>
                         <div class="flex items-start space-x-3">
@@ -213,17 +185,17 @@
                             </div>
                             <div>
                                 <span class="text-neutral-200 font-semibold">Keychain/credential store:</span>
-                                <span class="text-neutral-400 text-sm"> Tokens sensêÂ­veis armazenados no sistema operacional (macOS Keychain, Linux secret-service). MêÂ¡xima seguranêÂ§a.</span>
+                                <span class="text-neutral-400 text-sm"> Tokens sensíveis armazenados no sistema operacional (macOS Keychain, Linux secret-service). Máxima segurança.</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O estado êÂ© crucial para agentes: sem estado, cada comando precisaria re-autenticar, re-selecionar o projeto, re-configurar preferêÂªncias. Com estado, o agente faz <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 text-sm">myapp auth login</code> uma vez e todos os comandos subsequentes herdam a sessêÂ£o. Isso reduz o nêÂºmero de tokens gastos e torna fluxos complexos viêÂ¡veis.</p>
+                <p class="text-neutral-300 leading-relaxed">O estado é crucial para agentes: sem estado, cada comando precisaria re-autenticar, re-selecionar o projeto, re-configurar preferências. Com estado, o agente faz <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 text-sm">myapp auth login</code> uma vez e todos os comandos subsequentes herdam a sessão. Isso reduz o número de tokens gastos e torna fluxos complexos viáveis.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Estado para agentes vs humanos</h3>
-                    <p class="text-neutral-200 leading-relaxed">Humanos geralmente configuram estado uma vez e esquecem. Agentes precisam de <strong>verificaêÂ§êÂ£o explêÂ­cita</strong>: antes de executar um comando, o agente ideal checa <code class="bg-dark-700 px-1 rounded text-purple-400">myapp status</code> para confirmar que estêÂ¡ autenticado e no projeto correto. O CLI gerado inclui esse comando de verificaêÂ§êÂ£o por padrêÂ£o.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Estado para agentes vs humanos</h3>
+                    <p class="text-neutral-200 leading-relaxed">Humanos geralmente configuram estado uma vez e esquecem. Agentes precisam de <strong>verificação explícita</strong>: antes de executar um comando, o agente ideal checa <code class="bg-dark-700 px-1 rounded text-purple-400">myapp status</code> para confirmar que está autenticado e no projeto correto. O CLI gerado inclui esse comando de verificação por padrão.</p>
                 </div>
             </div>
         </section>
@@ -235,8 +207,8 @@
                     <span class="text-purple-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ REPL interativo</h2>
-                    <p class="text-neutral-300 leading-relaxed">O REPL (Read-Eval-Print Loop) êÂ© um modo interativo onde o usuêÂ¡rio ou agente pode executar <span class="text-purple-400 font-semibold">comandos sequenciais sem reiniciar</span> a CLI, mantendo estado e contexto entre cada operaêÂ§êÂ£o.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔄 REPL interativo</h2>
+                    <p class="text-neutral-300 leading-relaxed">O REPL (Read-Eval-Print Loop) é um modo interativo onde o usuário ou agente pode executar <span class="text-purple-400 font-semibold">comandos sequenciais sem reiniciar</span> a CLI, mantendo estado e contexto entre cada operação.</p>
                 </div>
             </div>
 
@@ -249,18 +221,18 @@ $ myapp repl
 Welcome to MyApp CLI v1.0 (type 'help' for commands)
 
 myapp> auth login --email j@x.com
-ê¢Åâ Authenticated as JoêÂ£o (token saved)
+✓ Authenticated as João (token saved)
 
 myapp> users list --format table
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ ID ê¢ââ Name     ê¢ââ Email         ê¢ââ Role   ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¼ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¼ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¼ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¤
-ê¢ââ 1  ê¢ââ JoêÂ£o     ê¢ââ j@x.com       ê¢ââ admin  ê¢ââ
-ê¢ââ 2  ê¢ââ Ana      ê¢ââ a@x.com       ê¢ââ user   ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ´ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ´ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ´ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
+┌────┬──────────┬───────────────┬────────┐
+│ ID │ Name     │ Email         │ Role   │
+├────┼──────────┼───────────────┼────────┤
+│ 1  │ João     │ j@x.com       │ admin  │
+│ 2  │ Ana      │ a@x.com       │ user   │
+└────┴──────────┴───────────────┴────────┘
 
 myapp> tasks create --title "Review PR" --assignee 2
-ê¢Åâ Task #42 created (assigned to Ana)
+✓ Task #42 created (assigned to Ana)
 
 myapp> exit
 Goodbye!</pre>
@@ -273,33 +245,33 @@ Goodbye!</pre>
                         <p class="text-neutral-400 text-xs mt-1">Tab completa comandos, subcomandos, flags e valores de enum</p>
                     </div>
                     <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                        <span class="text-purple-400 font-bold text-sm">HistêÂ³rico</span>
-                        <p class="text-neutral-400 text-xs mt-1">Setas up/down navegam histêÂ³rico, Ctrl+R busca</p>
+                        <span class="text-purple-400 font-bold text-sm">Histórico</span>
+                        <p class="text-neutral-400 text-xs mt-1">Setas up/down navegam histórico, Ctrl+R busca</p>
                     </div>
                     <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                         <span class="text-purple-400 font-bold text-sm">Estado persistido</span>
                         <p class="text-neutral-400 text-xs mt-1">Auth, contexto e resultados anteriores mantidos</p>
                     </div>
                     <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                        <span class="text-purple-400 font-bold text-sm">VariêÂ¡veis de sessêÂ£o</span>
+                        <span class="text-purple-400 font-bold text-sm">Variáveis de sessão</span>
                         <p class="text-neutral-400 text-xs mt-1">$last_id, $last_result para encadear comandos</p>
                     </div>
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  REPL vs comandos avulsos</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 REPL vs comandos avulsos</h3>
                     <div class="space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Comando avulso:</span> <code class="bg-dark-700 px-1 rounded text-purple-400">myapp users list</code> ê¢â¬â stateless, cada execuêÂ§êÂ£o êÂ© independente</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Comando avulso:</span> <code class="bg-dark-700 px-1 rounded text-purple-400">myapp users list</code> — stateless, cada execução é independente</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Modo REPL:</span> <code class="bg-dark-700 px-1 rounded text-purple-400">myapp repl</code> ê¢â â sessêÂ£o contêÂ­nua com estado, ideal para agentes executando mêÂºltiplas operaêÂ§êÂµes</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Modo REPL:</span> <code class="bg-dark-700 px-1 rounded text-purple-400">myapp repl</code> → sessão contínua com estado, ideal para agentes executando múltiplas operações</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Agentes tipicamente usam:</span> comandos avulsos com --format json, mas REPL quando precisam de sessêÂ£o stateful</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Agentes tipicamente usam:</span> comandos avulsos com --format json, mas REPL quando precisam de sessão stateful</span>
                         </div>
                     </div>
                 </div>
@@ -313,8 +285,8 @@ Goodbye!</pre>
                     <span class="text-purple-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÅ  SaêÂ­da JSON estruturada</h2>
-                    <p class="text-neutral-300 leading-relaxed">Toda saêÂ­da da CLI gerada opera em <span class="text-purple-400 font-semibold">dual mode</span>: human-readable (formatado, colorido, tabelas) e machine-readable (JSON puro). Agentes sempre usam o modo JSON.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📊 Saída JSON estruturada</h2>
+                    <p class="text-neutral-300 leading-relaxed">Toda saída da CLI gerada opera em <span class="text-purple-400 font-semibold">dual mode</span>: human-readable (formatado, colorido, tabelas) e machine-readable (JSON puro). Agentes sempre usam o modo JSON.</p>
                 </div>
             </div>
 
@@ -327,7 +299,7 @@ Goodbye!</pre>
   "status": "success",
   "data": {
     "users": [
-      { "id": 1, "name": "JoêÂ£o", "email": "j@x.com", "role": "admin" },
+      { "id": 1, "name": "João", "email": "j@x.com", "role": "admin" },
       { "id": 2, "name": "Ana", "email": "a@x.com", "role": "user" }
     ]
   },
@@ -343,29 +315,29 @@ Goodbye!</pre>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">A estrutura êÂ© sempre a mesma: <code class="bg-dark-700 px-1 rounded text-purple-400">status</code> (success|error), <code class="bg-dark-700 px-1 rounded text-purple-400">data</code> (payload principal), <code class="bg-dark-700 px-1 rounded text-purple-400">metadata</code> (paginaêÂ§êÂ£o, timestamps, comando executado) e <code class="bg-dark-700 px-1 rounded text-purple-400">errors</code> (array de erros com cêÂ³digo e mensagem). Essa consistêÂªncia permite que <span class="text-purple-400 font-semibold">qualquer agente parse o output sem conhecer previamente o schema especêÂ­fico</span> de cada comando.</p>
+                <p class="text-neutral-300 leading-relaxed">A estrutura é sempre a mesma: <code class="bg-dark-700 px-1 rounded text-purple-400">status</code> (success|error), <code class="bg-dark-700 px-1 rounded text-purple-400">data</code> (payload principal), <code class="bg-dark-700 px-1 rounded text-purple-400">metadata</code> (paginação, timestamps, comando executado) e <code class="bg-dark-700 px-1 rounded text-purple-400">errors</code> (array de erros com código e mensagem). Essa consistência permite que <span class="text-purple-400 font-semibold">qualquer agente parse o output sem conhecer previamente o schema específico</span> de cada comando.</p>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ Modo humano (default)</h3>
+                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Modo humano (default)</h3>
                         <div class="bg-dark-800 rounded-lg p-3 font-mono text-xs text-neutral-300">
                             <pre>$ myapp users list
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ ID ê¢ââ Name ê¢ââ Role     ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¼ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¼ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¤
-ê¢ââ 1  ê¢ââ JoêÂ£o ê¢ââ admin    ê¢ââ
-ê¢ââ 2  ê¢ââ Ana  ê¢ââ user     ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ´ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ´ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
+┌────┬──────┬──────────┐
+│ ID │ Name │ Role     │
+├────┼──────┼──────────┤
+│ 1  │ João │ admin    │
+│ 2  │ Ana  │ user     │
+└────┴──────┴──────────┘
 2 users found</pre>
                         </div>
                     </div>
                     <div class="bg-purple-500/10 border border-purple-500/30 rounded-xl p-6">
-                        <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider mb-4">ê°Å¸Â¤â Modo JSON (agentes)</h3>
+                        <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider mb-4">🤖 Modo JSON (agentes)</h3>
                         <div class="bg-dark-800 rounded-lg p-3 font-mono text-xs text-neutral-300">
                             <pre>$ myapp users list --json
 {"status":"success",
  "data":{"users":[
-   {"id":1,"name":"JoêÂ£o"},
+   {"id":1,"name":"João"},
    {"id":2,"name":"Ana"}
  ]},
  "metadata":{"total":2}}</pre>
@@ -382,40 +354,40 @@ Goodbye!</pre>
                     <span class="text-purple-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÅ MêÂ³dulos e subcomandos</h2>
-                    <p class="text-neutral-300 leading-relaxed">O CLI gerado êÂ© organizado em <span class="text-purple-400 font-semibold">mêÂ³dulos</span> ê¢â¬â cada mêÂ³dulo agrupa comandos relacionados a um domêÂ­nio, com lazy loading para performance.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔌 Módulos e subcomandos</h2>
+                    <p class="text-neutral-300 leading-relaxed">O CLI gerado é organizado em <span class="text-purple-400 font-semibold">módulos</span> — cada módulo agrupa comandos relacionados a um domínio, com lazy loading para performance.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-purple-900/30 to-transparent border border-purple-500/30 rounded-xl p-6">
-                    <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider mb-3">Estrutura de mêÂ³dulos têÂ­pica</h3>
+                    <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider mb-3">Estrutura de módulos típica</h3>
                     <div class="bg-dark-800 rounded-lg p-4 font-mono text-sm text-neutral-300 overflow-x-auto">
                         <pre class="whitespace-pre-wrap">
 myapp-cli/
-ê¢âÅê¢ââ¬ê¢ââ¬ bin/
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ myapp.js          # Entry point
-ê¢âÅê¢ââ¬ê¢ââ¬ src/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ commands/
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ auth.js        # myapp auth login|logout|status
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ users.js       # myapp users create|list|get|update|delete
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ tasks.js       # myapp tasks create|list|assign|complete
-ê¢ââ   ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ config.js      # myapp config set|get|list
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ lib/
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ state.js       # State management (L1, L2, L3)
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ output.js      # JSON/table/csv formatter
-ê¢ââ   ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ client.js      # HTTP client for API calls
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ repl.js            # REPL mode
-ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md
-ê¢ââê¢ââ¬ê¢ââ¬ package.json</pre>
+├── bin/
+│   └── myapp.js          # Entry point
+├── src/
+│   ├── commands/
+│   │   ├── auth.js        # myapp auth login|logout|status
+│   │   ├── users.js       # myapp users create|list|get|update|delete
+│   │   ├── tasks.js       # myapp tasks create|list|assign|complete
+│   │   └── config.js      # myapp config set|get|list
+│   ├── lib/
+│   │   ├── state.js       # State management (L1, L2, L3)
+│   │   ├── output.js      # JSON/table/csv formatter
+│   │   └── client.js      # HTTP client for API calls
+│   └── repl.js            # REPL mode
+├── SKILL.md
+└── package.json</pre>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Cada mêÂ³dulo êÂ© carregado sob demanda (lazy loading): quando o usuêÂ¡rio executa <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 text-sm">myapp users list</code>, apenas o mêÂ³dulo <code class="bg-dark-700 px-1 rounded text-purple-400">users.js</code> êÂ© importado. Isso mantêÂ©m o tempo de startup baixo mesmo em CLIs com dezenas de mêÂ³dulos ê¢â¬â importante para agentes que executam centenas de comandos por sessêÂ£o.</p>
+                <p class="text-neutral-300 leading-relaxed">Cada módulo é carregado sob demanda (lazy loading): quando o usuário executa <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 text-sm">myapp users list</code>, apenas o módulo <code class="bg-dark-700 px-1 rounded text-purple-400">users.js</code> é importado. Isso mantém o tempo de startup baixo mesmo em CLIs com dezenas de módulos — importante para agentes que executam centenas de comandos por sessão.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Extensibilidade</h3>
-                    <p class="text-neutral-200 leading-relaxed">A estrutura modular permite que usuêÂ¡rios adicionem novos mêÂ³dulos sem modificar o core da CLI. Basta criar um novo arquivo em <code class="bg-dark-700 px-1 rounded text-purple-400">src/commands/</code> seguindo o padrêÂ£o e registrêÂ¡-lo. Isso facilita iteraêÂ§êÂµes de refinamento: se o pipeline nêÂ£o gerou um comando necessêÂ¡rio, êÂ© simples adicionêÂ¡-lo manualmente.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Extensibilidade</h3>
+                    <p class="text-neutral-200 leading-relaxed">A estrutura modular permite que usuários adicionem novos módulos sem modificar o core da CLI. Basta criar um novo arquivo em <code class="bg-dark-700 px-1 rounded text-purple-400">src/commands/</code> seguindo o padrão e registrá-lo. Isso facilita iterações de refinamento: se o pipeline não gerou um comando necessário, é simples adicioná-lo manualmente.</p>
                 </div>
             </div>
         </section>
@@ -427,8 +399,8 @@ myapp-cli/
                     <span class="text-purple-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê¢Å¡â¢ê¯Â¸Â ConfiguraêÂ§êÂ£o e flags universais</h2>
-                    <p class="text-neutral-300 leading-relaxed">O pipeline gera um conjunto de <span class="text-purple-400 font-semibold">flags universais</span> presentes em todos os comandos, alêÂ©m de flags especêÂ­ficas extraêÂ­das dos parêÂ¢metros de cada funêÂ§êÂ£o original.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">⚙️ Configuração e flags universais</h2>
+                    <p class="text-neutral-300 leading-relaxed">O pipeline gera um conjunto de <span class="text-purple-400 font-semibold">flags universais</span> presentes em todos os comandos, além de flags específicas extraídas dos parâmetros de cada função original.</p>
                 </div>
             </div>
 
@@ -442,46 +414,46 @@ myapp-cli/
                         </div>
                         <div class="flex items-start space-x-3">
                             <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 flex-shrink-0">--format</code>
-                            <span class="text-neutral-300">Formato de saêÂ­da: json | table | csv. Default: table para humanos.</span>
+                            <span class="text-neutral-300">Formato de saída: json | table | csv. Default: table para humanos.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 flex-shrink-0">--dry-run</code>
-                            <span class="text-neutral-300">Simula a operaêÂ§êÂ£o sem executar. Mostra o que seria feito. Essencial para testes.</span>
+                            <span class="text-neutral-300">Simula a operação sem executar. Mostra o que seria feito. Essencial para testes.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 flex-shrink-0">--verbose</code>
-                            <span class="text-neutral-300">Modo debug: mostra requests HTTP, queries SQL, timing de operaêÂ§êÂµes.</span>
+                            <span class="text-neutral-300">Modo debug: mostra requests HTTP, queries SQL, timing de operações.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 flex-shrink-0">--quiet</code>
-                            <span class="text-neutral-300">Suprime outputs nêÂ£o-essenciais. Apenas data ou erros. Para pipelines.</span>
+                            <span class="text-neutral-300">Suprime outputs não-essenciais. Apenas data ou erros. Para pipelines.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 flex-shrink-0">--config</code>
-                            <span class="text-neutral-300">Caminho para arquivo de configuraêÂ§êÂ£o alternativo (~/.myapp/config.json).</span>
+                            <span class="text-neutral-300">Caminho para arquivo de configuração alternativo (~/.myapp/config.json).</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Flags especêÂ­ficas por comando</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-3">AlêÂ©m das flags universais, cada comando recebe flags extraêÂ­das dos parêÂ¢metros da funêÂ§êÂ£o original:</p>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Flags específicas por comando</h3>
+                    <p class="text-neutral-200 leading-relaxed mb-3">Além das flags universais, cada comando recebe flags extraídas dos parâmetros da função original:</p>
                     <div class="space-y-2 text-sm">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200">ParêÂ¢metro <code class="bg-dark-700 px-1 rounded text-purple-400">name: string</code> ê¢â â flag <code class="bg-dark-700 px-1 rounded text-purple-400">--name STRING</code></span>
+                            <span class="text-neutral-200">Parâmetro <code class="bg-dark-700 px-1 rounded text-purple-400">name: string</code> → flag <code class="bg-dark-700 px-1 rounded text-purple-400">--name STRING</code></span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200">ParêÂ¢metro <code class="bg-dark-700 px-1 rounded text-purple-400">isActive: boolean</code> ê¢â â flag <code class="bg-dark-700 px-1 rounded text-purple-400">--active / --no-active</code></span>
+                            <span class="text-neutral-200">Parâmetro <code class="bg-dark-700 px-1 rounded text-purple-400">isActive: boolean</code> → flag <code class="bg-dark-700 px-1 rounded text-purple-400">--active / --no-active</code></span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200">ParêÂ¢metro <code class="bg-dark-700 px-1 rounded text-purple-400">status: "open" | "closed"</code> ê¢â â flag <code class="bg-dark-700 px-1 rounded text-purple-400">--status open|closed</code></span>
+                            <span class="text-neutral-200">Parâmetro <code class="bg-dark-700 px-1 rounded text-purple-400">status: "open" | "closed"</code> → flag <code class="bg-dark-700 px-1 rounded text-purple-400">--status open|closed</code></span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200">ParêÂ¢metro <code class="bg-dark-700 px-1 rounded text-purple-400">limit: number = 50</code> ê¢â â flag <code class="bg-dark-700 px-1 rounded text-purple-400">--limit NUMBER</code> (default: 50)</span>
+                            <span class="text-neutral-200">Parâmetro <code class="bg-dark-700 px-1 rounded text-purple-400">limit: number = 50</code> → flag <code class="bg-dark-700 px-1 rounded text-purple-400">--limit NUMBER</code> (default: 50)</span>
                         </div>
                     </div>
                 </div>
@@ -495,41 +467,41 @@ myapp-cli/
                     <span class="text-purple-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ IntegraêÂ§êÂ£o com o software original</h2>
-                    <p class="text-neutral-300 leading-relaxed">O ponto mais crêÂ­tico de toda a implementaêÂ§êÂ£o: o CLI gerado controla o <span class="text-purple-400 font-semibold">software real</span> ou êÂ© apenas uma simulaêÂ§êÂ£o? A resposta depende da arquitetura do software-alvo.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔗 Integração com o software original</h2>
+                    <p class="text-neutral-300 leading-relaxed">O ponto mais crítico de toda a implementação: o CLI gerado controla o <span class="text-purple-400 font-semibold">software real</span> ou é apenas uma simulação? A resposta depende da arquitetura do software-alvo.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
-                <!-- Timeline de cenêÂ¡rios -->
+                <!-- Timeline de cenários -->
                 <div class="space-y-4">
-                    <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider">3 cenêÂ¡rios de integraêÂ§êÂ£o</h3>
+                    <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider">3 cenários de integração</h3>
                     <div class="relative border-l-2 border-purple-500/30 pl-6 space-y-6">
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-emerald-500 border-2 border-dark-900"></div>
-                            <p class="text-emerald-400 font-bold text-sm">CenêÂ¡rio 1: Software com API (melhor caso)</p>
-                            <p class="text-neutral-300 text-sm">O CLI chama os endpoints REST/GraphQL diretamente. Exemplo: <code class="bg-dark-700 px-1 rounded text-purple-400">fetch("http://localhost:3000/api/users")</code>. IntegraêÂ§êÂ£o real, resultados reais, controle total. O CLI êÂ© um client HTTP tipado.</p>
+                            <p class="text-emerald-400 font-bold text-sm">Cenário 1: Software com API (melhor caso)</p>
+                            <p class="text-neutral-300 text-sm">O CLI chama os endpoints REST/GraphQL diretamente. Exemplo: <code class="bg-dark-700 px-1 rounded text-purple-400">fetch("http://localhost:3000/api/users")</code>. Integração real, resultados reais, controle total. O CLI é um client HTTP tipado.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-purple-500 border-2 border-dark-900"></div>
-                            <p class="text-purple-400 font-bold text-sm">CenêÂ¡rio 2: Software como biblioteca (bom caso)</p>
-                            <p class="text-neutral-300 text-sm">O CLI importa mêÂ³dulos do software e chama funêÂ§êÂµes diretamente. Exemplo: <code class="bg-dark-700 px-1 rounded text-purple-400">const { createUser } = require('../src/services/users')</code>. IntegraêÂ§êÂ£o real, mas requer que o software suporte ser importado como lib.</p>
+                            <p class="text-purple-400 font-bold text-sm">Cenário 2: Software como biblioteca (bom caso)</p>
+                            <p class="text-neutral-300 text-sm">O CLI importa módulos do software e chama funções diretamente. Exemplo: <code class="bg-dark-700 px-1 rounded text-purple-400">const { createUser } = require('../src/services/users')</code>. Integração real, mas requer que o software suporte ser importado como lib.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-red-500 border-2 border-dark-900"></div>
-                            <p class="text-red-400 font-bold text-sm">CenêÂ¡rio 3: Software monolêÂ­tico (caso problemêÂ¡tico)</p>
-                            <p class="text-neutral-300 text-sm">NêÂ£o hêÂ¡ API nem mêÂ³dulos importêÂ¡veis. O pipeline pode gerar mocks que simulam funcionalidade: salvar em arquivo local, manter estado prêÂ³prio, mas sem controlar o software real. O CLI "funciona" mas nêÂ£o estêÂ¡ conectado.</p>
+                            <p class="text-red-400 font-bold text-sm">Cenário 3: Software monolítico (caso problemático)</p>
+                            <p class="text-neutral-300 text-sm">Não há API nem módulos importáveis. O pipeline pode gerar mocks que simulam funcionalidade: salvar em arquivo local, manter estado próprio, mas sem controlar o software real. O CLI "funciona" mas não está conectado.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸Å¡Â¨ Como detectar mock vs real</h3>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">🚨 Como detectar mock vs real</h3>
                     <ul class="space-y-3 text-neutral-200 text-sm">
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Verifique o cêÂ³digo gerado:</strong> procure por <code class="bg-dark-700 px-1 rounded text-purple-400">fetch()</code>, <code class="bg-dark-700 px-1 rounded text-purple-400">require()</code> ou <code class="bg-dark-700 px-1 rounded text-purple-400">import</code> apontando para o software original</span></li>
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Teste cruzado:</strong> crie algo via CLI e verifique se aparece na GUI do software (e vice-versa)</span></li>
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Procure por JSON/SQLite local:</strong> se o CLI armazena dados em arquivo prêÂ³prio em vez de chamar o software, êÂ© mock</span></li>
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Flag de verificaêÂ§êÂ£o:</strong> CLIs bem gerados incluem <code class="bg-dark-700 px-1 rounded text-purple-400">myapp doctor</code> que verifica a conexêÂ£o com o software</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Verifique o código gerado:</strong> procure por <code class="bg-dark-700 px-1 rounded text-purple-400">fetch()</code>, <code class="bg-dark-700 px-1 rounded text-purple-400">require()</code> ou <code class="bg-dark-700 px-1 rounded text-purple-400">import</code> apontando para o software original</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Teste cruzado:</strong> crie algo via CLI e verifique se aparece na GUI do software (e vice-versa)</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Procure por JSON/SQLite local:</strong> se o CLI armazena dados em arquivo próprio em vez de chamar o software, é mock</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Flag de verificação:</strong> CLIs bem gerados incluem <code class="bg-dark-700 px-1 rounded text-purple-400">myapp doctor</code> que verifica a conexão com o software</span></li>
                     </ul>
                 </div>
             </div>
@@ -541,37 +513,37 @@ myapp-cli/
                 <h2 class="text-2xl font-bold text-white mb-6">Resumo Final</h2>
                 <div class="space-y-4 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">CLIs geradas sêÂ£o stateful: sessêÂ£o em memêÂ³ria, arquivo local, keychain ê¢â¬â estado persiste entre comandos</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">CLIs geradas são stateful: sessão em memória, arquivo local, keychain — estado persiste entre comandos</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">REPL interativo com auto-complete, histêÂ³rico e variêÂ¡veis de sessêÂ£o para fluxos complexos</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">REPL interativo com auto-complete, histórico e variáveis de sessão para fluxos complexos</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">SaêÂ­da dual-mode: humano (tabelas coloridas) e mêÂ¡quina (JSON padronizado com status/data/metadata/errors)</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Saída dual-mode: humano (tabelas coloridas) e máquina (JSON padronizado com status/data/metadata/errors)</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Flags universais (--json, --dry-run, --verbose, --quiet) + flags especêÂ­ficas extraêÂ­das das funêÂ§êÂµes originais</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Flags universais (--json, --dry-run, --verbose, --quiet) + flags específicas extraídas das funções originais</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">IntegraêÂ§êÂ£o real depende da arquitetura: API = melhor caso, monolêÂ­tico = risco de mock ê¢â¬â sempre verifique</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Integração real depende da arquitetura: API = melhor caso, monolítico = risco de mock — sempre verifique</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-purple-400 font-semibold">PrêÂ³ximo mêÂ³dulo:</span> Vamos explorar as fases finais ê¢â¬â testes automatizados, documentaêÂ§êÂ£o gerada e o SKILL.md que torna o CLI operêÂ¡vel por agentes LLM.</p>
+                    <p class="text-neutral-300"><span class="text-purple-400 font-semibold">Próximo módulo:</span> Vamos explorar as fases finais — testes automatizados, documentação gerada e o SKILL.md que torna o CLI operável por agentes LLM.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="modulo-3-3.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â MêÂ³dulo Anterior
+                        ← Módulo Anterior
                     </a>
                     <a href="modulo-3-5.html" class="flex-1 text-center px-6 py-3 bg-purple-500/20 hover:bg-purple-500/30 border border-purple-500/30 rounded-xl text-purple-400 font-semibold transition-colors">
-                        PrêÂ³ximo MêÂ³dulo ê¢â â
+                        Próximo Módulo →
                     </a>
                 </div>
             </div>

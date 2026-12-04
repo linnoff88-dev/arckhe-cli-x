@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 2.5 - SaêÂ­da estruturada: JSON, schemas e introspecêÂ§êÂ£o | CLI-x</title>
+    <title>Módulo 2.5 - Saída estruturada: JSON, schemas e introspecção | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -73,35 +73,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -111,11 +83,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -123,7 +95,7 @@
                     <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CLI-Anything</span></a>
                     <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Ecossistema</span></a>
                     <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span></a>
-                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span></a>
+                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span></a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                         <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -137,36 +109,36 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-blue-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-blue-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-blue-400 transition-colors">Trilha 2</a>
             <span>/</span>
-            <span class="text-blue-400">MêÂ³dulo 2.5</span>
+            <span class="text-blue-400">Módulo 2.5</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-blue-900/30 to-transparent rounded-2xl p-8 mb-12 border border-blue-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 2.5</span>
-                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">TêÂ©cnico</span>
+                <span class="px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 2.5</span>
+                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Técnico</span>
             </div>
-            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">SaêÂ­da estruturada: JSON, schemas e introspecêÂ§êÂ£o</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Entenda por que JSON êÂ© a lêÂ­ngua franca dos agentes, como schemas permitem auto-descoberta de APIs, e como CLIs inteligentes como o gws montam comandos dinamicamente a partir de descriêÂ§êÂµes de serviêÂ§o.</p>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Saída estruturada: JSON, schemas e introspecção</h1>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Entenda por que JSON é a língua franca dos agentes, como schemas permitem auto-descoberta de APIs, e como CLIs inteligentes como o gws montam comandos dinamicamente a partir de descrições de serviço.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-blue-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-blue-400 font-bold">30</span>
                     <span class="text-neutral-400 text-sm">Minutos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-blue-400 font-bold">IntermediêÂ¡rio</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-blue-400 font-bold">Intermediário</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-blue-400 font-bold">TêÂ©cnico</span>
+                    <span class="text-blue-400 font-bold">Técnico</span>
                     <span class="text-neutral-400 text-sm">Tipo</span>
                 </div>
             </div>
@@ -179,28 +151,28 @@
                     <span class="text-blue-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÅ  Por que JSON</h2>
-                    <p class="text-neutral-300 leading-relaxed">JSON se tornou a <span class="text-blue-400 font-semibold">lêÂ­ngua franca dos agentes de IA</span> por uma razêÂ£o simples: êÂ© parseêÂ¡vel por mêÂ¡quinas e legêÂ­vel por humanos ao mesmo tempo. Quando um agente precisa processar a saêÂ­da de um comando ou enviar dados para uma API, JSON êÂ© o formato que todo o ecossistema entende.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📊 Por que JSON</h2>
+                    <p class="text-neutral-300 leading-relaxed">JSON se tornou a <span class="text-blue-400 font-semibold">língua franca dos agentes de IA</span> por uma razão simples: é parseável por máquinas e legível por humanos ao mesmo tempo. Quando um agente precisa processar a saída de um comando ou enviar dados para uma API, JSON é o formato que todo o ecossistema entende.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  ComparaêÂ§êÂ£o de formatos</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Comparação de formatos</h3>
                     <div class="space-y-3">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <div class="flex items-center justify-between">
                                 <span class="text-sky-400 font-bold text-sm">JSON</span>
-                                <span class="text-emerald-400 text-xs px-2 py-0.5 bg-emerald-500/10 rounded">PadrêÂ£o dominante</span>
+                                <span class="text-emerald-400 text-xs px-2 py-0.5 bg-emerald-500/10 rounded">Padrão dominante</span>
                             </div>
-                            <p class="text-neutral-400 text-xs mt-1">Universal, nativo em browsers e APIs REST. Suportado por todos os LLMs. ParseêÂ¡vel sem ambiguidade. LimitaêÂ§êÂ£o: nêÂ£o suporta comentêÂ¡rios.</p>
+                            <p class="text-neutral-400 text-xs mt-1">Universal, nativo em browsers e APIs REST. Suportado por todos os LLMs. Parseável sem ambiguidade. Limitação: não suporta comentários.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <div class="flex items-center justify-between">
                                 <span class="text-sky-400 font-bold text-sm">YAML</span>
                                 <span class="text-blue-400 text-xs px-2 py-0.5 bg-blue-500/10 rounded">Config files</span>
                             </div>
-                            <p class="text-neutral-400 text-xs mt-1">Mais legêÂ­vel para humanos. Suporta comentêÂ¡rios. PadrêÂ£o em Kubernetes, GitHub Actions, Docker Compose. Problemas: indentaêÂ§êÂ£o sensêÂ­vel, parsing ambêÂ­guo.</p>
+                            <p class="text-neutral-400 text-xs mt-1">Mais legível para humanos. Suporta comentários. Padrão em Kubernetes, GitHub Actions, Docker Compose. Problemas: indentação sensível, parsing ambíguo.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <div class="flex items-center justify-between">
@@ -214,14 +186,14 @@
                                 <span class="text-sky-400 font-bold text-sm">Protocol Buffers</span>
                                 <span class="text-primary text-xs px-2 py-0.5 bg-primary/10 rounded">Performance</span>
                             </div>
-                            <p class="text-neutral-400 text-xs mt-1">BinêÂ¡rio, compacto, tipado. Usado internamente por Google (gRPC). êâtimo para comunicaêÂ§êÂ£o machine-to-machine. NêÂ£o legêÂ­vel por humanos.</p>
+                            <p class="text-neutral-400 text-xs mt-1">Binário, compacto, tipado. Usado internamente por Google (gRPC). Ótimo para comunicação machine-to-machine. Não legível por humanos.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ JSON e LLMs</h3>
-                    <p class="text-neutral-200 leading-relaxed">LLMs sêÂ£o treinados com imensos volumes de JSON (APIs, configs, datasets). Isso significa que modelos como Claude, Gemini e GPT sêÂ£o extremamente bons em gerar e parsear JSON corretamente. Muitas APIs de LLM oferecem "structured output" mode que garante JSON vêÂ¡lido na resposta. Essa sinergia entre formato e modelo êÂ© um dos motivos pelo qual JSON domina o ecossistema de agentes.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 JSON e LLMs</h3>
+                    <p class="text-neutral-200 leading-relaxed">LLMs são treinados com imensos volumes de JSON (APIs, configs, datasets). Isso significa que modelos como Claude, Gemini e GPT são extremamente bons em gerar e parsear JSON corretamente. Muitas APIs de LLM oferecem "structured output" mode que garante JSON válido na resposta. Essa sinergia entre formato e modelo é um dos motivos pelo qual JSON domina o ecossistema de agentes.</p>
                 </div>
             </div>
         </section>
@@ -233,31 +205,31 @@
                     <span class="text-blue-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ IntrospecêÂ§êÂ£o de schema</h2>
-                    <p class="text-neutral-300 leading-relaxed">APIs que se descrevem permitem que agentes <span class="text-blue-400 font-semibold">descubram automaticamente</span> quais operaêÂ§êÂµes estêÂ£o disponêÂ­veis, quais parêÂ¢metros aceitar e quais formatos de resposta esperar. Isso elimina a necessidade de documentaêÂ§êÂ£o manual e permite CLIs auto-atualizêÂ¡veis.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔍 Introspecção de schema</h2>
+                    <p class="text-neutral-300 leading-relaxed">APIs que se descrevem permitem que agentes <span class="text-blue-400 font-semibold">descubram automaticamente</span> quais operações estão disponíveis, quais parâmetros aceitar e quais formatos de resposta esperar. Isso elimina a necessidade de documentação manual e permite CLIs auto-atualizáveis.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-blue-900/30 to-transparent border border-blue-500/30 rounded-xl p-6">
-                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">PadrêÂµes de introspecêÂ§êÂ£o</h3>
+                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Padrões de introspecção</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">OpenAPI / Swagger</span>
-                            <p class="text-neutral-400 text-xs mt-2">Descreve REST APIs em JSON/YAML. Endpoints, parêÂ¢metros, schemas de request/response. Gera clientes automaticamente.</p>
+                            <p class="text-neutral-400 text-xs mt-2">Descreve REST APIs em JSON/YAML. Endpoints, parâmetros, schemas de request/response. Gera clientes automaticamente.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">JSON Schema</span>
-                            <p class="text-neutral-400 text-xs mt-2">Descreve a estrutura de documentos JSON. Tipos, validaêÂ§êÂµes, valores default. Usado pelo MCP para definir parêÂ¢metros de tools.</p>
+                            <p class="text-neutral-400 text-xs mt-2">Descreve a estrutura de documentos JSON. Tipos, validações, valores default. Usado pelo MCP para definir parâmetros de tools.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">GraphQL Introspection</span>
-                            <p class="text-neutral-400 text-xs mt-2">Query __schema retorna todo o tipo system. O client sabe exatamente o que pode pedir. Auto-documentaêÂ§êÂ£o built-in.</p>
+                            <p class="text-neutral-400 text-xs mt-2">Query __schema retorna todo o tipo system. O client sabe exatamente o que pode pedir. Auto-documentação built-in.</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Para agentes, a introspecêÂ§êÂ£o êÂ© fundamental. Quando um agente se conecta a um MCP server, a primeira coisa que faz êÂ© perguntar: <span class="text-blue-400 font-semibold">"quais tools vocêÂª tem e quais parêÂ¢metros elas aceitam?"</span>. O server responde com JSON Schema descrevendo cada tool. O LLM usa essa descriêÂ§êÂ£o para saber quando e como chamar cada tool ê¢â¬â sem nenhuma documentaêÂ§êÂ£o adicional.</p>
+                <p class="text-neutral-300 leading-relaxed">Para agentes, a introspecção é fundamental. Quando um agente se conecta a um MCP server, a primeira coisa que faz é perguntar: <span class="text-blue-400 font-semibold">"quais tools você tem e quais parâmetros elas aceitam?"</span>. O server responde com JSON Schema descrevendo cada tool. O LLM usa essa descrição para saber quando e como chamar cada tool — sem nenhuma documentação adicional.</p>
             </div>
         </section>
 
@@ -268,8 +240,8 @@
                     <span class="text-blue-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ¹ Discovery Service</h2>
-                    <p class="text-neutral-300 leading-relaxed">O <span class="text-blue-400 font-semibold">Google Discovery Service</span> êÂ© um dos exemplos mais impressionantes de introspecêÂ§êÂ£o em produêÂ§êÂ£o. Ele descreve todas as APIs do Google como JSON schemas, e o gws usa isso para montar sua êÂ¡rvore de comandos dinamicamente em runtime ê¢â¬â sem ter nenhum comando hardcoded.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📋 Discovery Service</h2>
+                    <p class="text-neutral-300 leading-relaxed">O <span class="text-blue-400 font-semibold">Google Discovery Service</span> é um dos exemplos mais impressionantes de introspecção em produção. Ele descreve todas as APIs do Google como JSON schemas, e o gws usa isso para montar sua árvore de comandos dinamicamente em runtime — sem ter nenhum comando hardcoded.</p>
                 </div>
             </div>
 
@@ -281,45 +253,45 @@
                             <span class="text-blue-400 font-bold text-sm">Discovery API</span>
                             <p class="text-neutral-400 text-xs mt-1">Retorna JSON com<br>todos os endpoints</p>
                         </div>
-                        <span class="text-blue-400">ê¢â â</span>
+                        <span class="text-blue-400">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600 text-center">
                             <span class="text-blue-400 font-bold text-sm">Parser</span>
-                            <p class="text-neutral-400 text-xs mt-1">Transforma schema<br>em êÂ¡rvore de comandos</p>
+                            <p class="text-neutral-400 text-xs mt-1">Transforma schema<br>em árvore de comandos</p>
                         </div>
-                        <span class="text-blue-400">ê¢â â</span>
+                        <span class="text-blue-400">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600 text-center">
-                            <span class="text-blue-400 font-bold text-sm">CLI dinêÂ¢mico</span>
+                            <span class="text-blue-400 font-bold text-sm">CLI dinâmico</span>
                             <p class="text-neutral-400 text-xs mt-1">gws calendar events list<br>gws drive files get</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Poder do Discovery</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Poder do Discovery</h3>
                     <p class="text-neutral-200 leading-relaxed mb-3">O Google Discovery Service descreve mais de 300 APIs em um formato padronizado. Isso significa que o gws pode:</p>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <span class="text-sky-400 font-bold text-sm">Auto-atualizar</span>
-                            <p class="text-neutral-400 text-xs mt-1">Quando o Google adiciona um endpoint novo, o gws jêÂ¡ suporta sem precisar de update</p>
+                            <p class="text-neutral-400 text-xs mt-1">Quando o Google adiciona um endpoint novo, o gws já suporta sem precisar de update</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <span class="text-sky-400 font-bold text-sm">Zero hardcode</span>
-                            <p class="text-neutral-400 text-xs mt-1">Nenhum comando êÂ© escrito manualmente ê¢â¬â todos derivam do schema JSON</p>
+                            <p class="text-neutral-400 text-xs mt-1">Nenhum comando é escrito manualmente — todos derivam do schema JSON</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                            <span class="text-sky-400 font-bold text-sm">ValidaêÂ§êÂ£o automêÂ¡tica</span>
-                            <p class="text-neutral-400 text-xs mt-1">ParêÂ¢metros sêÂ£o validados contra o schema antes de enviar a request</p>
+                            <span class="text-sky-400 font-bold text-sm">Validação automática</span>
+                            <p class="text-neutral-400 text-xs mt-1">Parâmetros são validados contra o schema antes de enviar a request</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                            <span class="text-sky-400 font-bold text-sm">Help dinêÂ¢mico</span>
-                            <p class="text-neutral-400 text-xs mt-1">DescriêÂ§êÂµes de parêÂ¢metros e exemplos gerados a partir do schema</p>
+                            <span class="text-sky-400 font-bold text-sm">Help dinâmico</span>
+                            <p class="text-neutral-400 text-xs mt-1">Descrições de parâmetros e exemplos gerados a partir do schema</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Conceito para o futuro</h3>
-                    <p class="text-neutral-200 leading-relaxed">O modelo do gws pode ser aplicado a qualquer API que tenha um schema. Imagine um CLI universal que lêÂª OpenAPI specs e gera comandos para qualquer serviêÂ§o REST. Combine isso com MCP e um agente de IA, e vocêÂª tem um sistema que pode aprender a usar qualquer API automaticamente.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Conceito para o futuro</h3>
+                    <p class="text-neutral-200 leading-relaxed">O modelo do gws pode ser aplicado a qualquer API que tenha um schema. Imagine um CLI universal que lê OpenAPI specs e gera comandos para qualquer serviço REST. Combine isso com MCP e um agente de IA, e você tem um sistema que pode aprender a usar qualquer API automaticamente.</p>
                 </div>
             </div>
         </section>
@@ -331,14 +303,14 @@
                     <span class="text-blue-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ Dry-run e preview</h2>
-                    <p class="text-neutral-300 leading-relaxed">O padrêÂ£o <span class="text-blue-400 font-semibold">--dry-run</span> mostra o que um comando faria sem realmente executar. Para agentes, isso êÂ© essencial: permite simular aêÂ§êÂµes antes de executêÂ¡-las, reduzindo risco e aumentando a confianêÂ§a na automaêÂ§êÂ£o.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔄 Dry-run e preview</h2>
+                    <p class="text-neutral-300 leading-relaxed">O padrão <span class="text-blue-400 font-semibold">--dry-run</span> mostra o que um comando faria sem realmente executar. Para agentes, isso é essencial: permite simular ações antes de executá-las, reduzindo risco e aumentando a confiança na automação.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-blue-900/30 to-transparent border border-blue-500/30 rounded-xl p-6">
-                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Dry-run em aêÂ§êÂ£o</h3>
+                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Dry-run em ação</h3>
                     <div class="space-y-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-blue-400 font-mono text-sm mb-2">$ gws calendar events insert --dry-run --calendar-id primary \</p>
@@ -355,21 +327,21 @@
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-blue-500/10 border border-blue-500/30 rounded-xl p-6">
-                        <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ Quando usar dry-run</h3>
+                        <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Quando usar dry-run</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span>Antes de operaêÂ§êÂµes destrutivas (delete, overwrite)</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span>Para validar parêÂ¢metros sem gastar quota da API</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span>Em pipelines de CI para preview de mudanêÂ§as</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span>Quando o agente nêÂ£o tem certeza da aêÂ§êÂ£o correta</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Antes de operações destrutivas (delete, overwrite)</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Para validar parâmetros sem gastar quota da API</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Em pipelines de CI para preview de mudanças</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Quando o agente não tem certeza da ação correta</span></li>
                         </ul>
                     </div>
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Å¡Â ê¯Â¸Â LimitaêÂ§êÂµes</h3>
+                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">⚠️ Limitações</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Nem todos os CLIs suportam --dry-run</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Dry-run pode nêÂ£o capturar efeitos colaterais</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Estado pode mudar entre dry-run e execuêÂ§êÂ£o real</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>NêÂ£o substitui sandboxing para seguranêÂ§a real</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Nem todos os CLIs suportam --dry-run</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Dry-run pode não capturar efeitos colaterais</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Estado pode mudar entre dry-run e execução real</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Não substitui sandboxing para segurança real</span></li>
                         </ul>
                     </div>
                 </div>
@@ -383,26 +355,26 @@
                     <span class="text-blue-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ Auto-paginaêÂ§êÂ£o</h2>
-                    <p class="text-neutral-300 leading-relaxed">APIs retornam dados paginados ê¢â¬â em vez de enviar 10.000 resultados de uma vez, enviam 100 por pêÂ¡gina com um <span class="text-blue-400 font-semibold">next_page_token</span>. CLIs inteligentes lidam com isso automaticamente, mas precisam de cuidado para nêÂ£o consumir toda a cota da API.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📄 Auto-paginação</h2>
+                    <p class="text-neutral-300 leading-relaxed">APIs retornam dados paginados — em vez de enviar 10.000 resultados de uma vez, enviam 100 por página com um <span class="text-blue-400 font-semibold">next_page_token</span>. CLIs inteligentes lidam com isso automaticamente, mas precisam de cuidado para não consumir toda a cota da API.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-blue-900/30 to-transparent border border-blue-500/30 rounded-xl p-6">
-                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Fluxo de auto-paginaêÂ§êÂ£o</h3>
+                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Fluxo de auto-paginação</h3>
                     <div class="flex flex-col space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0"><span class="text-blue-400 font-bold text-sm">1</span></span>
-                            <span class="text-neutral-200 text-sm">CLI faz request inicial ê¢â â API retorna pêÂ¡gina 1 + nextPageToken</span>
+                            <span class="text-neutral-200 text-sm">CLI faz request inicial → API retorna página 1 + nextPageToken</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0"><span class="text-blue-400 font-bold text-sm">2</span></span>
-                            <span class="text-neutral-200 text-sm">CLI detecta token ê¢â â automaticamente faz request para pêÂ¡gina 2</span>
+                            <span class="text-neutral-200 text-sm">CLI detecta token → automaticamente faz request para página 2</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0"><span class="text-blue-400 font-bold text-sm">3</span></span>
-                            <span class="text-neutral-200 text-sm">Repete atêÂ©: nextPageToken ausente, ou --max-results atingido, ou --pages limit</span>
+                            <span class="text-neutral-200 text-sm">Repete até: nextPageToken ausente, ou --max-results atingido, ou --pages limit</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0"><span class="text-blue-400 font-bold text-sm">4</span></span>
@@ -412,8 +384,8 @@
                 </div>
 
                 <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">ê¢Å¡Â ê¯Â¸Â O perigo da paginaêÂ§êÂ£o sem limites</h3>
-                    <p class="text-neutral-200 leading-relaxed">Um agente que pede "liste todos os emails" sem limite de paginaêÂ§êÂ£o pode fazer centenas de requests, consumir toda a cota da API e gerar custos significativos. O gws resolve isso com <code class="text-blue-400">--max-results</code> para limitar a quantidade total e paginaêÂ§êÂ£o automêÂ¡tica inteligente que respeita rate limits. Sempre defina um teto quando delegar paginaêÂ§êÂ£o a um agente.</p>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">⚠️ O perigo da paginação sem limites</h3>
+                    <p class="text-neutral-200 leading-relaxed">Um agente que pede "liste todos os emails" sem limite de paginação pode fazer centenas de requests, consumir toda a cota da API e gerar custos significativos. O gws resolve isso com <code class="text-blue-400">--max-results</code> para limitar a quantidade total e paginação automática inteligente que respeita rate limits. Sempre defina um teto quando delegar paginação a um agente.</p>
                 </div>
             </div>
         </section>
@@ -425,49 +397,49 @@
                     <span class="text-blue-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Â§Âª ValidaêÂ§êÂ£o e testes</h2>
-                    <p class="text-neutral-300 leading-relaxed">Como garantir que a saêÂ­da de um CLI estêÂ¡ sempre no formato esperado? <span class="text-blue-400 font-semibold">JSON Schema validation</span> e testes de contrato sêÂ£o as ferramentas que garantem que agentes podem confiar na saêÂ­da estruturada das ferramentas que usam.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🧪 Validação e testes</h2>
+                    <p class="text-neutral-300 leading-relaxed">Como garantir que a saída de um CLI está sempre no formato esperado? <span class="text-blue-400 font-semibold">JSON Schema validation</span> e testes de contrato são as ferramentas que garantem que agentes podem confiar na saída estruturada das ferramentas que usam.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-blue-900/30 to-transparent border border-blue-500/30 rounded-xl p-6">
-                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Camadas de validaêÂ§êÂ£o</h3>
+                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Camadas de validação</h3>
                     <div class="space-y-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">1. Schema Validation</span>
-                            <p class="text-neutral-400 text-sm mt-2">Verificar se a saêÂ­da JSON segue o schema declarado. Ferramentas: <code class="text-blue-400">ajv</code> (JavaScript), <code class="text-blue-400">jsonschema</code> (Python), <code class="text-blue-400">zod</code> (TypeScript). Roda em millisegundos, pega erros de tipo e campos faltantes.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Verificar se a saída JSON segue o schema declarado. Ferramentas: <code class="text-blue-400">ajv</code> (JavaScript), <code class="text-blue-400">jsonschema</code> (Python), <code class="text-blue-400">zod</code> (TypeScript). Roda em millisegundos, pega erros de tipo e campos faltantes.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">2. Contract Testing</span>
-                            <p class="text-neutral-400 text-sm mt-2">Garantir que o CLI sempre retorna o mesmo formato. "Se eu chamar <code>gws calendar events list</code>, o resultado sempre tem os campos <code>id</code>, <code>summary</code>, <code>start</code>?" Testes de contrato verificam isso em cada versêÂ£o.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Garantir que o CLI sempre retorna o mesmo formato. "Se eu chamar <code>gws calendar events list</code>, o resultado sempre tem os campos <code>id</code>, <code>summary</code>, <code>start</code>?" Testes de contrato verificam isso em cada versão.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">3. CI para CLIs</span>
-                            <p class="text-neutral-400 text-sm mt-2">Rodar testes automatizados em cada mudanêÂ§a do CLI. Verificar que saêÂ­da JSON nêÂ£o quebrou, que --dry-run funciona, que paginaêÂ§êÂ£o respeita limites. GitHub Actions ou GitLab CI com suite de testes.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Rodar testes automatizados em cada mudança do CLI. Verificar que saída JSON não quebrou, que --dry-run funciona, que paginação respeita limites. GitHub Actions ou GitLab CI com suite de testes.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Ferramentas de validaêÂ§êÂ£o</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Ferramentas de validação</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-sky-400 font-bold text-sm">ajv</span>
-                            <p class="text-neutral-400 text-xs mt-1">JSON Schema validator mais rêÂ¡pido do ecossistema Node.js</p>
+                            <p class="text-neutral-400 text-xs mt-1">JSON Schema validator mais rápido do ecossistema Node.js</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-sky-400 font-bold text-sm">zod</span>
-                            <p class="text-neutral-400 text-xs mt-1">Schema declaration + validation em TypeScript com inferêÂªncia de tipos</p>
+                            <p class="text-neutral-400 text-xs mt-1">Schema declaration + validation em TypeScript com inferência de tipos</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-sky-400 font-bold text-sm">jest / vitest</span>
-                            <p class="text-neutral-400 text-xs mt-1">Test runners com snapshot testing para saêÂ­da JSON de CLIs</p>
+                            <p class="text-neutral-400 text-xs mt-1">Test runners com snapshot testing para saída JSON de CLIs</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">A validaêÂ§êÂ£o êÂ© especialmente importante quando agentes encadeiam mêÂºltiplos CLIs: a saêÂ­da de um vira entrada de outro. Se o formato muda silenciosamente, toda a cadeia quebra. Testes de contrato e CI contêÂ­nuo sêÂ£o a rede de seguranêÂ§a que garante que a composiêÂ§êÂ£o de ferramentas funciona de forma confiêÂ¡vel.</p>
+                <p class="text-neutral-300 leading-relaxed">A validação é especialmente importante quando agentes encadeiam múltiplos CLIs: a saída de um vira entrada de outro. Se o formato muda silenciosamente, toda a cadeia quebra. Testes de contrato e CI contínuo são a rede de segurança que garante que a composição de ferramentas funciona de forma confiável.</p>
             </div>
         </section>
 
@@ -478,41 +450,41 @@
 
                 <div class="space-y-4 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">JSON êÂ© a lêÂ­ngua franca dos agentes ê¢â¬â universal, parseêÂ¡vel e nativo para LLMs</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">JSON é a língua franca dos agentes — universal, parseável e nativo para LLMs</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
+                        <span class="text-blue-400 font-bold">✓</span>
                         <span class="text-neutral-200">OpenAPI, JSON Schema e GraphQL permitem que APIs se auto-descrevam para agentes</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
+                        <span class="text-blue-400 font-bold">✓</span>
                         <span class="text-neutral-200">O Google Discovery Service demonstra o poder de CLIs que montam comandos dinamicamente</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Dry-run permite simular aêÂ§êÂµes antes de executar ê¢â¬â essencial para agentes autêÂ´nomos</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Dry-run permite simular ações antes de executar — essencial para agentes autônomos</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Auto-paginaêÂ§êÂ£o precisa de limites para evitar consumo excessivo de quota</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Auto-paginação precisa de limites para evitar consumo excessivo de quota</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">ValidaêÂ§êÂ£o de schema e testes de contrato garantem saêÂ­da confiêÂ¡vel para composiêÂ§êÂ£o</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Validação de schema e testes de contrato garantem saída confiável para composição</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-blue-400 font-semibold">PrêÂ³xima trilha:</span> Na Trilha 3 ê¢â¬â CLI-Anything ê¢â¬â vamos colocar em prêÂ¡tica os conceitos de arquitetura, transformando qualquer software CLI em ferramenta para agentes de IA.</p>
+                    <p class="text-neutral-300"><span class="text-blue-400 font-semibold">Próxima trilha:</span> Na Trilha 3 — CLI-Anything — vamos colocar em prática os conceitos de arquitetura, transformando qualquer software CLI em ferramenta para agentes de IA.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="modulo-2-4.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â MêÂ³dulo Anterior
+                        ← Módulo Anterior
                     </a>
                     <a href="../trilha3/index.html" class="flex-1 text-center px-6 py-3 bg-blue-500/20 hover:bg-blue-500/30 border border-blue-500/30 rounded-xl text-blue-400 font-semibold transition-colors">
-                        Trilha 3: CLI-Anything ê¢â â
+                        Trilha 3: CLI-Anything →
                     </a>
                 </div>
             </div>

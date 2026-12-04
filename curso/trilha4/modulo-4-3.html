@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 4.3 - Codex CLI e Copilot CLI: OpenAI e GitHub | CLI-x</title>
+    <title>Módulo 4.3 - Codex CLI e Copilot CLI: OpenAI e GitHub | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -73,35 +73,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -111,11 +83,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -123,7 +95,7 @@
                     <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CLI-Anything</span></a>
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Ecossistema</span></a>
                     <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span></a>
-                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span></a>
+                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span></a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                         <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -137,36 +109,36 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-amber-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-amber-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-amber-400 transition-colors">Trilha 4</a>
             <span>/</span>
-            <span class="text-amber-400">MêÂ³dulo 4.3</span>
+            <span class="text-amber-400">Módulo 4.3</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-amber-900/30 to-transparent rounded-2xl p-8 mb-12 border border-amber-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-amber-500/20 text-amber-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 4.3</span>
-                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">AnêÂ¡lise</span>
+                <span class="px-3 py-1 bg-amber-500/20 text-amber-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 4.3</span>
+                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Análise</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Codex CLI e Copilot CLI: OpenAI e GitHub</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Dois agentes terminais complementares: Codex CLI para geraêÂ§êÂ£o e ediêÂ§êÂ£o de cêÂ³digo, Copilot CLI para workflow GitHub completo. Abordagens diferentes para o mesmo objetivo.</p>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Dois agentes terminais complementares: Codex CLI para geração e edição de código, Copilot CLI para workflow GitHub completo. Abordagens diferentes para o mesmo objetivo.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-amber-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-amber-400 font-bold">30</span>
                     <span class="text-neutral-400 text-sm">Minutos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-amber-400 font-bold">IntermediêÂ¡rio</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-amber-400 font-bold">Intermediário</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-amber-400 font-bold">AnêÂ¡lise</span>
+                    <span class="text-amber-400 font-bold">Análise</span>
                     <span class="text-neutral-400 text-sm">Tipo</span>
                 </div>
             </div>
@@ -179,40 +151,40 @@
                     <span class="text-amber-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ¡ Codex CLI</h2>
-                    <p class="text-neutral-300 leading-relaxed">O agente terminal da OpenAI. Roda localmente, inspeciona repositêÂ³rios, edita arquivos e executa comandos. <span class="text-amber-400 font-semibold">Foco em coding assistido</span> com os modelos GPT e Codex por trêÂ¡s.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">💡 Codex CLI</h2>
+                    <p class="text-neutral-300 leading-relaxed">O agente terminal da OpenAI. Roda localmente, inspeciona repositórios, edita arquivos e executa comandos. <span class="text-amber-400 font-semibold">Foco em coding assistido</span> com os modelos GPT e Codex por trás.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
                     <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Conceito Principal</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">Codex CLI êÂ© a resposta da OpenAI ao movimento de agentes terminais. Capacidades centrais:</p>
+                    <p class="text-neutral-200 leading-relaxed mb-4">Codex CLI é a resposta da OpenAI ao movimento de agentes terminais. Capacidades centrais:</p>
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-amber-400 font-bold text-sm">Local</span>
                             <p class="text-neutral-400 text-xs mt-1">Roda no seu terminal</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
-                            <span class="text-amber-400 font-bold text-sm">InspeêÂ§êÂ£o</span>
-                            <p class="text-neutral-400 text-xs mt-1">LêÂª o repo inteiro</p>
+                            <span class="text-amber-400 font-bold text-sm">Inspeção</span>
+                            <p class="text-neutral-400 text-xs mt-1">Lê o repo inteiro</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
-                            <span class="text-amber-400 font-bold text-sm">EdiêÂ§êÂ£o</span>
+                            <span class="text-amber-400 font-bold text-sm">Edição</span>
                             <p class="text-neutral-400 text-xs mt-1">Modifica arquivos</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
-                            <span class="text-amber-400 font-bold text-sm">ExecuêÂ§êÂ£o</span>
+                            <span class="text-amber-400 font-bold text-sm">Execução</span>
                             <p class="text-neutral-400 text-xs mt-1">Roda comandos shell</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O Codex CLI opera com sandbox local por padrêÂ£o, isolando a execuêÂ§êÂ£o de comandos. Usa os modelos mais recentes da OpenAI (GPT-4o, o3, Codex) para entender e gerar cêÂ³digo. Posicionamento: <span class="text-amber-400 font-semibold">foco em geraêÂ§êÂ£o e ediêÂ§êÂ£o de cêÂ³digo</span>, menos em workflow de projeto.</p>
+                <p class="text-neutral-300 leading-relaxed">O Codex CLI opera com sandbox local por padrão, isolando a execução de comandos. Usa os modelos mais recentes da OpenAI (GPT-4o, o3, Codex) para entender e gerar código. Posicionamento: <span class="text-amber-400 font-semibold">foco em geração e edição de código</span>, menos em workflow de projeto.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Diferencial</h3>
-                    <p class="text-neutral-200 leading-relaxed">O Codex CLI tem a vantagem de rodar modelos otimizados para cêÂ³digo. A OpenAI investiu pesadamente em modelos de cêÂ³digo, e o Codex CLI êÂ© o canal direto para acessar essas capacidades no terminal, sem intermediêÂ¡rios.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Diferencial</h3>
+                    <p class="text-neutral-200 leading-relaxed">O Codex CLI tem a vantagem de rodar modelos otimizados para código. A OpenAI investiu pesadamente em modelos de código, e o Codex CLI é o canal direto para acessar essas capacidades no terminal, sem intermediários.</p>
                 </div>
             </div>
         </section>
@@ -224,14 +196,14 @@
                     <span class="text-amber-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Ââ¢ Copilot CLI</h2>
-                    <p class="text-neutral-300 leading-relaxed">GitHub Copilot no terminal ê¢â¬â GA desde fevereiro de 2026. <span class="text-amber-400 font-semibold">IntegraêÂ§êÂ£o profunda com GitHub</span>: PRs, issues, CI/CD, releases. O workflow GitHub completo pelo terminal.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🐙 Copilot CLI</h2>
+                    <p class="text-neutral-300 leading-relaxed">GitHub Copilot no terminal — GA desde fevereiro de 2026. <span class="text-amber-400 font-semibold">Integração profunda com GitHub</span>: PRs, issues, CI/CD, releases. O workflow GitHub completo pelo terminal.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Capacidades GitHub</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Capacidades GitHub</h3>
                     <div class="space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
@@ -239,7 +211,7 @@
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Issues:</span> listar, criar, fechar issues com contexto do cêÂ³digo</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Issues:</span> listar, criar, fechar issues com contexto do código</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
@@ -252,21 +224,21 @@
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O comando <code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">gh copilot</code> transforma o GitHub CLI em um agente inteligente. A diferenêÂ§a fundamental: enquanto <code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">gh pr create</code> êÂ© um comando fixo, <code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">gh copilot</code> aceita linguagem natural: <span class="text-amber-400 font-semibold">"crie uma PR com as mudanêÂ§as do branch feature/login"</span>.</p>
+                <p class="text-neutral-300 leading-relaxed">O comando <code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">gh copilot</code> transforma o GitHub CLI em um agente inteligente. A diferença fundamental: enquanto <code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">gh pr create</code> é um comando fixo, <code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">gh copilot</code> aceita linguagem natural: <span class="text-amber-400 font-semibold">"crie uma PR com as mudanças do branch feature/login"</span>.</p>
 
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">EvoluêÂ§êÂ£o do Copilot</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Evolução do Copilot</h3>
                     <div class="flex flex-col sm:flex-row items-center justify-center space-y-2 sm:space-y-0 sm:space-x-4 text-center">
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">2021</span>
                             <p class="text-neutral-400 text-sm mt-1">Autocomplete no editor</p>
                         </div>
-                        <span class="text-amber-400 text-xl">ê¢â â</span>
+                        <span class="text-amber-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">2024</span>
                             <p class="text-neutral-400 text-sm mt-1">Chat no IDE</p>
                         </div>
-                        <span class="text-amber-400 text-xl">ê¢â â</span>
+                        <span class="text-amber-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">2026</span>
                             <p class="text-neutral-400 text-sm mt-1">Agente no terminal (GA)</p>
@@ -283,34 +255,34 @@
                     <span class="text-amber-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ InspeêÂ§êÂ£o e ediêÂ§êÂ£o</h2>
-                    <p class="text-neutral-300 leading-relaxed">Como cada ferramenta opera repositêÂ³rios ê¢â¬â abordagens complementares para <span class="text-amber-400 font-semibold">inspeêÂ§êÂ£o e modificaêÂ§êÂ£o de cêÂ³digo</span>.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔍 Inspeção e edição</h2>
+                    <p class="text-neutral-300 leading-relaxed">Como cada ferramenta opera repositórios — abordagens complementares para <span class="text-amber-400 font-semibold">inspeção e modificação de código</span>.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">Codex CLI ê¢â¬â Foco: CêÂ³digo</h3>
+                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">Codex CLI — Foco: Código</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Leitura profunda:</strong> analisa arquivos, imports, dependêÂªncias</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>GeraêÂ§êÂ£o:</strong> cria funêÂ§êÂµes, classes, mêÂ³dulos completos</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Refactoring:</strong> reestrutura cêÂ³digo com entendimento semêÂ¢ntico</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Testes:</strong> gera testes unitêÂ¡rios baseados no cêÂ³digo existente</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Leitura profunda:</strong> analisa arquivos, imports, dependências</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Geração:</strong> cria funções, classes, módulos completos</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Refactoring:</strong> reestrutura código com entendimento semântico</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Testes:</strong> gera testes unitários baseados no código existente</span></li>
                         </ul>
                     </div>
                     <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                        <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-4">Copilot CLI ê¢â¬â Foco: Workflow</h3>
+                        <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-4">Copilot CLI — Foco: Workflow</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-sky-400 mt-0.5">ê¢â¬Â¢</span><span><strong>PRs:</strong> cria, revisa, comenta pull requests com contexto</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-sky-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Issues:</strong> gerencia issues e projetos via linguagem natural</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-sky-400 mt-0.5">ê¢â¬Â¢</span><span><strong>CI/CD:</strong> analisa e corrige pipelines com falha</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-sky-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Releases:</strong> automatiza versionamento e changelog</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-sky-400 mt-0.5">•</span><span><strong>PRs:</strong> cria, revisa, comenta pull requests com contexto</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-sky-400 mt-0.5">•</span><span><strong>Issues:</strong> gerencia issues e projetos via linguagem natural</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-sky-400 mt-0.5">•</span><span><strong>CI/CD:</strong> analisa e corrige pipelines com falha</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-sky-400 mt-0.5">•</span><span><strong>Releases:</strong> automatiza versionamento e changelog</span></li>
                         </ul>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">As abordagens sêÂ£o complementares: Codex êÂ© sobre <span class="text-amber-400 font-semibold">gerar e editar cêÂ³digo</span>; Copilot CLI êÂ© sobre <span class="text-amber-400 font-semibold">operar o workflow GitHub</span>. Um time pode usar ambos: Codex para implementar features e Copilot para gerenciar o processo de entrega.</p>
+                <p class="text-neutral-300 leading-relaxed">As abordagens são complementares: Codex é sobre <span class="text-amber-400 font-semibold">gerar e editar código</span>; Copilot CLI é sobre <span class="text-amber-400 font-semibold">operar o workflow GitHub</span>. Um time pode usar ambos: Codex para implementar features e Copilot para gerenciar o processo de entrega.</p>
             </div>
         </section>
 
@@ -321,35 +293,35 @@
                     <span class="text-amber-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ IntegraêÂ§êÂ£o GitHub</h2>
-                    <p class="text-neutral-300 leading-relaxed">Copilot CLI brilha na integraêÂ§êÂ£o com GitHub ê¢â¬â <span class="text-amber-400 font-semibold">o agente que fala "GitHub nativo"</span>. Codex opera mais no nêÂ­vel de cêÂ³digo, sem a camada de projeto.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔗 Integração GitHub</h2>
+                    <p class="text-neutral-300 leading-relaxed">Copilot CLI brilha na integração com GitHub — <span class="text-amber-400 font-semibold">o agente que fala "GitHub nativo"</span>. Codex opera mais no nível de código, sem a camada de projeto.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">gh copilot em aêÂ§êÂ£o</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">gh copilot em ação</h3>
                     <div class="space-y-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <p class="text-amber-400 font-mono text-sm mb-1">gh copilot "crie uma PR para a feature de login"</p>
-                            <p class="text-neutral-400 text-sm">ê¢â â Analisa o branch, gera têÂ­tulo e descriêÂ§êÂ£o, cria a PR no GitHub</p>
+                            <p class="text-neutral-400 text-sm">→ Analisa o branch, gera título e descrição, cria a PR no GitHub</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
-                            <p class="text-amber-400 font-mono text-sm mb-1">gh copilot "por que o CI falhou na êÂºltima PR?"</p>
-                            <p class="text-neutral-400 text-sm">ê¢â â Analisa logs das Actions, identifica o erro, sugere correêÂ§êÂ£o</p>
+                            <p class="text-amber-400 font-mono text-sm mb-1">gh copilot "por que o CI falhou na última PR?"</p>
+                            <p class="text-neutral-400 text-sm">→ Analisa logs das Actions, identifica o erro, sugere correção</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
-                            <p class="text-amber-400 font-mono text-sm mb-1">gh copilot "quais issues estêÂ£o abertas para v2.0?"</p>
-                            <p class="text-neutral-400 text-sm">ê¢â â Filtra issues por milestone, agrupa por label, apresenta resumo</p>
+                            <p class="text-amber-400 font-mono text-sm mb-1">gh copilot "quais issues estão abertas para v2.0?"</p>
+                            <p class="text-neutral-400 text-sm">→ Filtra issues por milestone, agrupa por label, apresenta resumo</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">A diferenêÂ§a fundamental: <span class="text-amber-400 font-semibold">Copilot = workflow, Codex = cêÂ³digo</span>. Copilot CLI êÂ© um agente GitHub que entende o contexto do projeto (issues, PRs, branches, actions). Codex CLI êÂ© um agente de cêÂ³digo que entende a estrutura do repositêÂ³rio. A integraêÂ§êÂ£o GitHub do Copilot êÂ© imbatêÂ­vel por design ê¢â¬â êÂ© o mesmo ecossistema.</p>
+                <p class="text-neutral-300 leading-relaxed">A diferença fundamental: <span class="text-amber-400 font-semibold">Copilot = workflow, Codex = código</span>. Copilot CLI é um agente GitHub que entende o contexto do projeto (issues, PRs, branches, actions). Codex CLI é um agente de código que entende a estrutura do repositório. A integração GitHub do Copilot é imbatível por design — é o mesmo ecossistema.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Insight prêÂ¡tico</h3>
-                    <p class="text-neutral-200 leading-relaxed">Se seu time vive no GitHub (issues, PRs, Actions, Projects), o Copilot CLI êÂ© a escolha natural para automaêÂ§êÂ£o de workflow. Mas para tarefas de coding pesado (refactoring grande, migraêÂ§êÂ£o de framework), um agente dedicado a cêÂ³digo (Codex, Claude Code) pode ser mais eficiente.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Insight prático</h3>
+                    <p class="text-neutral-200 leading-relaxed">Se seu time vive no GitHub (issues, PRs, Actions, Projects), o Copilot CLI é a escolha natural para automação de workflow. Mas para tarefas de coding pesado (refactoring grande, migração de framework), um agente dedicado a código (Codex, Claude Code) pode ser mais eficiente.</p>
                 </div>
             </div>
         </section>
@@ -361,17 +333,17 @@
                     <span class="text-amber-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê¢Å¡âê¯Â¸Â Comparativo têÂ©cnico</h2>
-                    <p class="text-neutral-300 leading-relaxed">Codex CLI vs Copilot CLI vs Claude Code ê¢â¬â <span class="text-amber-400 font-semibold">lado a lado nos critêÂ©rios que importam</span>.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">⚖️ Comparativo técnico</h2>
+                    <p class="text-neutral-300 leading-relaxed">Codex CLI vs Copilot CLI vs Claude Code — <span class="text-amber-400 font-semibold">lado a lado nos critérios que importam</span>.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Comparativo</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Comparativo</h3>
                     <div class="space-y-4">
                         <div class="grid grid-cols-4 gap-2 text-sm">
-                            <div class="font-semibold text-sky-400">CritêÂ©rio</div>
+                            <div class="font-semibold text-sky-400">Critério</div>
                             <div class="font-semibold text-sky-400">Codex CLI</div>
                             <div class="font-semibold text-sky-400">Copilot CLI</div>
                             <div class="font-semibold text-sky-400">Claude Code</div>
@@ -392,7 +364,7 @@
                             <div class="text-neutral-400">Sandbox</div>
                             <div class="text-neutral-200">Local (container)</div>
                             <div class="text-neutral-200">GitHub-scoped</div>
-                            <div class="text-neutral-200">AprovaêÂ§êÂ£o/permissêÂµes</div>
+                            <div class="text-neutral-200">Aprovação/permissões</div>
                         </div>
                         <div class="grid grid-cols-4 gap-2 text-sm border-t border-dark-600 pt-2">
                             <div class="text-neutral-400">Foco</div>
@@ -401,7 +373,7 @@
                             <div class="text-neutral-200">Dev multi-etapa</div>
                         </div>
                         <div class="grid grid-cols-4 gap-2 text-sm border-t border-dark-600 pt-2">
-                            <div class="text-neutral-400">PreêÂ§o</div>
+                            <div class="text-neutral-400">Preço</div>
                             <div class="text-neutral-200">API key OpenAI</div>
                             <div class="text-neutral-200">Copilot license</div>
                             <div class="text-neutral-200">API key Anthropic</div>
@@ -409,7 +381,7 @@
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Cada ferramenta otimiza para um perfil diferente. NêÂ£o existe "melhor" universal ê¢â¬â existe o <span class="text-amber-400 font-semibold">melhor para o seu caso de uso</span>. A tendêÂªncia êÂ© que times usem mais de um agente CLI, cada um para o que faz melhor.</p>
+                <p class="text-neutral-300 leading-relaxed">Cada ferramenta otimiza para um perfil diferente. Não existe "melhor" universal — existe o <span class="text-amber-400 font-semibold">melhor para o seu caso de uso</span>. A tendência é que times usem mais de um agente CLI, cada um para o que faz melhor.</p>
             </div>
         </section>
 
@@ -420,37 +392,37 @@
                     <span class="text-amber-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Å½Â¯ Quando usar qual</h2>
-                    <p class="text-neutral-300 leading-relaxed">Guia prêÂ¡tico: <span class="text-amber-400 font-semibold">qual agente CLI para cada cenêÂ¡rio</span>. A decisêÂ£o depende do workflow do time.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🎯 Quando usar qual</h2>
+                    <p class="text-neutral-300 leading-relaxed">Guia prático: <span class="text-amber-400 font-semibold">qual agente CLI para cada cenário</span>. A decisão depende do workflow do time.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Matriz de decisêÂ£o</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Matriz de decisão</h3>
                     <div class="space-y-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
-                            <span class="text-amber-400 font-bold text-sm">GeraêÂ§êÂ£o/ediêÂ§êÂ£o de cêÂ³digo pura</span>
-                            <p class="text-neutral-300 text-sm mt-1">ê¢â â <strong>Codex CLI</strong> ê¢â¬â modelos otimizados para cêÂ³digo, sandbox local, foco em implementaêÂ§êÂ£o</p>
+                            <span class="text-amber-400 font-bold text-sm">Geração/edição de código pura</span>
+                            <p class="text-neutral-300 text-sm mt-1">→ <strong>Codex CLI</strong> — modelos otimizados para código, sandbox local, foco em implementação</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-amber-400 font-bold text-sm">Workflow GitHub completo</span>
-                            <p class="text-neutral-300 text-sm mt-1">ê¢â â <strong>Copilot CLI</strong> ê¢â¬â PRs, issues, Actions, releases. IntegraêÂ§êÂ£o nativa imbatêÂ­vel</p>
+                            <p class="text-neutral-300 text-sm mt-1">→ <strong>Copilot CLI</strong> — PRs, issues, Actions, releases. Integração nativa imbatível</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-amber-400 font-bold text-sm">Projetos complexos, multi-etapa</span>
-                            <p class="text-neutral-300 text-sm mt-1">ê¢â â <strong>Claude Code</strong> ê¢â¬â contexto longo, MCP extensêÂ­vel, revisêÂ£o via diffs, memêÂ³ria persistente</p>
+                            <p class="text-neutral-300 text-sm mt-1">→ <strong>Claude Code</strong> — contexto longo, MCP extensível, revisão via diffs, memória persistente</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-amber-400 font-bold text-sm">Ecossistema Google</span>
-                            <p class="text-neutral-300 text-sm mt-1">ê¢â â <strong>Gemini CLI</strong> ê¢â¬â integraêÂ§êÂ£o Google Cloud/Workspace, extensêÂµes ricas</p>
+                            <p class="text-neutral-300 text-sm mt-1">→ <strong>Gemini CLI</strong> — integração Google Cloud/Workspace, extensões ricas</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ RecomendaêÂ§êÂ£o pragmêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">NêÂ£o trate a escolha como exclusiva. A maioria dos times vai usar 2-3 agentes CLI: um para coding (Claude Code ou Codex), um para workflow (Copilot CLI), e possivelmente um para automaêÂ§êÂ£o de infraestrutura (Gemini CLI). A pergunta nêÂ£o êÂ© "qual?" mas "qual para cada tarefa?".</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Recomendação pragmática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Não trate a escolha como exclusiva. A maioria dos times vai usar 2-3 agentes CLI: um para coding (Claude Code ou Codex), um para workflow (Copilot CLI), e possivelmente um para automação de infraestrutura (Gemini CLI). A pergunta não é "qual?" mas "qual para cada tarefa?".</p>
                 </div>
             </div>
         </section>
@@ -461,37 +433,37 @@
                 <h2 class="text-2xl font-bold text-white mb-6">Resumo Final</h2>
                 <div class="space-y-4 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Codex CLI da OpenAI foca em geraêÂ§êÂ£o e ediêÂ§êÂ£o de cêÂ³digo com modelos otimizados e sandbox local</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Codex CLI da OpenAI foca em geração e edição de código com modelos otimizados e sandbox local</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Copilot CLI traz o workflow GitHub completo para o terminal ê¢â¬â PRs, issues, CI/CD, releases via linguagem natural</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Copilot CLI traz o workflow GitHub completo para o terminal — PRs, issues, CI/CD, releases via linguagem natural</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Abordagens complementares: Codex = cêÂ³digo, Copilot = workflow. Muitos times usarêÂ£o ambos</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Abordagens complementares: Codex = código, Copilot = workflow. Muitos times usarão ambos</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Copilot CLI êÂ© imbatêÂ­vel para integraêÂ§êÂ£o GitHub nativa; Codex compete com Claude Code em coding</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Copilot CLI é imbatível para integração GitHub nativa; Codex compete com Claude Code em coding</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">A decisêÂ£o depende do workflow: escolha pelo caso de uso, nêÂ£o pela marca</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">A decisão depende do workflow: escolha pelo caso de uso, não pela marca</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-amber-400 font-semibold">PrêÂ³ximo mêÂ³dulo:</span> Vamos explorar gws ê¢â¬â o Google Workspace CLI que transforma Drive, Gmail, Calendar e mais em superfêÂ­cie agent-native.</p>
+                    <p class="text-neutral-300"><span class="text-amber-400 font-semibold">Próximo módulo:</span> Vamos explorar gws — o Google Workspace CLI que transforma Drive, Gmail, Calendar e mais em superfície agent-native.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="modulo-4-2.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â MêÂ³dulo Anterior
+                        ← Módulo Anterior
                     </a>
                     <a href="modulo-4-4.html" class="flex-1 text-center px-6 py-3 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/30 rounded-xl text-amber-400 font-semibold transition-colors">
-                        PrêÂ³ximo MêÂ³dulo ê¢â â
+                        Próximo Módulo →
                     </a>
                 </div>
             </div>

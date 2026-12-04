@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 3.1 - O que êÂ© CLI-Anything e por que êÂ© disruptivo | CLI-x</title>
+    <title>Módulo 3.1 - O que é CLI-Anything e por que é disruptivo | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -73,35 +73,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -111,11 +83,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -123,7 +95,7 @@
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CLI-Anything</span></a>
                     <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Ecossistema</span></a>
                     <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span></a>
-                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span></a>
+                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span></a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                         <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -137,33 +109,33 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-purple-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-purple-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-purple-400 transition-colors">Trilha 3</a>
             <span>/</span>
-            <span class="text-purple-400">MêÂ³dulo 3.1</span>
+            <span class="text-purple-400">Módulo 3.1</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-purple-900/30 to-transparent rounded-2xl p-8 mb-12 border border-purple-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 3.1</span>
+                <span class="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 3.1</span>
                 <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Conceitual</span>
             </div>
-            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">O que êÂ© CLI-Anything e por que êÂ© disruptivo</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">CLI-Anything propêÂµe uma tese radical: qualquer software pode ser transformado em CLI agent-native por meio de uma pipeline automatizada de 7 fases orquestrada por um agente LLM.</p>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">O que é CLI-Anything e por que é disruptivo</h1>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">CLI-Anything propõe uma tese radical: qualquer software pode ser transformado em CLI agent-native por meio de uma pipeline automatizada de 7 fases orquestrada por um agente LLM.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-purple-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-purple-400 font-bold">35</span>
                     <span class="text-neutral-400 text-sm">Minutos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-purple-400 font-bold">IntermediêÂ¡rio-AvanêÂ§ado</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-purple-400 font-bold">Intermediário-Avançado</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-purple-400 font-bold">Conceitual</span>
@@ -179,8 +151,8 @@
                     <span class="text-purple-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Å¡â¬ A tese radical</h2>
-                    <p class="text-neutral-300 leading-relaxed">CLI-Anything propêÂµe que <span class="text-purple-400 font-semibold">qualquer software pode ser transformado em CLI agent-native</span>. NêÂ£o êÂ© um wrapper sobre APIs existentes, nêÂ£o êÂ© scraping de interface grêÂ¡fica ê¢â¬â êÂ© anêÂ¡lise profunda do cêÂ³digo-fonte para gerar uma interface de linha de comando real e funcional.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🚀 A tese radical</h2>
+                    <p class="text-neutral-300 leading-relaxed">CLI-Anything propõe que <span class="text-purple-400 font-semibold">qualquer software pode ser transformado em CLI agent-native</span>. Não é um wrapper sobre APIs existentes, não é scraping de interface gráfica — é análise profunda do código-fonte para gerar uma interface de linha de comando real e funcional.</p>
                 </div>
             </div>
 
@@ -188,18 +160,18 @@
                 <!-- Conceito Principal -->
                 <div class="bg-gradient-to-r from-purple-900/30 to-transparent border border-purple-500/30 rounded-xl p-6">
                     <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider mb-3">Conceito Principal</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">O projeto CLI-Anything, desenvolvido pelo HKUDS (Hong Kong University of Data Science), representa uma mudanêÂ§a fundamental na forma como pensamos sobre interfaces de software:</p>
+                    <p class="text-neutral-200 leading-relaxed mb-4">O projeto CLI-Anything, desenvolvido pelo HKUDS (Hong Kong University of Data Science), representa uma mudança fundamental na forma como pensamos sobre interfaces de software:</p>
                     <div class="flex flex-col sm:flex-row items-center justify-center space-y-2 sm:space-y-0 sm:space-x-4 text-center">
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
-                            <span class="text-purple-400 font-bold">CêÂ³digo-fonte</span>
-                            <p class="text-neutral-400 text-sm mt-1">Qualquer repositêÂ³rio</p>
+                            <span class="text-purple-400 font-bold">Código-fonte</span>
+                            <p class="text-neutral-400 text-sm mt-1">Qualquer repositório</p>
                         </div>
-                        <span class="text-purple-400 text-xl">ê¢â â</span>
+                        <span class="text-purple-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
-                            <span class="text-purple-400 font-bold">AnêÂ¡lise LLM</span>
+                            <span class="text-purple-400 font-bold">Análise LLM</span>
                             <p class="text-neutral-400 text-sm mt-1">Pipeline de 7 fases</p>
                         </div>
-                        <span class="text-purple-400 text-xl">ê¢â â</span>
+                        <span class="text-purple-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-purple-400 font-bold">CLI completa</span>
                             <p class="text-neutral-400 text-sm mt-1">Pronta para agentes</p>
@@ -207,12 +179,12 @@
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O repositêÂ³rio original estêÂ¡ em <span class="text-purple-400 font-semibold">github.com/HKUDS/CLI-Anything</span>. O projeto trata o problema de que a maioria dos softwares do mundo foi construêÂ­da com interfaces grêÂ¡ficas ê¢â¬â botêÂµes, menus, formulêÂ¡rios ê¢â¬â que sêÂ£o inacessêÂ­veis para agentes de IA. A soluêÂ§êÂ£o nêÂ£o êÂ© ensinar agentes a clicar em pixels (como fazem projetos de computer use), mas sim gerar uma interface nativa para eles: a CLI.</p>
+                <p class="text-neutral-300 leading-relaxed">O repositório original está em <span class="text-purple-400 font-semibold">github.com/HKUDS/CLI-Anything</span>. O projeto trata o problema de que a maioria dos softwares do mundo foi construída com interfaces gráficas — botões, menus, formulários — que são inacessíveis para agentes de IA. A solução não é ensinar agentes a clicar em pixels (como fazem projetos de computer use), mas sim gerar uma interface nativa para eles: a CLI.</p>
 
-                <!-- Dica PrêÂ¡tica -->
+                <!-- Dica Prática -->
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Por que isso importa</h3>
-                    <p class="text-neutral-200 leading-relaxed">Pense na quantidade de software corporativo que existe sem API pêÂºblica: ERPs, sistemas legados, ferramentas internas. CLI-Anything abre a possibilidade de tornar TUDO isso operêÂ¡vel por agentes, sem que os mantenedores originais precisem fazer nada. Isso êÂ© disruptivo porque desamarra a dependêÂªncia de APIs e interfaces documentadas.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Por que isso importa</h3>
+                    <p class="text-neutral-200 leading-relaxed">Pense na quantidade de software corporativo que existe sem API pública: ERPs, sistemas legados, ferramentas internas. CLI-Anything abre a possibilidade de tornar TUDO isso operável por agentes, sem que os mantenedores originais precisem fazer nada. Isso é disruptivo porque desamarra a dependência de APIs e interfaces documentadas.</p>
                 </div>
             </div>
         </section>
@@ -224,52 +196,52 @@
                     <span class="text-purple-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ De GUI para CLI ê¢â¬â Por que agentes nêÂ£o "veem" pixels</h2>
-                    <p class="text-neutral-300 leading-relaxed">Agentes de IA operam via texto. Uma GUI tem botêÂµes, menus e formulêÂ¡rios visuais ê¢â¬â um agente precisa de <span class="text-purple-400 font-semibold">comandos, parêÂ¢metros e saêÂ­da parseêÂ¡vel</span>. CLI-Anything automatiza essa traduêÂ§êÂ£o.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔄 De GUI para CLI — Por que agentes não "veem" pixels</h2>
+                    <p class="text-neutral-300 leading-relaxed">Agentes de IA operam via texto. Uma GUI tem botões, menus e formulários visuais — um agente precisa de <span class="text-purple-400 font-semibold">comandos, parâmetros e saída parseável</span>. CLI-Anything automatiza essa tradução.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-purple-900/30 to-transparent border border-purple-500/30 rounded-xl p-6">
-                    <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider mb-3">Pipeline de traduêÂ§êÂ£o</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">O mapeamento GUI ê¢â â CLI segue uma cadeia semêÂ¢ntica precisa:</p>
+                    <h3 class="text-purple-400 font-bold text-sm uppercase tracking-wider mb-3">Pipeline de tradução</h3>
+                    <p class="text-neutral-200 leading-relaxed mb-4">O mapeamento GUI → CLI segue uma cadeia semântica precisa:</p>
                     <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-purple-400 font-bold text-sm">GUI</span>
-                            <p class="text-neutral-400 text-xs mt-1">BotêÂµes, menus, formulêÂ¡rios</p>
+                            <p class="text-neutral-400 text-xs mt-1">Botões, menus, formulários</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
-                            <span class="text-purple-400 font-bold text-sm">AêÂ§êÂµes mapeêÂ¡veis</span>
-                            <p class="text-neutral-400 text-xs mt-1">FunêÂ§êÂµes no cêÂ³digo-fonte</p>
+                            <span class="text-purple-400 font-bold text-sm">Ações mapeáveis</span>
+                            <p class="text-neutral-400 text-xs mt-1">Funções no código-fonte</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-purple-400 font-bold text-sm">Comandos CLI</span>
                             <p class="text-neutral-400 text-xs mt-1">Verbos + flags + args</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
-                            <span class="text-purple-400 font-bold text-sm">SaêÂ­da JSON</span>
-                            <p class="text-neutral-400 text-xs mt-1">ParseêÂ¡vel por agentes</p>
+                            <span class="text-purple-400 font-bold text-sm">Saída JSON</span>
+                            <p class="text-neutral-400 text-xs mt-1">Parseável por agentes</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O problema com abordagens como "computer use" (onde o agente literalmente vêÂª a tela e clica) êÂ© que elas sêÂ£o <span class="text-purple-400 font-semibold">lentas, frêÂ¡geis e propensas a erro</span>. Uma mudanêÂ§a de pixel na interface quebra o fluxo inteiro. JêÂ¡ uma CLI êÂ© estêÂ¡vel: o comando <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 text-sm">app users list --format json</code> vai funcionar independente de qual tema visual o software usa.</p>
+                <p class="text-neutral-300 leading-relaxed">O problema com abordagens como "computer use" (onde o agente literalmente vê a tela e clica) é que elas são <span class="text-purple-400 font-semibold">lentas, frágeis e propensas a erro</span>. Uma mudança de pixel na interface quebra o fluxo inteiro. Já uma CLI é estável: o comando <code class="bg-dark-700 px-2 py-0.5 rounded text-purple-400 text-sm">app users list --format json</code> vai funcionar independente de qual tema visual o software usa.</p>
 
                 <!-- Dados -->
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Comparativo de latêÂªncia</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Comparativo de latência</h3>
                     <div class="space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">CLI direta:</span> ~50ms por operaêÂ§êÂ£o ê¢â¬â o agente envia comando e recebe JSON</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">CLI direta:</span> ~50ms por operação — o agente envia comando e recebe JSON</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Computer Use:</span> ~3-8 segundos por operaêÂ§êÂ£o ê¢â¬â screenshot, anêÂ¡lise visual, clique, espera</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Computer Use:</span> ~3-8 segundos por operação — screenshot, análise visual, clique, espera</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">DiferenêÂ§a:</span> CLI êÂ© 60-160x mais rêÂ¡pida e determinêÂ­stica ê¢â¬â sem ambiguidade visual</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Diferença:</span> CLI é 60-160x mais rápida e determinística — sem ambiguidade visual</span>
                         </div>
                     </div>
                 </div>
@@ -283,8 +255,8 @@
                     <span class="text-purple-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Ââê¯Â¸Â Arquitetura geral ê¢â¬â Pipeline de 7 fases</h2>
-                    <p class="text-neutral-300 leading-relaxed">A transformaêÂ§êÂ£o de software em CLI nêÂ£o êÂ© mêÂ¡gica ê¢â¬â êÂ© um pipeline automatizado com <span class="text-purple-400 font-semibold">7 fases bem definidas</span>, cada uma alimentando a prêÂ³xima, orquestrada por um agente LLM.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🏗️ Arquitetura geral — Pipeline de 7 fases</h2>
+                    <p class="text-neutral-300 leading-relaxed">A transformação de software em CLI não é mágica — é um pipeline automatizado com <span class="text-purple-400 font-semibold">7 fases bem definidas</span>, cada uma alimentando a próxima, orquestrada por um agente LLM.</p>
                 </div>
             </div>
 
@@ -295,43 +267,43 @@
                     <div class="relative border-l-2 border-purple-500/30 pl-6 space-y-6">
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-purple-500 border-2 border-dark-900"></div>
-                            <p class="text-purple-400 font-bold text-sm">Fase 1 ê¢â¬â Clone e PreparaêÂ§êÂ£o</p>
-                            <p class="text-neutral-300 text-sm">Clona o repositêÂ³rio, identifica linguagem, framework, estrutura de diretêÂ³rios. Gera um manifest inicial.</p>
+                            <p class="text-purple-400 font-bold text-sm">Fase 1 — Clone e Preparação</p>
+                            <p class="text-neutral-300 text-sm">Clona o repositório, identifica linguagem, framework, estrutura de diretórios. Gera um manifest inicial.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-purple-500 border-2 border-dark-900"></div>
-                            <p class="text-purple-400 font-bold text-sm">Fase 2 ê¢â¬â AnêÂ¡lise Arquitetural</p>
-                            <p class="text-neutral-300 text-sm">AnêÂ¡lise estêÂ¡tica profunda: mêÂ³dulos, classes, funêÂ§êÂµes, dependêÂªncias, fluxos de dados. Identifica pontos de entrada.</p>
+                            <p class="text-purple-400 font-bold text-sm">Fase 2 — Análise Arquitetural</p>
+                            <p class="text-neutral-300 text-sm">Análise estática profunda: módulos, classes, funções, dependências, fluxos de dados. Identifica pontos de entrada.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-purple-500 border-2 border-dark-900"></div>
-                            <p class="text-purple-400 font-bold text-sm">Fase 3 ê¢â¬â Design do CLI</p>
-                            <p class="text-neutral-300 text-sm">Traduz funcionalidades em êÂ¡rvore de comandos: subcomandos, flags, argumentos, tipos, validaêÂ§êÂ£o.</p>
+                            <p class="text-purple-400 font-bold text-sm">Fase 3 — Design do CLI</p>
+                            <p class="text-neutral-300 text-sm">Traduz funcionalidades em árvore de comandos: subcomandos, flags, argumentos, tipos, validação.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-purple-500 border-2 border-dark-900"></div>
-                            <p class="text-purple-400 font-bold text-sm">Fase 4 ê¢â¬â ImplementaêÂ§êÂ£o com Estado</p>
-                            <p class="text-neutral-300 text-sm">Gera o cêÂ³digo do CLI: handlers, state management, REPL interativo, integraêÂ§êÂ£o real com o software.</p>
+                            <p class="text-purple-400 font-bold text-sm">Fase 4 — Implementação com Estado</p>
+                            <p class="text-neutral-300 text-sm">Gera o código do CLI: handlers, state management, REPL interativo, integração real com o software.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-purple-500 border-2 border-dark-900"></div>
-                            <p class="text-purple-400 font-bold text-sm">Fase 5 ê¢â¬â Testes</p>
-                            <p class="text-neutral-300 text-sm">Testes unitêÂ¡rios e E2E gerados automaticamente para cada comando e fluxo.</p>
+                            <p class="text-purple-400 font-bold text-sm">Fase 5 — Testes</p>
+                            <p class="text-neutral-300 text-sm">Testes unitários e E2E gerados automaticamente para cada comando e fluxo.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-purple-500 border-2 border-dark-900"></div>
-                            <p class="text-purple-400 font-bold text-sm">Fase 6 ê¢â¬â DocumentaêÂ§êÂ£o</p>
-                            <p class="text-neutral-300 text-sm">README, --help para cada comando, exemplos de uso, guia de instalaêÂ§êÂ£o.</p>
+                            <p class="text-purple-400 font-bold text-sm">Fase 6 — Documentação</p>
+                            <p class="text-neutral-300 text-sm">README, --help para cada comando, exemplos de uso, guia de instalação.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-purple-500 border-2 border-dark-900"></div>
-                            <p class="text-purple-400 font-bold text-sm">Fase 7 ê¢â¬â SKILL.md</p>
-                            <p class="text-neutral-300 text-sm">Arquivo de contrato para agentes LLM: descreve comandos, parêÂ¢metros e exemplos de uso para que outros agentes saibam operar o CLI.</p>
+                            <p class="text-purple-400 font-bold text-sm">Fase 7 — SKILL.md</p>
+                            <p class="text-neutral-300 text-sm">Arquivo de contrato para agentes LLM: descreve comandos, parâmetros e exemplos de uso para que outros agentes saibam operar o CLI.</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O pipeline inteiro êÂ© orquestrado por um agente LLM ê¢â¬â tipicamente rodando dentro de Claude Code, Gemini CLI ou similar. O agente lêÂª o cêÂ³digo-fonte, raciocina sobre a arquitetura e toma decisêÂµes de design em cada fase. Tempo mêÂ©dio de execuêÂ§êÂ£o: <span class="text-purple-400 font-semibold">15 a 45 minutos</span>, dependendo da complexidade do software-alvo.</p>
+                <p class="text-neutral-300 leading-relaxed">O pipeline inteiro é orquestrado por um agente LLM — tipicamente rodando dentro de Claude Code, Gemini CLI ou similar. O agente lê o código-fonte, raciocina sobre a arquitetura e toma decisões de design em cada fase. Tempo médio de execução: <span class="text-purple-400 font-semibold">15 a 45 minutos</span>, dependendo da complexidade do software-alvo.</p>
             </div>
         </section>
 
@@ -342,8 +314,8 @@
                     <span class="text-purple-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÅ  CLI-Anything vs wrappers tradicionais</h2>
-                    <p class="text-neutral-300 leading-relaxed">A diferenêÂ§a entre CLI-Anything e um wrapper tradicional êÂ© a diferenêÂ§a entre <span class="text-purple-400 font-semibold">criar uma nova interface a partir do cêÂ³digo-fonte</span> versus encapsular uma API existente.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📊 CLI-Anything vs wrappers tradicionais</h2>
+                    <p class="text-neutral-300 leading-relaxed">A diferença entre CLI-Anything e um wrapper tradicional é a diferença entre <span class="text-purple-400 font-semibold">criar uma nova interface a partir do código-fonte</span> versus encapsular uma API existente.</p>
                 </div>
             </div>
 
@@ -351,30 +323,30 @@
                 <!-- Fazer vs Evitar -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ CLI-Anything</h3>
+                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">✅ CLI-Anything</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Analisa cêÂ³digo-fonte:</strong> entende a arquitetura interna do software</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Gera nova interface:</strong> cria CLI que nêÂ£o existia antes</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>NêÂ£o depende de API pêÂºblica:</strong> pode operar sobre cêÂ³digo sem API documentada</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Gera testes + docs + SKILL.md:</strong> pacote completo e agent-ready</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Descobre funcionalidades:</strong> mapeia features que nem a API expêÂµe</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Analisa código-fonte:</strong> entende a arquitetura interna do software</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Gera nova interface:</strong> cria CLI que não existia antes</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Não depende de API pública:</strong> pode operar sobre código sem API documentada</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Gera testes + docs + SKILL.md:</strong> pacote completo e agent-ready</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Descobre funcionalidades:</strong> mapeia features que nem a API expõe</span></li>
                         </ul>
                     </div>
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Å¡Â ê¯Â¸Â Wrapper Tradicional</h3>
+                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">⚠️ Wrapper Tradicional</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Encapsula API existente:</strong> sêÂ³ funciona se a API jêÂ¡ existe e êÂ© pêÂºblica</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Limitado pela API:</strong> se a API nêÂ£o expêÂµe uma feature, o wrapper tambêÂ©m nêÂ£o</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>ManutenêÂ§êÂ£o manual:</strong> quando a API muda, o wrapper quebra</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Sem anêÂ¡lise profunda:</strong> nêÂ£o entende a arquitetura, sêÂ³ a superfêÂ­cie</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Um-para-um:</strong> cada wrapper êÂ© escrito manualmente para um software especêÂ­fico</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Encapsula API existente:</strong> só funciona se a API já existe e é pública</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Limitado pela API:</strong> se a API não expõe uma feature, o wrapper também não</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Manutenção manual:</strong> quando a API muda, o wrapper quebra</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Sem análise profunda:</strong> não entende a arquitetura, só a superfície</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Um-para-um:</strong> cada wrapper é escrito manualmente para um software específico</span></li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Insight chave</h3>
-                    <p class="text-neutral-200 leading-relaxed">O wrapper êÂ© artesanal ê¢â¬â alguêÂ©m precisa ler a documentaêÂ§êÂ£o da API, escrever cêÂ³digo para cada endpoint e manter tudo atualizado. CLI-Anything êÂ© generativo ê¢â¬â o agente LLM analisa o cêÂ³digo-fonte e gera tudo automaticamente. A escalabilidade êÂ© radicalmente diferente: um wrapper cobre 1 software, CLI-Anything pode cobrir qualquer software.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Insight chave</h3>
+                    <p class="text-neutral-200 leading-relaxed">O wrapper é artesanal — alguém precisa ler a documentação da API, escrever código para cada endpoint e manter tudo atualizado. CLI-Anything é generativo — o agente LLM analisa o código-fonte e gera tudo automaticamente. A escalabilidade é radicalmente diferente: um wrapper cobre 1 software, CLI-Anything pode cobrir qualquer software.</p>
                 </div>
             </div>
         </section>
@@ -386,8 +358,8 @@
                     <span class="text-purple-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Å½Â¯ Casos de uso ideais</h2>
-                    <p class="text-neutral-300 leading-relaxed">CLI-Anything brilha quando o software-alvo tem certas caracterêÂ­sticas arquiteturais. Nem todo software êÂ© um bom candidato ê¢â¬â entender os <span class="text-purple-400 font-semibold">critêÂ©rios de seleêÂ§êÂ£o</span> êÂ© crucial.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🎯 Casos de uso ideais</h2>
+                    <p class="text-neutral-300 leading-relaxed">CLI-Anything brilha quando o software-alvo tem certas características arquiteturais. Nem todo software é um bom candidato — entender os <span class="text-purple-400 font-semibold">critérios de seleção</span> é crucial.</p>
                 </div>
             </div>
 
@@ -397,39 +369,39 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <span class="text-purple-400 font-bold text-sm">Backend separado da UI</span>
-                            <p class="text-neutral-400 text-xs mt-1">LêÂ³gica de negêÂ³cio acessêÂ­vel sem interface grêÂ¡fica</p>
+                            <p class="text-neutral-400 text-xs mt-1">Lógica de negócio acessível sem interface gráfica</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                            <span class="text-purple-400 font-bold text-sm">MêÂ³dulos encapsulados</span>
-                            <p class="text-neutral-400 text-xs mt-1">FunêÂ§êÂµes claras que podem ser chamadas isoladamente</p>
+                            <span class="text-purple-400 font-bold text-sm">Módulos encapsulados</span>
+                            <p class="text-neutral-400 text-xs mt-1">Funções claras que podem ser chamadas isoladamente</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                            <span class="text-purple-400 font-bold text-sm">OperaêÂ§êÂµes repetitivas</span>
-                            <p class="text-neutral-400 text-xs mt-1">CRUD, relatêÂ³rios, exports que se beneficiam de automaêÂ§êÂ£o</p>
+                            <span class="text-purple-400 font-bold text-sm">Operações repetitivas</span>
+                            <p class="text-neutral-400 text-xs mt-1">CRUD, relatórios, exports que se beneficiam de automação</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
-                            <span class="text-purple-400 font-bold text-sm">Necessidade de automaêÂ§êÂ£o</span>
+                            <span class="text-purple-400 font-bold text-sm">Necessidade de automação</span>
                             <p class="text-neutral-400 text-xs mt-1">Sistemas que precisam ser operados por scripts ou agentes</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Exemplos concretos: um <span class="text-purple-400 font-semibold">sistema de gestêÂ£o de tarefas</span> (Todoist-like) tem CRUD claro, lêÂ³gica de priorizaêÂ§êÂ£o e filtros ê¢â¬â candidato perfeito. Um <span class="text-purple-400 font-semibold">app de notas</span> (Notion-like) tem criaêÂ§êÂ£o, busca, organizaêÂ§êÂ£o ê¢â¬â tambêÂ©m excelente. Uma <span class="text-purple-400 font-semibold">ferramenta de deploy</span> com steps configurêÂ¡veis êÂ© um caso de uso natural.</p>
+                <p class="text-neutral-300 leading-relaxed">Exemplos concretos: um <span class="text-purple-400 font-semibold">sistema de gestão de tarefas</span> (Todoist-like) tem CRUD claro, lógica de priorização e filtros — candidato perfeito. Um <span class="text-purple-400 font-semibold">app de notas</span> (Notion-like) tem criação, busca, organização — também excelente. Uma <span class="text-purple-400 font-semibold">ferramenta de deploy</span> com steps configuráveis é um caso de uso natural.</p>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  CenêÂ¡rios de alto impacto</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Cenários de alto impacto</h3>
                     <div class="space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">SaaS sem API:</span> Muitos SaaS têÂªm funcionalidades ricas mas API limitada ou inexistente</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">SaaS sem API:</span> Muitos SaaS têm funcionalidades ricas mas API limitada ou inexistente</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Software legado:</span> Sistemas com dêÂ©cadas de uso que nunca foram modernizados</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Software legado:</span> Sistemas com décadas de uso que nunca foram modernizados</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Ferramentas internas:</span> Software corporativo que sêÂ³ tem GUI web</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Ferramentas internas:</span> Software corporativo que só tem GUI web</span>
                         </div>
                     </div>
                 </div>
@@ -443,29 +415,29 @@
                     <span class="text-purple-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê¢Å¡Â ê¯Â¸Â Limites honestos</h2>
-                    <p class="text-neutral-300 leading-relaxed">CLI-Anything êÂ© poderoso, mas nêÂ£o êÂ© mêÂ¡gico. Entender os <span class="text-purple-400 font-semibold">limites reais</span> êÂ© fundamental para usar a ferramenta com expectativas corretas e saber quando o resultado serêÂ¡ genuêÂ­no versus superficial.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">⚠️ Limites honestos</h2>
+                    <p class="text-neutral-300 leading-relaxed">CLI-Anything é poderoso, mas não é mágico. Entender os <span class="text-purple-400 font-semibold">limites reais</span> é fundamental para usar a ferramenta com expectativas corretas e saber quando o resultado será genuíno versus superficial.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <!-- Alert Box -->
                 <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸Å¡Â¨ Riscos reais que vocêÂª precisa conhecer</h3>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">🚨 Riscos reais que você precisa conhecer</h3>
                     <ul class="space-y-3 text-neutral-200 text-sm">
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Software monolêÂ­tico sem separaêÂ§êÂ£o de concerns:</strong> quando toda a lêÂ³gica estêÂ¡ misturada com a UI, o CLI gerado pode ser mock/simulaêÂ§êÂ£o em vez de controle real do software</span></li>
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Apps fortemente acopladas êÂ  GUI:</strong> editores grêÂ¡ficos puros, jogos, ferramentas de design ê¢â¬â a CLI gerada serêÂ¡ necessariamente superficial</span></li>
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Falsos positivos:</strong> o CLI pode parecer funcionar nos testes mas nêÂ£o estar realmente conectado ao software</span></li>
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>DependêÂªncias complexas:</strong> software que depende de banco de dados, serviêÂ§os externos ou ambiente especêÂ­fico pode falhar na geraêÂ§êÂ£o</span></li>
-                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Refinamento necessêÂ¡rio:</strong> o primeiro resultado raramente êÂ© perfeito ê¢â¬â espere 2-3 iteraêÂ§êÂµes no mêÂ­nimo</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Software monolítico sem separação de concerns:</strong> quando toda a lógica está misturada com a UI, o CLI gerado pode ser mock/simulação em vez de controle real do software</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Apps fortemente acopladas à GUI:</strong> editores gráficos puros, jogos, ferramentas de design — a CLI gerada será necessariamente superficial</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Falsos positivos:</strong> o CLI pode parecer funcionar nos testes mas não estar realmente conectado ao software</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Dependências complexas:</strong> software que depende de banco de dados, serviços externos ou ambiente específico pode falhar na geração</span></li>
+                        <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Refinamento necessário:</strong> o primeiro resultado raramente é perfeito — espere 2-3 iterações no mínimo</span></li>
                     </ul>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">A regra de ouro êÂ©: quanto mais <span class="text-purple-400 font-semibold">bem arquitetado</span> for o software original, melhor serêÂ¡ o CLI gerado. Software com separaêÂ§êÂ£o clara de camadas (Model-View-Controller, Clean Architecture, hexagonal) produz CLIs que realmente controlam o software. Software espaguete produz CLIs que simulam funcionalidade.</p>
+                <p class="text-neutral-300 leading-relaxed">A regra de ouro é: quanto mais <span class="text-purple-400 font-semibold">bem arquitetado</span> for o software original, melhor será o CLI gerado. Software com separação clara de camadas (Model-View-Controller, Clean Architecture, hexagonal) produz CLIs que realmente controlam o software. Software espaguete produz CLIs que simulam funcionalidade.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica de avaliaêÂ§êÂ£o</h3>
-                    <p class="text-neutral-200 leading-relaxed">Antes de rodar CLI-Anything em um software, pergunte: "Consigo chamar as funêÂ§êÂµes principais deste software sem abrir a interface grêÂ¡fica?" Se a resposta for sim (mesmo que nêÂ£o documentado), o CLI gerado provavelmente serêÂ¡ real. Se a resposta for "nêÂ£o, tudo passa pela UI", espere um resultado mais superficial.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica de avaliação</h3>
+                    <p class="text-neutral-200 leading-relaxed">Antes de rodar CLI-Anything em um software, pergunte: "Consigo chamar as funções principais deste software sem abrir a interface gráfica?" Se a resposta for sim (mesmo que não documentado), o CLI gerado provavelmente será real. Se a resposta for "não, tudo passa pela UI", espere um resultado mais superficial.</p>
                 </div>
             </div>
         </section>
@@ -476,37 +448,37 @@
                 <h2 class="text-2xl font-bold text-white mb-6">Resumo Final</h2>
                 <div class="space-y-4 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
+                        <span class="text-purple-400 font-bold">✓</span>
                         <span class="text-neutral-200">CLI-Anything transforma qualquer software em CLI agent-native via pipeline automatizada de 7 fases</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">NêÂ£o êÂ© wrapper ê¢â¬â analisa cêÂ³digo-fonte e gera nova interface, independente de API pêÂºblica</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Não é wrapper — analisa código-fonte e gera nova interface, independente de API pública</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Agentes precisam de interfaces semêÂ¢nticas (CLI), nêÂ£o visuais (GUI) ê¢â¬â CLI-Anything automatiza essa traduêÂ§êÂ£o</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Agentes precisam de interfaces semânticas (CLI), não visuais (GUI) — CLI-Anything automatiza essa tradução</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Melhores candidatos: software com backend separado, mêÂ³dulos claros e operaêÂ§êÂµes repetitivas</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Melhores candidatos: software com backend separado, módulos claros e operações repetitivas</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-purple-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Limites: software monolêÂ­tico ou fortemente acoplado êÂ  GUI gera CLIs superficiais ê¢â¬â refinamento êÂ© sempre necessêÂ¡rio</span>
+                        <span class="text-purple-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Limites: software monolítico ou fortemente acoplado à GUI gera CLIs superficiais — refinamento é sempre necessário</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-purple-400 font-semibold">PrêÂ³ximo mêÂ³dulo:</span> Vamos mergulhar na arquitetura do pipeline de 7 fases ê¢â¬â entendendo em detalhe o que cada fase faz, seus inputs/outputs e como o agente LLM orquestra tudo.</p>
+                    <p class="text-neutral-300"><span class="text-purple-400 font-semibold">Próximo módulo:</span> Vamos mergulhar na arquitetura do pipeline de 7 fases — entendendo em detalhe o que cada fase faz, seus inputs/outputs e como o agente LLM orquestra tudo.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â Voltar para Trilha
+                        ← Voltar para Trilha
                     </a>
                     <a href="modulo-3-2.html" class="flex-1 text-center px-6 py-3 bg-purple-500/20 hover:bg-purple-500/30 border border-purple-500/30 rounded-xl text-purple-400 font-semibold transition-colors">
-                        PrêÂ³ximo MêÂ³dulo ê¢â â
+                        Próximo Módulo →
                     </a>
                 </div>
             </div>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 4.5 - Comparativo geral: forêÂ§as, fraquezas e casos de uso | CLI-x</title>
+    <title>Módulo 4.5 - Comparativo geral: forças, fraquezas e casos de uso | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -73,35 +73,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -111,11 +83,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -123,7 +95,7 @@
                     <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CLI-Anything</span></a>
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Ecossistema</span></a>
                     <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span></a>
-                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span></a>
+                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span></a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                         <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -137,36 +109,36 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-amber-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-amber-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-amber-400 transition-colors">Trilha 4</a>
             <span>/</span>
-            <span class="text-amber-400">MêÂ³dulo 4.5</span>
+            <span class="text-amber-400">Módulo 4.5</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-amber-900/30 to-transparent rounded-2xl p-8 mb-12 border border-amber-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-amber-500/20 text-amber-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 4.5</span>
-                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">EstratêÂ©gico</span>
+                <span class="px-3 py-1 bg-amber-500/20 text-amber-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 4.5</span>
+                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Estratégico</span>
             </div>
-            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Comparativo geral: forêÂ§as, fraquezas e casos de uso</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">ConsolidaêÂ§êÂ£o do ecossistema de agentes CLI: Gemini CLI, Claude Code, Codex CLI, Copilot CLI e gws lado a lado. Arquitetura, seguranêÂ§a, extensibilidade e tendêÂªncias.</p>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Comparativo geral: forças, fraquezas e casos de uso</h1>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Consolidação do ecossistema de agentes CLI: Gemini CLI, Claude Code, Codex CLI, Copilot CLI e gws lado a lado. Arquitetura, segurança, extensibilidade e tendências.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-amber-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-amber-400 font-bold">30</span>
                     <span class="text-neutral-400 text-sm">Minutos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-amber-400 font-bold">IntermediêÂ¡rio</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-amber-400 font-bold">Intermediário</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-amber-400 font-bold">EstratêÂ©gico</span>
+                    <span class="text-amber-400 font-bold">Estratégico</span>
                     <span class="text-neutral-400 text-sm">Tipo</span>
                 </div>
             </div>
@@ -179,17 +151,17 @@
                     <span class="text-amber-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÅ  Tabela comparativa</h2>
-                    <p class="text-neutral-300 leading-relaxed">VisêÂ£o consolidada dos <span class="text-amber-400 font-semibold">5 agentes CLI do ecossistema</span> nos critêÂ©rios que mais importam para tomada de decisêÂ£o.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">📊 Tabela comparativa</h2>
+                    <p class="text-neutral-300 leading-relaxed">Visão consolidada dos <span class="text-amber-400 font-semibold">5 agentes CLI do ecossistema</span> nos critérios que mais importam para tomada de decisão.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6 overflow-x-auto">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-4">ê°Å¸âÅ  Grid comparativo</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-4">📊 Grid comparativo</h3>
                     <div class="space-y-4 min-w-[600px]">
                         <div class="grid grid-cols-6 gap-2 text-xs sm:text-sm">
-                            <div class="font-semibold text-sky-400">CritêÂ©rio</div>
+                            <div class="font-semibold text-sky-400">Critério</div>
                             <div class="font-semibold text-sky-400">Gemini CLI</div>
                             <div class="font-semibold text-sky-400">Claude Code</div>
                             <div class="font-semibold text-sky-400">Codex CLI</div>
@@ -213,7 +185,7 @@
                             <div class="text-neutral-200">TypeScript</div>
                         </div>
                         <div class="grid grid-cols-6 gap-2 text-xs sm:text-sm border-t border-dark-600 pt-2">
-                            <div class="text-neutral-400">ExtensêÂµes</div>
+                            <div class="text-neutral-400">Extensões</div>
                             <div class="text-neutral-200">JSON ext</div>
                             <div class="text-neutral-200">MCP+hooks</div>
                             <div class="text-neutral-200">Plugins</div>
@@ -223,18 +195,18 @@
                         <div class="grid grid-cols-6 gap-2 text-xs sm:text-sm border-t border-dark-600 pt-2">
                             <div class="text-neutral-400">Sandbox</div>
                             <div class="text-neutral-200">Container</div>
-                            <div class="text-neutral-200">AprovaêÂ§êÂ£o</div>
+                            <div class="text-neutral-200">Aprovação</div>
                             <div class="text-neutral-200">Local</div>
                             <div class="text-neutral-200">Scoped</div>
                             <div class="text-neutral-200">OAuth</div>
                         </div>
                         <div class="grid grid-cols-6 gap-2 text-xs sm:text-sm border-t border-dark-600 pt-2">
-                            <div class="text-neutral-400">PreêÂ§o</div>
-                            <div class="text-neutral-200">GrêÂ¡tis+</div>
+                            <div class="text-neutral-400">Preço</div>
+                            <div class="text-neutral-200">Grátis+</div>
                             <div class="text-neutral-200">API key</div>
                             <div class="text-neutral-200">API key</div>
                             <div class="text-neutral-200">License</div>
-                            <div class="text-neutral-200">GrêÂ¡tis</div>
+                            <div class="text-neutral-200">Grátis</div>
                         </div>
                         <div class="grid grid-cols-6 gap-2 text-xs sm:text-sm border-t border-dark-600 pt-2">
                             <div class="text-neutral-400">Caso principal</div>
@@ -247,11 +219,11 @@
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">Nenhum agente êÂ© "melhor" em tudo. Cada um otimiza para um caso de uso especêÂ­fico. A tabela acima êÂ© o ponto de partida ê¢â¬â nos têÂ³picos seguintes, vamos aprofundar cada dimensêÂ£o.</p>
+                <p class="text-neutral-300 leading-relaxed">Nenhum agente é "melhor" em tudo. Cada um otimiza para um caso de uso específico. A tabela acima é o ponto de partida — nos tópicos seguintes, vamos aprofundar cada dimensão.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Como ler esta tabela</h3>
-                    <p class="text-neutral-200 leading-relaxed">NêÂ£o busque o "melhor". Busque o "melhor para o seu caso". Um time que usa Google Cloud vai preferir Gemini CLI. Um time focado em qualidade de cêÂ³digo vai preferir Claude Code. Um time GitHub-first vai preferir Copilot CLI. A maioria dos times vai usar 2-3 ferramentas.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Como ler esta tabela</h3>
+                    <p class="text-neutral-200 leading-relaxed">Não busque o "melhor". Busque o "melhor para o seu caso". Um time que usa Google Cloud vai preferir Gemini CLI. Um time focado em qualidade de código vai preferir Claude Code. Um time GitHub-first vai preferir Copilot CLI. A maioria dos times vai usar 2-3 ferramentas.</p>
                 </div>
             </div>
         </section>
@@ -263,8 +235,8 @@
                     <span class="text-amber-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Ââê¯Â¸Â Arquitetura comparada</h2>
-                    <p class="text-neutral-300 leading-relaxed">Cada agente resolve extensibilidade de forma diferente. <span class="text-amber-400 font-semibold">A arquitetura revela a filosofia</span> ê¢â¬â e determina o que êÂ© fêÂ¡cil ou difêÂ­cil de fazer com cada ferramenta.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🏗️ Arquitetura comparada</h2>
+                    <p class="text-neutral-300 leading-relaxed">Cada agente resolve extensibilidade de forma diferente. <span class="text-amber-400 font-semibold">A arquitetura revela a filosofia</span> — e determina o que é fácil ou difícil de fazer com cada ferramenta.</p>
                 </div>
             </div>
 
@@ -274,35 +246,35 @@
                     <div class="relative border-l-2 border-amber-500/30 pl-6 space-y-6">
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">Gemini CLI ê¢â¬â ExtensêÂµes JSON</p>
-                            <p class="text-neutral-300 text-sm">Pacotes declarativos que combinam MCP servers, prompts, hooks e sub-agents. ConfiguraêÂ§êÂ£o via JSON. Filosofia: extensêÂµes como "apps" que se instalam no agente.</p>
+                            <p class="text-amber-400 font-bold text-sm">Gemini CLI — Extensões JSON</p>
+                            <p class="text-neutral-300 text-sm">Pacotes declarativos que combinam MCP servers, prompts, hooks e sub-agents. Configuração via JSON. Filosofia: extensões como "apps" que se instalam no agente.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">Claude Code ê¢â¬â MCP + hooks</p>
-                            <p class="text-neutral-300 text-sm">MCP como protocolo aberto para ferramentas. Hooks para automaêÂ§êÂ£o prêÂ©/pêÂ³s. Skills e slash commands para atalhos. Filosofia: protocolo aberto e interoperêÂ¡vel.</p>
+                            <p class="text-amber-400 font-bold text-sm">Claude Code — MCP + hooks</p>
+                            <p class="text-neutral-300 text-sm">MCP como protocolo aberto para ferramentas. Hooks para automação pré/pós. Skills e slash commands para atalhos. Filosofia: protocolo aberto e interoperável.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">Codex CLI ê¢â¬â Plugins locais</p>
-                            <p class="text-neutral-300 text-sm">Sistema de plugins mais fechado, focado em funcionalidades de coding. Extensibilidade existe mas êÂ© menos central na experiêÂªncia.</p>
+                            <p class="text-amber-400 font-bold text-sm">Codex CLI — Plugins locais</p>
+                            <p class="text-neutral-300 text-sm">Sistema de plugins mais fechado, focado em funcionalidades de coding. Extensibilidade existe mas é menos central na experiência.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">Copilot CLI ê¢â¬â IntegraêÂ§êÂ£o GitHub nativa</p>
-                            <p class="text-neutral-300 text-sm">NêÂ£o precisa de extensêÂµes para GitHub ê¢â¬â êÂ© nativo. A extensibilidade êÂ© o prêÂ³prio ecossistema GitHub (Actions, Apps, Webhooks).</p>
+                            <p class="text-amber-400 font-bold text-sm">Copilot CLI — Integração GitHub nativa</p>
+                            <p class="text-neutral-300 text-sm">Não precisa de extensões para GitHub — é nativo. A extensibilidade é o próprio ecossistema GitHub (Actions, Apps, Webhooks).</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">gws ê¢â¬â Discovery Service dinêÂ¢mico</p>
-                            <p class="text-neutral-300 text-sm">Abordagem êÂºnica: comandos gerados automaticamente do schema da API. Skills para LLMs. Extensibilidade via composiêÂ§êÂ£o com agentes (Gemini CLI).</p>
+                            <p class="text-amber-400 font-bold text-sm">gws — Discovery Service dinâmico</p>
+                            <p class="text-neutral-300 text-sm">Abordagem única: comandos gerados automaticamente do schema da API. Skills para LLMs. Extensibilidade via composição com agentes (Gemini CLI).</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">ImplicaêÂ§êÂ£o arquitetural</h3>
-                    <p class="text-neutral-200 leading-relaxed">A arquitetura determina o ecossistema. Gemini e Claude Code, por suportarem MCP, compartilham potencialmente o mesmo pool de servidores MCP. Copilot CLI êÂ© self-contained para GitHub. gws êÂ© uma camada de acesso que se compêÂµe com outros agentes. Codex opera mais isolado.</p>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Implicação arquitetural</h3>
+                    <p class="text-neutral-200 leading-relaxed">A arquitetura determina o ecossistema. Gemini e Claude Code, por suportarem MCP, compartilham potencialmente o mesmo pool de servidores MCP. Copilot CLI é self-contained para GitHub. gws é uma camada de acesso que se compõe com outros agentes. Codex opera mais isolado.</p>
                 </div>
             </div>
         </section>
@@ -314,60 +286,60 @@
                     <span class="text-amber-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ SeguranêÂ§a comparada</h2>
-                    <p class="text-neutral-300 leading-relaxed">Sandbox, autenticaêÂ§êÂ£o e auditoria ê¢â¬â como cada agente aborda <span class="text-amber-400 font-semibold">o desafio de dar poder ao agente sem perder controle</span>.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔒 Segurança comparada</h2>
+                    <p class="text-neutral-300 leading-relaxed">Sandbox, autenticação e auditoria — como cada agente aborda <span class="text-amber-400 font-semibold">o desafio de dar poder ao agente sem perder controle</span>.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Sandbox por agente</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Sandbox por agente</h3>
                     <div class="space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Gemini CLI:</span> container isolation ê¢â¬â execuêÂ§êÂ£o de comandos em ambiente isolado, configurêÂ¡vel por projeto</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Gemini CLI:</span> container isolation — execução de comandos em ambiente isolado, configurável por projeto</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Claude Code:</span> approval-based ê¢â¬â cada aêÂ§êÂ£o perigosa requer confirmaêÂ§êÂ£o humana, permissêÂµes granulares</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Claude Code:</span> approval-based — cada ação perigosa requer confirmação humana, permissões granulares</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Codex CLI:</span> local sandbox ê¢â¬â execuêÂ§êÂ£o isolada no terminal, sem acesso irrestrito ao sistema</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Codex CLI:</span> local sandbox — execução isolada no terminal, sem acesso irrestrito ao sistema</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Copilot CLI:</span> GitHub-scoped ê¢â¬â limitado êÂ s permissêÂµes do token GitHub, sem acesso ao filesystem</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Copilot CLI:</span> GitHub-scoped — limitado às permissões do token GitHub, sem acesso ao filesystem</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">gws:</span> OAuth-scoped ê¢â¬â limitado aos escopos OAuth concedidos, sem acesso alêÂ©m do Workspace</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">gws:</span> OAuth-scoped — limitado aos escopos OAuth concedidos, sem acesso além do Workspace</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                        <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">AutenticaêÂ§êÂ£o</h3>
+                        <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Autenticação</h3>
                         <div class="space-y-2 text-sm">
                             <p class="text-neutral-200"><span class="text-amber-400 font-semibold">OAuth:</span> Gemini CLI, gws, Copilot CLI</p>
                             <p class="text-neutral-200"><span class="text-amber-400 font-semibold">API Key:</span> Claude Code, Codex CLI</p>
-                            <p class="text-neutral-300 mt-2">OAuth oferece escopos granulares. API keys sêÂ£o mais simples mas menos controladas.</p>
+                            <p class="text-neutral-300 mt-2">OAuth oferece escopos granulares. API keys são mais simples mas menos controladas.</p>
                         </div>
                     </div>
                     <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
                         <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Auditoria</h3>
                         <div class="space-y-2 text-sm">
                             <p class="text-neutral-200"><span class="text-amber-400 font-semibold">Detalhada:</span> Claude Code (enterprise), Gemini CLI</p>
-                            <p class="text-neutral-200"><span class="text-amber-400 font-semibold">BêÂ¡sica:</span> Copilot CLI, gws</p>
-                            <p class="text-neutral-300 mt-2">Nenhum êÂ© perfeito, mas a tendêÂªncia êÂ© melhorar. Enterprise exige auditoria completa.</p>
+                            <p class="text-neutral-200"><span class="text-amber-400 font-semibold">Básica:</span> Copilot CLI, gws</p>
+                            <p class="text-neutral-300 mt-2">Nenhum é perfeito, mas a tendência é melhorar. Enterprise exige auditoria completa.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">ê¢Å¡Â ê¯Â¸Â Alerta de seguranêÂ§a</h3>
-                    <p class="text-neutral-200 leading-relaxed">Nenhum agente CLI êÂ© 100% seguro por padrêÂ£o. Todos dependem de configuraêÂ§êÂ£o correta. O maior risco nêÂ£o êÂ© têÂ©cnico ê¢â¬â êÂ© operacional: dar ao agente mais permissêÂµes do que necessêÂ¡rio. PrincêÂ­pio de menor privilêÂ©gio: comece restrito e relaxe conforme a confianêÂ§a cresce.</p>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">⚠️ Alerta de segurança</h3>
+                    <p class="text-neutral-200 leading-relaxed">Nenhum agente CLI é 100% seguro por padrão. Todos dependem de configuração correta. O maior risco não é técnico — é operacional: dar ao agente mais permissões do que necessário. Princípio de menor privilégio: comece restrito e relaxe conforme a confiança cresce.</p>
                 </div>
             </div>
         </section>
@@ -379,24 +351,24 @@
                     <span class="text-amber-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Â§Â© Extensibilidade comparada</h2>
-                    <p class="text-neutral-300 leading-relaxed">MCP como padrêÂ£o emergente. <span class="text-amber-400 font-semibold">Quem suporta, quem nêÂ£o suporta, e o que isso significa</span> para o futuro do ecossistema.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🧩 Extensibilidade comparada</h2>
+                    <p class="text-neutral-300 leading-relaxed">MCP como padrão emergente. <span class="text-amber-400 font-semibold">Quem suporta, quem não suporta, e o que isso significa</span> para o futuro do ecossistema.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">MCP: o padrêÂ£o emergente</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">MCP: o padrão emergente</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-emerald-500/30">
                             <span class="text-emerald-400 font-bold text-sm">Suportam MCP</span>
-                            <p class="text-neutral-300 text-sm mt-2">Gemini CLI, Claude Code, gws (via composiêÂ§êÂ£o)</p>
+                            <p class="text-neutral-300 text-sm mt-2">Gemini CLI, Claude Code, gws (via composição)</p>
                             <p class="text-neutral-400 text-xs mt-1">Compartilham ecossistema de servidores MCP</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-amber-500/30">
                             <span class="text-amber-400 font-bold text-sm">Suporte parcial</span>
                             <p class="text-neutral-300 text-sm mt-2">Codex CLI</p>
-                            <p class="text-neutral-400 text-xs mt-1">Plugins proprietêÂ¡rios, MCP em roadmap</p>
+                            <p class="text-neutral-400 text-xs mt-1">Plugins proprietários, MCP em roadmap</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-red-500/30">
                             <span class="text-red-400 font-bold text-sm">Mais fechado</span>
@@ -406,11 +378,11 @@
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">MCP estêÂ¡ se consolidando como o <span class="text-amber-400 font-semibold">"USB-C das ferramentas de agentes"</span>: um padrêÂ£o aberto que permite conectar qualquer ferramenta a qualquer agente. Agentes que suportam MCP hoje terêÂ£o acesso a um ecossistema cada vez maior de integraêÂ§êÂµes. Os que nêÂ£o suportam podem ficar isolados.</p>
+                <p class="text-neutral-300 leading-relaxed">MCP está se consolidando como o <span class="text-amber-400 font-semibold">"USB-C das ferramentas de agentes"</span>: um padrão aberto que permite conectar qualquer ferramenta a qualquer agente. Agentes que suportam MCP hoje terão acesso a um ecossistema cada vez maior de integrações. Os que não suportam podem ficar isolados.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ ImplicaêÂ§êÂ£o estratêÂ©gica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Se vocêÂª estêÂ¡ investindo em criar ferramentas para agentes, MCP êÂ© a aposta mais segura: um MCP server funciona com Claude Code, Gemini CLI e potencialmente qualquer futuro agente que adote o padrêÂ£o. Investir em formato proprietêÂ¡rio limita o alcance.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Implicação estratégica</h3>
+                    <p class="text-neutral-200 leading-relaxed">Se você está investindo em criar ferramentas para agentes, MCP é a aposta mais segura: um MCP server funciona com Claude Code, Gemini CLI e potencialmente qualquer futuro agente que adote o padrão. Investir em formato proprietário limita o alcance.</p>
                 </div>
             </div>
         </section>
@@ -422,8 +394,8 @@
                     <span class="text-amber-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Å½Â¯ Por caso de uso</h2>
-                    <p class="text-neutral-300 leading-relaxed">Guia definitivo: <span class="text-amber-400 font-semibold">qual agente CLI para cada cenêÂ¡rio real</span>. A recomendaêÂ§êÂ£o baseada em forêÂ§as reais, nêÂ£o em marketing.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🎯 Por caso de uso</h2>
+                    <p class="text-neutral-300 leading-relaxed">Guia definitivo: <span class="text-amber-400 font-semibold">qual agente CLI para cada cenário real</span>. A recomendação baseada em forças reais, não em marketing.</p>
                 </div>
             </div>
 
@@ -431,39 +403,39 @@
                 <div class="space-y-4">
                     <div class="bg-dark-800 rounded-lg p-5 border border-dark-600">
                         <div class="flex items-center space-x-3 mb-2">
-                            <span class="text-amber-400 font-bold">Coding: ediêÂ§êÂ£o, refactoring, geraêÂ§êÂ£o</span>
+                            <span class="text-amber-400 font-bold">Coding: edição, refactoring, geração</span>
                         </div>
-                        <p class="text-neutral-300 text-sm">ê¢â â <strong class="text-amber-400">Claude Code</strong> (contexto longo, revisêÂ£o via diffs) ou <strong class="text-amber-400">Codex CLI</strong> (modelos otimizados para cêÂ³digo)</p>
+                        <p class="text-neutral-300 text-sm">→ <strong class="text-amber-400">Claude Code</strong> (contexto longo, revisão via diffs) ou <strong class="text-amber-400">Codex CLI</strong> (modelos otimizados para código)</p>
                     </div>
                     <div class="bg-dark-800 rounded-lg p-5 border border-dark-600">
                         <div class="flex items-center space-x-3 mb-2">
                             <span class="text-amber-400 font-bold">GitHub workflow: PRs, issues, CI/CD</span>
                         </div>
-                        <p class="text-neutral-300 text-sm">ê¢â â <strong class="text-amber-400">Copilot CLI</strong> ê¢â¬â integraêÂ§êÂ£o GitHub nativa imbatêÂ­vel. Linguagem natural para operaêÂ§êÂµes GitHub.</p>
+                        <p class="text-neutral-300 text-sm">→ <strong class="text-amber-400">Copilot CLI</strong> — integração GitHub nativa imbatível. Linguagem natural para operações GitHub.</p>
                     </div>
                     <div class="bg-dark-800 rounded-lg p-5 border border-dark-600">
                         <div class="flex items-center space-x-3 mb-2">
                             <span class="text-amber-400 font-bold">Google Cloud / Workspace</span>
                         </div>
-                        <p class="text-neutral-300 text-sm">ê¢â â <strong class="text-amber-400">Gemini CLI + gws</strong> ê¢â¬â integraêÂ§êÂ£o nativa com todo ecossistema Google. Skills para Workspace.</p>
+                        <p class="text-neutral-300 text-sm">→ <strong class="text-amber-400">Gemini CLI + gws</strong> — integração nativa com todo ecossistema Google. Skills para Workspace.</p>
                     </div>
                     <div class="bg-dark-800 rounded-lg p-5 border border-dark-600">
                         <div class="flex items-center space-x-3 mb-2">
-                            <span class="text-amber-400 font-bold">AutomaêÂ§êÂ£o geral: scripts, pipelines, tarefas</span>
+                            <span class="text-amber-400 font-bold">Automação geral: scripts, pipelines, tarefas</span>
                         </div>
-                        <p class="text-neutral-300 text-sm">ê¢â â Depende do ecossistema. <strong class="text-amber-400">Gemini CLI</strong> para Google, <strong class="text-amber-400">Claude Code</strong> para multi-plataforma via MCP.</p>
+                        <p class="text-neutral-300 text-sm">→ Depende do ecossistema. <strong class="text-amber-400">Gemini CLI</strong> para Google, <strong class="text-amber-400">Claude Code</strong> para multi-plataforma via MCP.</p>
                     </div>
                     <div class="bg-dark-800 rounded-lg p-5 border border-dark-600">
                         <div class="flex items-center space-x-3 mb-2">
-                            <span class="text-amber-400 font-bold">Multi-agente: orquestraêÂ§êÂ£o complexa</span>
+                            <span class="text-amber-400 font-bold">Multi-agente: orquestração complexa</span>
                         </div>
-                        <p class="text-neutral-300 text-sm">ê¢â â <strong class="text-amber-400">Claude Code + MCP</strong> ê¢â¬â extensibilidade via protocolo aberto, sub-agents, hooks para composiêÂ§êÂ£o.</p>
+                        <p class="text-neutral-300 text-sm">→ <strong class="text-amber-400">Claude Code + MCP</strong> — extensibilidade via protocolo aberto, sub-agents, hooks para composição.</p>
                     </div>
                 </div>
 
                 <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ Regra de ouro</h3>
-                    <p class="text-neutral-200 leading-relaxed">Escolha pelo <strong>caso de uso</strong>, nêÂ£o pela marca. Se 80% do seu trabalho êÂ© coding, escolha o melhor agente de coding. Se 80% êÂ© workflow GitHub, escolha Copilot CLI. Se precisa de tudo, use 2-3 ferramentas e componha.</p>
+                    <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Regra de ouro</h3>
+                    <p class="text-neutral-200 leading-relaxed">Escolha pelo <strong>caso de uso</strong>, não pela marca. Se 80% do seu trabalho é coding, escolha o melhor agente de coding. Se 80% é workflow GitHub, escolha Copilot CLI. Se precisa de tudo, use 2-3 ferramentas e componha.</p>
                 </div>
             </div>
         </section>
@@ -475,61 +447,61 @@
                     <span class="text-amber-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ® TendêÂªncias</h2>
-                    <p class="text-neutral-300 leading-relaxed">Para onde o ecossistema de agentes CLI estêÂ¡ indo. <span class="text-amber-400 font-semibold">ConvergêÂªncia, competiêÂ§êÂ£o e o que esperar nos prêÂ³ximos anos</span>.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔮 Tendências</h2>
+                    <p class="text-neutral-300 leading-relaxed">Para onde o ecossistema de agentes CLI está indo. <span class="text-amber-400 font-semibold">Convergência, competição e o que esperar nos próximos anos</span>.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="space-y-4">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider">TendêÂªncias identificadas</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider">Tendências identificadas</h3>
                     <div class="relative border-l-2 border-amber-500/30 pl-6 space-y-6">
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">ConvergêÂªncia via MCP</p>
-                            <p class="text-neutral-300 text-sm">MCP estêÂ¡ se tornando o padrêÂ£o de facto para extensibilidade. Agentes que suportam MCP compartilham ecossistema. Expectativa: atêÂ© 2027, a maioria dos agentes CLI vai suportar MCP.</p>
+                            <p class="text-amber-400 font-bold text-sm">Convergência via MCP</p>
+                            <p class="text-neutral-300 text-sm">MCP está se tornando o padrão de facto para extensibilidade. Agentes que suportam MCP compartilham ecossistema. Expectativa: até 2027, a maioria dos agentes CLI vai suportar MCP.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">ExtensêÂµes cruzadas</p>
-                            <p class="text-neutral-300 text-sm">Mais agentes suportando extensêÂµes de outros agentes. gws como extensêÂ£o do Gemini CLI êÂ© o primeiro exemplo ê¢â¬â tendêÂªncia êÂ© expandir.</p>
+                            <p class="text-amber-400 font-bold text-sm">Extensões cruzadas</p>
+                            <p class="text-neutral-300 text-sm">Mais agentes suportando extensões de outros agentes. gws como extensão do Gemini CLI é o primeiro exemplo — tendência é expandir.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">CompetiêÂ§êÂ£o em contexto e qualidade</p>
-                            <p class="text-neutral-300 text-sm">A corrida hoje êÂ© por contexto mais longo e ediêÂ§êÂ£o mais precisa. Claude com 1M tokens, Gemini com 2M. A qualidade de ediêÂ§êÂ£o de cêÂ³digo serêÂ¡ o prêÂ³ximo diferencial.</p>
+                            <p class="text-amber-400 font-bold text-sm">Competição em contexto e qualidade</p>
+                            <p class="text-neutral-300 text-sm">A corrida hoje é por contexto mais longo e edição mais precisa. Claude com 1M tokens, Gemini com 2M. A qualidade de edição de código será o próximo diferencial.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
                             <p class="text-amber-400 font-bold text-sm">Ecossistema > Modelo</p>
-                            <p class="text-neutral-300 text-sm">PrevisêÂ£o: em 2027, a diferenêÂ§a entre agentes CLI serêÂ¡ mais no ecossistema de extensêÂµes e integraêÂ§êÂµes do que no modelo LLM subjacente. O modelo serêÂ¡ commodity; o ecossistema serêÂ¡ o diferencial.</p>
+                            <p class="text-neutral-300 text-sm">Previsão: em 2027, a diferença entre agentes CLI será mais no ecossistema de extensões e integrações do que no modelo LLM subjacente. O modelo será commodity; o ecossistema será o diferencial.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">CenêÂ¡rio 2027</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Cenário 2027</h3>
                     <div class="flex flex-col sm:flex-row items-center justify-center space-y-2 sm:space-y-0 sm:space-x-4 text-center">
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">Hoje (2026)</span>
-                            <p class="text-neutral-400 text-sm mt-1">Agentes isolados, extensêÂµes proprietêÂ¡rias</p>
+                            <p class="text-neutral-400 text-sm mt-1">Agentes isolados, extensões proprietárias</p>
                         </div>
-                        <span class="text-amber-400 text-xl">ê¢â â</span>
+                        <span class="text-amber-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
-                            <span class="text-amber-400 font-bold">TransiêÂ§êÂ£o</span>
+                            <span class="text-amber-400 font-bold">Transição</span>
                             <p class="text-neutral-400 text-sm mt-1">MCP como ponte entre agentes</p>
                         </div>
-                        <span class="text-amber-400 text-xl">ê¢â â</span>
+                        <span class="text-amber-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">2027+</span>
-                            <p class="text-neutral-400 text-sm mt-1">Ecossistema interoperêÂ¡vel</p>
+                            <p class="text-neutral-400 text-sm mt-1">Ecossistema interoperável</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Conselho estratêÂ©gico</h3>
-                    <p class="text-neutral-200 leading-relaxed">Invista em aprender MCP e em construir ferramentas no formato MCP server. Essa habilidade vai ser portêÂ¡vel entre agentes. Invista menos em idiossincrasias de um agente especêÂ­fico e mais em padrêÂµes abertos que sobrevivem êÂ  mudanêÂ§a de ferramenta.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Conselho estratégico</h3>
+                    <p class="text-neutral-200 leading-relaxed">Invista em aprender MCP e em construir ferramentas no formato MCP server. Essa habilidade vai ser portável entre agentes. Invista menos em idiossincrasias de um agente específico e mais em padrões abertos que sobrevivem à mudança de ferramenta.</p>
                 </div>
             </div>
         </section>
@@ -540,37 +512,37 @@
                 <h2 class="text-2xl font-bold text-white mb-6">Resumo Final</h2>
                 <div class="space-y-4 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Nenhum agente CLI êÂ© "melhor" em tudo ê¢â¬â cada um otimiza para um caso de uso especêÂ­fico</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Nenhum agente CLI é "melhor" em tudo — cada um otimiza para um caso de uso específico</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Arquiteturas diferentes (extensêÂµes JSON, MCP, plugins, GitHub nativo, Discovery Service) refletem filosofias diferentes</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Arquiteturas diferentes (extensões JSON, MCP, plugins, GitHub nativo, Discovery Service) refletem filosofias diferentes</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">MCP êÂ© o padrêÂ£o emergente de extensibilidade ê¢â¬â investir em MCP êÂ© investir em portabilidade</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">MCP é o padrão emergente de extensibilidade — investir em MCP é investir em portabilidade</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">A maioria dos times vai usar 2-3 agentes CLI: um para coding, um para workflow, um para automaêÂ§êÂ£o</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">A maioria dos times vai usar 2-3 agentes CLI: um para coding, um para workflow, um para automação</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">TendêÂªncia: em 2027, o diferencial serêÂ¡ o ecossistema de extensêÂµes, nêÂ£o o modelo LLM</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Tendência: em 2027, o diferencial será o ecossistema de extensões, não o modelo LLM</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-amber-400 font-semibold">PrêÂ³xima trilha:</span> Na Trilha 5, vamos colocar tudo em prêÂ¡tica com projetos reais ê¢â¬â construindo com as ferramentas que analisamos nesta trilha.</p>
+                    <p class="text-neutral-300"><span class="text-amber-400 font-semibold">Próxima trilha:</span> Na Trilha 5, vamos colocar tudo em prática com projetos reais — construindo com as ferramentas que analisamos nesta trilha.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="modulo-4-4.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â MêÂ³dulo Anterior
+                        ← Módulo Anterior
                     </a>
                     <a href="../trilha5/index.html" class="flex-1 text-center px-6 py-3 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/30 rounded-xl text-amber-400 font-semibold transition-colors">
-                        Trilha 5: Projetos ê¢â â
+                        Trilha 5: Projetos →
                     </a>
                 </div>
             </div>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 2.4 - AutenticaêÂ§êÂ£o, permissêÂµes e controle de acesso | CLI-x</title>
+    <title>Módulo 2.4 - Autenticação, permissões e controle de acesso | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -73,35 +73,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -111,11 +83,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -123,7 +95,7 @@
                     <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CLI-Anything</span></a>
                     <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Ecossistema</span></a>
                     <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span></a>
-                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span></a>
+                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span></a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                         <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -137,36 +109,36 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-blue-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-blue-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-blue-400 transition-colors">Trilha 2</a>
             <span>/</span>
-            <span class="text-blue-400">MêÂ³dulo 2.4</span>
+            <span class="text-blue-400">Módulo 2.4</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-blue-900/30 to-transparent rounded-2xl p-8 mb-12 border border-blue-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 2.4</span>
-                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">TêÂ©cnico</span>
+                <span class="px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 2.4</span>
+                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Técnico</span>
             </div>
-            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">AutenticaêÂ§êÂ£o, permissêÂµes e controle de acesso</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Entenda como OAuth, tokens, escopos e secrets management funcionam quando agentes de IA agem em nome de usuêÂ¡rios ê¢â¬â e por que a aprovaêÂ§êÂ£o humana êÂ© a êÂºltima linha de defesa.</p>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Autenticação, permissões e controle de acesso</h1>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">Entenda como OAuth, tokens, escopos e secrets management funcionam quando agentes de IA agem em nome de usuários — e por que a aprovação humana é a última linha de defesa.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-blue-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-blue-400 font-bold">30</span>
                     <span class="text-neutral-400 text-sm">Minutos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-blue-400 font-bold">IntermediêÂ¡rio</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-blue-400 font-bold">Intermediário</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-blue-400 font-bold">TêÂ©cnico</span>
+                    <span class="text-blue-400 font-bold">Técnico</span>
                     <span class="text-neutral-400 text-sm">Tipo</span>
                 </div>
             </div>
@@ -179,8 +151,8 @@
                     <span class="text-blue-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ OAuth e tokens</h2>
-                    <p class="text-neutral-300 leading-relaxed">Quando um agente CLI precisa acessar uma API externa (Google Cloud, GitHub, Slack), ele precisa se autenticar. O padrêÂ£o dominante êÂ© <span class="text-blue-400 font-semibold">OAuth 2.0</span>, que permite ao usuêÂ¡rio autorizar o agente sem compartilhar sua senha diretamente.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔑 OAuth e tokens</h2>
+                    <p class="text-neutral-300 leading-relaxed">Quando um agente CLI precisa acessar uma API externa (Google Cloud, GitHub, Slack), ele precisa se autenticar. O padrão dominante é <span class="text-blue-400 font-semibold">OAuth 2.0</span>, que permite ao usuário autorizar o agente sem compartilhar sua senha diretamente.</p>
                 </div>
             </div>
 
@@ -190,23 +162,23 @@
                     <div class="space-y-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">Authorization Code Flow</span>
-                            <p class="text-neutral-400 text-sm mt-2">O CLI abre o browser, o usuêÂ¡rio faz login e autoriza. O browser redireciona para localhost com um code. O CLI troca o code por tokens. Mais seguro, usado pelo gws e gh CLI.</p>
+                            <p class="text-neutral-400 text-sm mt-2">O CLI abre o browser, o usuário faz login e autoriza. O browser redireciona para localhost com um code. O CLI troca o code por tokens. Mais seguro, usado pelo gws e gh CLI.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">Device Flow</span>
-                            <p class="text-neutral-400 text-sm mt-2">O CLI mostra um cêÂ³digo e uma URL. O usuêÂ¡rio vai ao browser, acessa a URL e digita o cêÂ³digo. Ideal para ambientes sem browser local (SSH, containers). Usado pelo GitHub CLI em headless.</p>
+                            <p class="text-neutral-400 text-sm mt-2">O CLI mostra um código e uma URL. O usuário vai ao browser, acessa a URL e digita o código. Ideal para ambientes sem browser local (SSH, containers). Usado pelo GitHub CLI em headless.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  API Keys vs OAuth Tokens</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 API Keys vs OAuth Tokens</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <span class="text-sky-400 font-bold text-sm">API Keys</span>
                             <ul class="text-neutral-400 text-xs mt-2 space-y-1">
                                 <li>- Simples: string fixa no header</li>
-                                <li>- NêÂ£o expira automaticamente</li>
+                                <li>- Não expira automaticamente</li>
                                 <li>- Sem escopos granulares</li>
                                 <li>- Risco: se vaza, acesso total</li>
                             </ul>
@@ -214,10 +186,10 @@
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600">
                             <span class="text-sky-400 font-bold text-sm">OAuth Tokens</span>
                             <ul class="text-neutral-400 text-xs mt-2 space-y-1">
-                                <li>- Complexo: fluxo de autorizaêÂ§êÂ£o</li>
+                                <li>- Complexo: fluxo de autorização</li>
                                 <li>- Expira (refresh token renova)</li>
                                 <li>- Escopos granulares por recurso</li>
-                                <li>- Risco: limitado e revogêÂ¡vel</li>
+                                <li>- Risco: limitado e revogável</li>
                             </ul>
                         </div>
                     </div>
@@ -232,36 +204,36 @@
                     <span class="text-blue-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ¤ Identidade do agente vs do usuêÂ¡rio</h2>
-                    <p class="text-neutral-300 leading-relaxed">Quando o Claude Code faz um git push em seu nome, quem "fez" o push? <span class="text-blue-400 font-semibold">VocêÂª ou o agente?</span> Essa ambiguidade de identidade êÂ© um dos problemas mais complexos da era dos agentes CLI ê¢â¬â e tem implicaêÂ§êÂµes legais, de compliance e de seguranêÂ§a.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">👤 Identidade do agente vs do usuário</h2>
+                    <p class="text-neutral-300 leading-relaxed">Quando o Claude Code faz um git push em seu nome, quem "fez" o push? <span class="text-blue-400 font-semibold">Você ou o agente?</span> Essa ambiguidade de identidade é um dos problemas mais complexos da era dos agentes CLI — e tem implicações legais, de compliance e de segurança.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-blue-900/30 to-transparent border border-blue-500/30 rounded-xl p-6">
                     <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">O problema da identidade</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">Atualmente, a maioria dos agentes age com as credenciais do usuêÂ¡rio. Isso significa:</p>
+                    <p class="text-neutral-200 leading-relaxed mb-4">Atualmente, a maioria dos agentes age com as credenciais do usuário. Isso significa:</p>
                     <div class="flex flex-col sm:flex-row items-center justify-center space-y-3 sm:space-y-0 sm:space-x-4">
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600 text-center">
-                            <span class="text-blue-400 font-bold">UsuêÂ¡rio</span>
+                            <span class="text-blue-400 font-bold">Usuário</span>
                             <p class="text-neutral-400 text-xs mt-1">Autoriza o agente<br>com suas credenciais</p>
                         </div>
-                        <span class="text-blue-400 text-xl">ê¢â â</span>
+                        <span class="text-blue-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600 text-center">
                             <span class="text-blue-400 font-bold">Agente</span>
-                            <p class="text-neutral-400 text-xs mt-1">Age com o token<br>do usuêÂ¡rio</p>
+                            <p class="text-neutral-400 text-xs mt-1">Age com o token<br>do usuário</p>
                         </div>
-                        <span class="text-blue-400 text-xl">ê¢â â</span>
+                        <span class="text-blue-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600 text-center">
-                            <span class="text-blue-400 font-bold">API/ServiêÂ§o</span>
-                            <p class="text-neutral-400 text-xs mt-1">VêÂª a aêÂ§êÂ£o como<br>feita pelo usuêÂ¡rio</p>
+                            <span class="text-blue-400 font-bold">API/Serviço</span>
+                            <p class="text-neutral-400 text-xs mt-1">Vê a ação como<br>feita pelo usuário</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ SoluêÂ§êÂ£o emergente: identidades separadas</h3>
-                    <p class="text-neutral-200 leading-relaxed">A tendêÂªncia êÂ© criar identidades separadas para agentes, onde o token do agente carrega metadata indicando que êÂ© uma aêÂ§êÂ£o automatizada em nome de um humano especêÂ­fico. O GitHub jêÂ¡ suporta isso com "bot accounts" e o MCP spec estêÂ¡ adicionando campos de identidade no protocolo. Isso permite: auditoria precisa (saber que foi o agente), controle fino (limitar o que o agente pode fazer) e responsabilidade clara (o humano que autorizou).</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Solução emergente: identidades separadas</h3>
+                    <p class="text-neutral-200 leading-relaxed">A tendência é criar identidades separadas para agentes, onde o token do agente carrega metadata indicando que é uma ação automatizada em nome de um humano específico. O GitHub já suporta isso com "bot accounts" e o MCP spec está adicionando campos de identidade no protocolo. Isso permite: auditoria precisa (saber que foi o agente), controle fino (limitar o que o agente pode fazer) e responsabilidade clara (o humano que autorizou).</p>
                 </div>
             </div>
         </section>
@@ -273,8 +245,8 @@
                     <span class="text-blue-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Å½Â« Escopos e permissêÂµes</h2>
-                    <p class="text-neutral-300 leading-relaxed">O <span class="text-blue-400 font-semibold">princêÂ­pio do menor privilêÂ©gio</span> êÂ© fundamental: o agente deve ter acesso apenas ao mêÂ­nimo necessêÂ¡rio para completar a tarefa. Escopos OAuth permitem limitar exatamente o que um token pode fazer, recurso por recurso.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🎫 Escopos e permissões</h2>
+                    <p class="text-neutral-300 leading-relaxed">O <span class="text-blue-400 font-semibold">princípio do menor privilégio</span> é fundamental: o agente deve ter acesso apenas ao mínimo necessário para completar a tarefa. Escopos OAuth permitem limitar exatamente o que um token pode fazer, recurso por recurso.</p>
                 </div>
             </div>
 
@@ -283,29 +255,29 @@
                     <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Granularidade de escopos</h3>
                     <div class="space-y-3">
                         <div class="flex items-start space-x-3">
-                            <span class="text-blue-400 font-bold">NêÂ­vel 1:</span>
+                            <span class="text-blue-400 font-bold">Nível 1:</span>
                             <div>
-                                <span class="text-neutral-200"><span class="text-blue-400 font-semibold">Read-only vs Read-write</span> ê¢â¬â A distinêÂ§êÂ£o mais bêÂ¡sica. Um agente que analisa cêÂ³digo precisa apenas de leitura; um que faz commits precisa de escrita.</span>
+                                <span class="text-neutral-200"><span class="text-blue-400 font-semibold">Read-only vs Read-write</span> — A distinção mais básica. Um agente que analisa código precisa apenas de leitura; um que faz commits precisa de escrita.</span>
                             </div>
                         </div>
                         <div class="flex items-start space-x-3">
-                            <span class="text-blue-400 font-bold">NêÂ­vel 2:</span>
+                            <span class="text-blue-400 font-bold">Nível 2:</span>
                             <div>
-                                <span class="text-neutral-200"><span class="text-blue-400 font-semibold">Por recurso</span> ê¢â¬â Acesso ao Calendar mas nêÂ£o ao Gmail. Acesso ao repo X mas nêÂ£o ao repo Y. Cada API define seus escopos.</span>
+                                <span class="text-neutral-200"><span class="text-blue-400 font-semibold">Por recurso</span> — Acesso ao Calendar mas não ao Gmail. Acesso ao repo X mas não ao repo Y. Cada API define seus escopos.</span>
                             </div>
                         </div>
                         <div class="flex items-start space-x-3">
-                            <span class="text-blue-400 font-bold">NêÂ­vel 3:</span>
+                            <span class="text-blue-400 font-bold">Nível 3:</span>
                             <div>
-                                <span class="text-neutral-200"><span class="text-blue-400 font-semibold">Por aêÂ§êÂ£o</span> ê¢â¬â Pode listar events mas nêÂ£o deletar. Pode criar branches mas nêÂ£o fazer merge em main. Granularidade mêÂ¡xima.</span>
+                                <span class="text-neutral-200"><span class="text-blue-400 font-semibold">Por ação</span> — Pode listar events mas não deletar. Pode criar branches mas não fazer merge em main. Granularidade máxima.</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Exemplo: gws com escopos Google</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-3">O gws (Google Workspace CLI) permite escolher escopos no momento da autenticaêÂ§êÂ£o:</p>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Exemplo: gws com escopos Google</h3>
+                    <p class="text-neutral-200 leading-relaxed mb-3">O gws (Google Workspace CLI) permite escolher escopos no momento da autenticação:</p>
                     <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 font-mono text-sm text-neutral-300">
                         <p class="text-blue-400"># Apenas Calendar (read-only)</p>
                         <p>gws auth --scopes calendar.readonly</p>
@@ -325,36 +297,36 @@
                     <span class="text-blue-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âÂ Secrets management</h2>
-                    <p class="text-neutral-300 leading-relaxed">API keys, tokens e credenciais sêÂ£o os ativos mais sensêÂ­veis em qualquer sistema. A regra nêÂºmero um: <span class="text-blue-400 font-semibold">nunca hardcode secrets no cêÂ³digo</span>. Agentes CLI precisam de secrets para funcionar, mas o acesso deve ser controlado e auditado.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔐 Secrets management</h2>
+                    <p class="text-neutral-300 leading-relaxed">API keys, tokens e credenciais são os ativos mais sensíveis em qualquer sistema. A regra número um: <span class="text-blue-400 font-semibold">nunca hardcode secrets no código</span>. Agentes CLI precisam de secrets para funcionar, mas o acesso deve ser controlado e auditado.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-blue-500/10 border border-blue-500/30 rounded-xl p-6">
-                        <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ Boas prêÂ¡ticas</h3>
+                        <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Boas práticas</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Env vars:</strong> <code>export ANTHROPIC_API_KEY=sk-...</code> ê¢â¬â simples, funciona em CI</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Keychain do OS:</strong> macOS Keychain, GNOME Keyring ê¢â¬â protegido por login</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Vaults:</strong> HashiCorp Vault, 1Password CLI ê¢â¬â rotaêÂ§êÂ£o e auditoria</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span><strong>.gitignore:</strong> sempre incluir .env, *.key, credentials.json</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>Env vars:</strong> <code>export ANTHROPIC_API_KEY=sk-...</code> — simples, funciona em CI</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>Keychain do OS:</strong> macOS Keychain, GNOME Keyring — protegido por login</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>Vaults:</strong> HashiCorp Vault, 1Password CLI — rotação e auditoria</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>.gitignore:</strong> sempre incluir .env, *.key, credentials.json</span></li>
                         </ul>
                     </div>
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢ÂÅ MêÂ¡s prêÂ¡ticas</h3>
+                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">❌ Más práticas</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Hardcode:</strong> API key direto no cêÂ³digo-fonte ou em config versionado</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Shared secrets:</strong> mesma API key para todos da equipe</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Sem rotaêÂ§êÂ£o:</strong> mesma key hêÂ¡ anos sem nunca trocar</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Over-scoped:</strong> dar token com acesso total quando precisa sêÂ³ de leitura</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Hardcode:</strong> API key direto no código-fonte ou em config versionado</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Shared secrets:</strong> mesma API key para todos da equipe</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Sem rotação:</strong> mesma key há anos sem nunca trocar</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Over-scoped:</strong> dar token com acesso total quando precisa só de leitura</span></li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">ê¢Å¡Â ê¯Â¸Â Agentes e secrets</h3>
-                    <p class="text-neutral-200 leading-relaxed">Um risco especêÂ­fico dos agentes: se o agente tem acesso ao filesystem, ele pode ler o <code class="text-red-400">.env</code> com todas as suas API keys. Configure o sandbox para que o agente acesse apenas os secrets que precisa. No Claude Code, nunca coloque secrets em CLAUDE.md ê¢â¬â use env vars que o agente herda do shell.</p>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-3">⚠️ Agentes e secrets</h3>
+                    <p class="text-neutral-200 leading-relaxed">Um risco específico dos agentes: se o agente tem acesso ao filesystem, ele pode ler o <code class="text-red-400">.env</code> com todas as suas API keys. Configure o sandbox para que o agente acesse apenas os secrets que precisa. No Claude Code, nunca coloque secrets em CLAUDE.md — use env vars que o agente herda do shell.</p>
                 </div>
             </div>
         </section>
@@ -366,21 +338,21 @@
                     <span class="text-blue-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê¢Åâ¦ AprovaêÂ§êÂ£o humana</h2>
-                    <p class="text-neutral-300 leading-relaxed">O modelo <span class="text-blue-400 font-semibold">human-in-the-loop</span> êÂ© a êÂºltima linha de defesa: antes de executar aêÂ§êÂµes crêÂ­ticas, o agente mostra o que pretende fazer e espera aprovaêÂ§êÂ£o explêÂ­cita do usuêÂ¡rio. Cada agente CLI implementa isso de forma diferente.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">✅ Aprovação humana</h2>
+                    <p class="text-neutral-300 leading-relaxed">O modelo <span class="text-blue-400 font-semibold">human-in-the-loop</span> é a última linha de defesa: antes de executar ações críticas, o agente mostra o que pretende fazer e espera aprovação explícita do usuário. Cada agente CLI implementa isso de forma diferente.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-blue-900/30 to-transparent border border-blue-500/30 rounded-xl p-6">
-                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">NêÂ­veis de aprovaêÂ§êÂ£o</h3>
+                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Níveis de aprovação</h3>
                     <div class="space-y-4">
                         <div class="flex items-center space-x-4">
                             <div class="w-20 text-center">
                                 <span class="px-2 py-1 bg-emerald-500/10 text-emerald-400 rounded text-xs font-bold">AUTO</span>
                             </div>
                             <div>
-                                <p class="text-neutral-200 text-sm"><span class="text-blue-400 font-semibold">Safe actions</span> ê¢â¬â Leitura de arquivos, busca, git status. Executados automaticamente sem pedir permissêÂ£o.</p>
+                                <p class="text-neutral-200 text-sm"><span class="text-blue-400 font-semibold">Safe actions</span> — Leitura de arquivos, busca, git status. Executados automaticamente sem pedir permissão.</p>
                             </div>
                         </div>
                         <div class="flex items-center space-x-4">
@@ -388,7 +360,7 @@
                                 <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs font-bold">ASK</span>
                             </div>
                             <div>
-                                <p class="text-neutral-200 text-sm"><span class="text-blue-400 font-semibold">Risky actions</span> ê¢â¬â EdiêÂ§êÂ£o de arquivos, execuêÂ§êÂ£o de shell commands, git commit. O agente mostra o diff ou comando e pede OK.</p>
+                                <p class="text-neutral-200 text-sm"><span class="text-blue-400 font-semibold">Risky actions</span> — Edição de arquivos, execução de shell commands, git commit. O agente mostra o diff ou comando e pede OK.</p>
                             </div>
                         </div>
                         <div class="flex items-center space-x-4">
@@ -396,26 +368,26 @@
                                 <span class="px-2 py-1 bg-red-500/10 text-red-400 rounded text-xs font-bold">BLOCK</span>
                             </div>
                             <div>
-                                <p class="text-neutral-200 text-sm"><span class="text-blue-400 font-semibold">Dangerous actions</span> ê¢â¬â rm -rf, deploy para produêÂ§êÂ£o, acesso a dados sensêÂ­veis. Bloqueados por padrêÂ£o, mesmo com aprovaêÂ§êÂ£o.</p>
+                                <p class="text-neutral-200 text-sm"><span class="text-blue-400 font-semibold">Dangerous actions</span> — rm -rf, deploy para produção, acesso a dados sensíveis. Bloqueados por padrão, mesmo com aprovação.</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Como cada agente implementa</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Como cada agente implementa</h3>
                     <div class="space-y-3">
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-2"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Claude Code</span> ê¢â¬â Mostra diff completo antes de editar arquivos. Mostra comando completo antes de executar no shell. Aceita allowlists via settings.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Claude Code</span> — Mostra diff completo antes de editar arquivos. Mostra comando completo antes de executar no shell. Aceita allowlists via settings.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-2"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Gemini CLI</span> ê¢â¬â Pede confirmaêÂ§êÂ£o para shell commands. Sandbox mode executa tudo em ambiente isolado sem pedir aprovaêÂ§êÂ£o.</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Gemini CLI</span> — Pede confirmação para shell commands. Sandbox mode executa tudo em ambiente isolado sem pedir aprovação.</span>
                         </div>
                         <div class="flex items-start space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-2"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Codex CLI</span> ê¢â¬â Roda tudo em sandbox Docker. Aplica mudanêÂ§as ao host apenas com aprovaêÂ§êÂ£o final (apply patch).</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Codex CLI</span> — Roda tudo em sandbox Docker. Aplica mudanças ao host apenas com aprovação final (apply patch).</span>
                         </div>
                     </div>
                 </div>
@@ -429,35 +401,35 @@
                     <span class="text-blue-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ÂÂ¢ SSO e integraêÂ§êÂ£o corporativa</h2>
-                    <p class="text-neutral-300 leading-relaxed">Em empresas, a autenticaêÂ§êÂ£o individual por OAuth nêÂ£o escala. A integraêÂ§êÂ£o com <span class="text-blue-400 font-semibold">SSO (Single Sign-On)</span> via SAML ou OIDC permite que agentes CLI se autentiquem usando a identidade corporativa do usuêÂ¡rio, com todos os controles centralizados.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🏢 SSO e integração corporativa</h2>
+                    <p class="text-neutral-300 leading-relaxed">Em empresas, a autenticação individual por OAuth não escala. A integração com <span class="text-blue-400 font-semibold">SSO (Single Sign-On)</span> via SAML ou OIDC permite que agentes CLI se autentiquem usando a identidade corporativa do usuário, com todos os controles centralizados.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-blue-900/30 to-transparent border border-blue-500/30 rounded-xl p-6">
-                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">IntegraêÂ§êÂ£o enterprise</h3>
+                    <h3 class="text-blue-400 font-bold text-sm uppercase tracking-wider mb-3">Integração enterprise</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">SAML 2.0</span>
-                            <p class="text-neutral-400 text-sm mt-2">Protocolo XML maduro. Usado por grandes empresas. O CLI redireciona para o IdP corporativo (Okta, Entra ID). Login êÂºnico para todas as ferramentas.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Protocolo XML maduro. Usado por grandes empresas. O CLI redireciona para o IdP corporativo (Okta, Entra ID). Login único para todas as ferramentas.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">OIDC (OpenID Connect)</span>
-                            <p class="text-neutral-400 text-sm mt-2">Protocolo moderno baseado em OAuth 2.0. Retorna ID tokens com claims do usuêÂ¡rio. Mais simples que SAML. Preferido por ferramentas cloud-native.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Protocolo moderno baseado em OAuth 2.0. Retorna ID tokens com claims do usuário. Mais simples que SAML. Preferido por ferramentas cloud-native.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">Provisioning (SCIM)</span>
-                            <p class="text-neutral-400 text-sm mt-2">CriaêÂ§êÂ£o e remoêÂ§êÂ£o automêÂ¡tica de acesso quando funcionêÂ¡rio entra/sai. O agente perde acesso no mesmo dia que o funcionêÂ¡rio sai da empresa.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Criação e remoção automática de acesso quando funcionário entra/sai. O agente perde acesso no mesmo dia que o funcionário sai da empresa.</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600">
                             <span class="text-blue-400 font-bold text-sm">Conditional Access</span>
-                            <p class="text-neutral-400 text-sm mt-2">PolêÂ­ticas que restringem acesso por IP, dispositivo, horêÂ¡rio ou nêÂ­vel de risco. Agente em rede corporativa? OK. Agente em cafêÂ©? MFA obrigatêÂ³rio.</p>
+                            <p class="text-neutral-400 text-sm mt-2">Políticas que restringem acesso por IP, dispositivo, horário ou nível de risco. Agente em rede corporativa? OK. Agente em café? MFA obrigatório.</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">A integraêÂ§êÂ£o de agentes CLI com infra enterprise existente êÂ© um dos maiores desafios de adoêÂ§êÂ£o. Empresas que jêÂ¡ investiram em Active Directory/Entra ID, Okta ou Google Workspace esperam que agentes CLI respeitem as mesmas polêÂ­ticas de acesso que aplicaêÂ§êÂµes web. Os agentes que oferecerem SSO nativo e integraêÂ§êÂ£o com IdPs corporativos terêÂ£o vantagem na adoêÂ§êÂ£o enterprise.</p>
+                <p class="text-neutral-300 leading-relaxed">A integração de agentes CLI com infra enterprise existente é um dos maiores desafios de adoção. Empresas que já investiram em Active Directory/Entra ID, Okta ou Google Workspace esperam que agentes CLI respeitem as mesmas políticas de acesso que aplicações web. Os agentes que oferecerem SSO nativo e integração com IdPs corporativos terão vantagem na adoção enterprise.</p>
             </div>
         </section>
 
@@ -468,41 +440,41 @@
 
                 <div class="space-y-4 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">OAuth 2.0 (authorization code e device flow) êÂ© o padrêÂ£o para autenticaêÂ§êÂ£o de agentes CLI</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">OAuth 2.0 (authorization code e device flow) é o padrão para autenticação de agentes CLI</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">A identidade do agente vs do usuêÂ¡rio êÂ© um problema aberto ê¢â¬â identidades separadas estêÂ£o emergindo</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">A identidade do agente vs do usuário é um problema aberto — identidades separadas estão emergindo</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Escopos OAuth implementam o princêÂ­pio do menor privilêÂ©gio por recurso e aêÂ§êÂ£o</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Escopos OAuth implementam o princípio do menor privilégio por recurso e ação</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Secrets nunca devem ser hardcoded ê¢â¬â use env vars, keychains ou vaults</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Secrets nunca devem ser hardcoded — use env vars, keychains ou vaults</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">AprovaêÂ§êÂ£o humana em trêÂªs nêÂ­veis: auto-approve safe, ask for risky, block dangerous</span>
+                        <span class="text-blue-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Aprovação humana em três níveis: auto-approve safe, ask for risky, block dangerous</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-blue-400 font-bold">ê¢Åâ</span>
+                        <span class="text-blue-400 font-bold">✓</span>
                         <span class="text-neutral-200">SSO via SAML/OIDC e provisioning via SCIM integram agentes com infra corporativa</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-blue-400 font-semibold">PrêÂ³ximo mêÂ³dulo:</span> Vamos explorar saêÂ­da estruturada ê¢â¬â como JSON, schemas e introspecêÂ§êÂ£o permitem que agentes descubram e usem APIs dinamicamente.</p>
+                    <p class="text-neutral-300"><span class="text-blue-400 font-semibold">Próximo módulo:</span> Vamos explorar saída estruturada — como JSON, schemas e introspecção permitem que agentes descubram e usem APIs dinamicamente.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â MêÂ³dulo Anterior
+                        ← Módulo Anterior
                     </a>
                     <a href="modulo-2-5.html" class="flex-1 text-center px-6 py-3 bg-blue-500/20 hover:bg-blue-500/30 border border-blue-500/30 rounded-xl text-blue-400 font-semibold transition-colors">
-                        PrêÂ³ximo MêÂ³dulo ê¢â â
+                        Próximo Módulo →
                     </a>
                 </div>
             </div>

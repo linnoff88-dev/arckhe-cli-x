@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MêÂ³dulo 4.1 - Gemini CLI: o agente terminal do Google | CLI-x</title>
+    <title>Módulo 4.1 - Gemini CLI: o agente terminal do Google | CLI-x</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -73,35 +73,7 @@
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
         html:not(.dark) nav { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #e5e7eb !important; }
         html:not(.dark) footer { background-color: #ffffff !important; border-color: #e5e7eb !important; }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+    </style>
 </head>
 <body class="bg-dark-900 text-white font-sans">
 
@@ -111,11 +83,11 @@
             <div class="flex justify-between items-center h-14">
                 <div class="flex items-center space-x-4">
                     <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-                        <span class="text-2xl">ê¢Å¡Â¡</span>
+                        <span class="text-2xl">⚡</span>
                         <span class="font-bold text-lg hidden sm:inline">CLI-x</span>
                     </a>
                     <span class="text-neutral-600">|</span>
-                    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+                    <a href="https://linnoff88-dev.github.io/arckhe-cli-x" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
                 </div>
                 <div class="flex items-center space-x-1 sm:space-x-2">
                     <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -123,7 +95,7 @@
                     <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CLI-Anything</span></a>
                     <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Ecossistema</span></a>
                     <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Projetos</span></a>
-                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">EstratêÂ©gia</span></a>
+                    <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Estratégia</span></a>
                     <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
                         <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                         <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
@@ -137,36 +109,36 @@
 
         <!-- Breadcrumb -->
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-8">
-            <a href="../../index.html" class="hover:text-amber-400 transition-colors">InêÂ­cio</a>
+            <a href="../../index.html" class="hover:text-amber-400 transition-colors">Início</a>
             <span>/</span>
             <a href="index.html" class="hover:text-amber-400 transition-colors">Trilha 4</a>
             <span>/</span>
-            <span class="text-amber-400">MêÂ³dulo 4.1</span>
+            <span class="text-amber-400">Módulo 4.1</span>
         </nav>
 
         <!-- Header -->
         <div class="header-gradient bg-gradient-to-b from-amber-900/30 to-transparent rounded-2xl p-8 mb-12 border border-amber-500/30">
             <div class="flex items-center space-x-3 mb-4">
-                <span class="px-3 py-1 bg-amber-500/20 text-amber-400 rounded-full text-xs font-bold tracking-wider uppercase">MêÂ³dulo 4.1</span>
-                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">AnêÂ¡lise</span>
+                <span class="px-3 py-1 bg-amber-500/20 text-amber-400 rounded-full text-xs font-bold tracking-wider uppercase">Módulo 4.1</span>
+                <span class="px-3 py-1 bg-dark-700 text-neutral-300 rounded-full text-xs font-medium">Análise</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Gemini CLI: o agente terminal do Google</h1>
-            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">O agente open source do Google que traz o poder do Gemini direto para o terminal. Coding, pesquisa, geraêÂ§êÂ£o de conteêÂºdo, automaêÂ§êÂ£o e resoluêÂ§êÂ£o de problemas -- tudo via linha de comando.</p>
+            <p class="text-lg text-neutral-300 mb-6 max-w-3xl">O agente open source do Google que traz o poder do Gemini direto para o terminal. Coding, pesquisa, geração de conteúdo, automação e resolução de problemas -- tudo via linha de comando.</p>
             <div class="flex flex-wrap gap-4">
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-amber-400 font-bold">6</span>
-                    <span class="text-neutral-400 text-sm">TêÂ³picos</span>
+                    <span class="text-neutral-400 text-sm">Tópicos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
                     <span class="text-amber-400 font-bold">35</span>
                     <span class="text-neutral-400 text-sm">Minutos</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-amber-400 font-bold">IntermediêÂ¡rio</span>
-                    <span class="text-neutral-400 text-sm">NêÂ­vel</span>
+                    <span class="text-amber-400 font-bold">Intermediário</span>
+                    <span class="text-neutral-400 text-sm">Nível</span>
                 </div>
                 <div class="flex items-center space-x-2 bg-dark-800/80 rounded-lg px-4 py-2">
-                    <span class="text-amber-400 font-bold">AnêÂ¡lise</span>
+                    <span class="text-amber-400 font-bold">Análise</span>
                     <span class="text-neutral-400 text-sm">Tipo</span>
                 </div>
             </div>
@@ -179,44 +151,44 @@
                     <span class="text-amber-400 font-bold text-lg">1</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ÅÂ O que êÂ© Gemini CLI</h2>
-                    <p class="text-neutral-300 leading-relaxed">Um agente open source do Google que traz o poder do modelo Gemini direto para o terminal. <span class="text-amber-400 font-semibold">NêÂ£o êÂ© apenas um chatbot</span> ê¢â¬â êÂ© um agente completo capaz de ler arquivos, executar comandos, buscar na web e resolver problemas complexos.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🌐 O que é Gemini CLI</h2>
+                    <p class="text-neutral-300 leading-relaxed">Um agente open source do Google que traz o poder do modelo Gemini direto para o terminal. <span class="text-amber-400 font-semibold">Não é apenas um chatbot</span> — é um agente completo capaz de ler arquivos, executar comandos, buscar na web e resolver problemas complexos.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
                     <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Conceito Principal</h3>
-                    <p class="text-neutral-200 leading-relaxed mb-4">Gemini CLI êÂ© o agente terminal oficial do Google, disponêÂ­vel como projeto open source. Ele conecta o modelo Gemini diretamente ao seu terminal, permitindo uso geral:</p>
+                    <p class="text-neutral-200 leading-relaxed mb-4">Gemini CLI é o agente terminal oficial do Google, disponível como projeto open source. Ele conecta o modelo Gemini diretamente ao seu terminal, permitindo uso geral:</p>
                     <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-amber-400 font-bold text-sm">Coding</span>
-                            <p class="text-neutral-400 text-xs mt-1">Editar e gerar cêÂ³digo</p>
+                            <p class="text-neutral-400 text-xs mt-1">Editar e gerar código</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-amber-400 font-bold text-sm">Pesquisa</span>
                             <p class="text-neutral-400 text-xs mt-1">Busca na internet</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
-                            <span class="text-amber-400 font-bold text-sm">ConteêÂºdo</span>
-                            <p class="text-neutral-400 text-xs mt-1">GeraêÂ§êÂ£o de texto</p>
+                            <span class="text-amber-400 font-bold text-sm">Conteúdo</span>
+                            <p class="text-neutral-400 text-xs mt-1">Geração de texto</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-amber-400 font-bold text-sm">Problemas</span>
-                            <p class="text-neutral-400 text-xs mt-1">Debug e resoluêÂ§êÂ£o</p>
+                            <p class="text-neutral-400 text-xs mt-1">Debug e resolução</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
-                            <span class="text-amber-400 font-bold text-sm">AutomaêÂ§êÂ£o</span>
+                            <span class="text-amber-400 font-bold text-sm">Automação</span>
                             <p class="text-neutral-400 text-xs mt-1">Tarefas repetitivas</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">RepositêÂ³rio oficial: <span class="text-amber-400 font-semibold">github.com/google-gemini/gemini-cli</span>. O projeto foi lanêÂ§ado como open source e aceita contribuiêÂ§êÂµes da comunidade. Posicionamento: ser o agente universal do terminal ê¢â¬â nêÂ£o apenas para coding, mas para qualquer tarefa que envolva texto, arquivos e automaêÂ§êÂ£o.</p>
+                <p class="text-neutral-300 leading-relaxed">Repositório oficial: <span class="text-amber-400 font-semibold">github.com/google-gemini/gemini-cli</span>. O projeto foi lançado como open source e aceita contribuições da comunidade. Posicionamento: ser o agente universal do terminal — não apenas para coding, mas para qualquer tarefa que envolva texto, arquivos e automação.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Por que isso importa</h3>
-                    <p class="text-neutral-200 leading-relaxed">Diferente de chatbots web, o Gemini CLI opera diretamente no seu ambiente local. Ele pode ler seus arquivos, executar scripts, acessar a internet e encadear operaêÂ§êÂµes complexas. Isso muda o paradigma: de "perguntar e copiar" para "pedir e executar".</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Por que isso importa</h3>
+                    <p class="text-neutral-200 leading-relaxed">Diferente de chatbots web, o Gemini CLI opera diretamente no seu ambiente local. Ele pode ler seus arquivos, executar scripts, acessar a internet e encadear operações complexas. Isso muda o paradigma: de "perguntar e copiar" para "pedir e executar".</p>
                 </div>
             </div>
         </section>
@@ -228,54 +200,54 @@
                     <span class="text-amber-400 font-bold text-lg">2</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸âºÂ ê¯Â¸Â Ferramentas embutidas</h2>
-                    <p class="text-neutral-300 leading-relaxed">Gemini CLI vem com ferramentas nativas que sêÂ£o as <span class="text-amber-400 font-semibold">"mêÂ£os" do agente</span> ê¢â¬â capacidades concretas para interagir com o mundo real a partir do terminal.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🛠️ Ferramentas embutidas</h2>
+                    <p class="text-neutral-300 leading-relaxed">Gemini CLI vem com ferramentas nativas que são as <span class="text-amber-400 font-semibold">"mãos" do agente</span> — capacidades concretas para interagir com o mundo real a partir do terminal.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Ferramentas nativas</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Ferramentas nativas</h3>
                     <div class="space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Shell execution:</span> executa comandos no terminal e lêÂª o output ê¢â¬â o agente pode rodar scripts, instalar pacotes, compilar cêÂ³digo</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Shell execution:</span> executa comandos no terminal e lê o output — o agente pode rodar scripts, instalar pacotes, compilar código</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">File read/write:</span> lêÂª e escreve arquivos no filesystem ê¢â¬â ediêÂ§êÂ£o de cêÂ³digo, criaêÂ§êÂ£o de configs, anêÂ¡lise de logs</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">File read/write:</span> lê e escreve arquivos no filesystem — edição de código, criação de configs, análise de logs</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Web search:</span> busca na internet usando Google Search ê¢â¬â pesquisa de documentaêÂ§êÂ£o, exemplos, soluêÂ§êÂµes</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Web search:</span> busca na internet usando Google Search — pesquisa de documentação, exemplos, soluções</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Web fetch:</span> baixa conteêÂºdo de URLs ê¢â¬â lêÂª pêÂ¡ginas web, APIs, documentaêÂ§êÂ£o online diretamente</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Web fetch:</span> baixa conteúdo de URLs — lê páginas web, APIs, documentação online diretamente</span>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O conceito fundamental êÂ© que <span class="text-amber-400 font-semibold">ferramentas sêÂ£o as "mêÂ£os" do agente</span>. Sem ferramentas, um LLM êÂ© apenas um gerador de texto. Com ferramentas, ele se torna um agente capaz de agir no mundo. Gemini CLI jêÂ¡ vem equipado com as ferramentas mais essenciais para operar no terminal: ler, escrever, executar e pesquisar.</p>
+                <p class="text-neutral-300 leading-relaxed">O conceito fundamental é que <span class="text-amber-400 font-semibold">ferramentas são as "mãos" do agente</span>. Sem ferramentas, um LLM é apenas um gerador de texto. Com ferramentas, ele se torna um agente capaz de agir no mundo. Gemini CLI já vem equipado com as ferramentas mais essenciais para operar no terminal: ler, escrever, executar e pesquisar.</p>
 
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Fluxo têÂ­pico</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Fluxo típico</h3>
                     <div class="flex flex-col sm:flex-row items-center justify-center space-y-2 sm:space-y-0 sm:space-x-4 text-center">
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">Prompt</span>
                             <p class="text-neutral-400 text-sm mt-1">"Corrija o bug em app.py"</p>
                         </div>
-                        <span class="text-amber-400 text-xl">ê¢â â</span>
+                        <span class="text-amber-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">File read</span>
-                            <p class="text-neutral-400 text-sm mt-1">LêÂª app.py</p>
+                            <p class="text-neutral-400 text-sm mt-1">Lê app.py</p>
                         </div>
-                        <span class="text-amber-400 text-xl">ê¢â â</span>
+                        <span class="text-amber-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">File write</span>
-                            <p class="text-neutral-400 text-sm mt-1">Aplica correêÂ§êÂ£o</p>
+                            <p class="text-neutral-400 text-sm mt-1">Aplica correção</p>
                         </div>
-                        <span class="text-amber-400 text-xl">ê¢â â</span>
+                        <span class="text-amber-400 text-xl">→</span>
                         <div class="bg-dark-800 rounded-lg px-4 py-3 border border-dark-600">
                             <span class="text-amber-400 font-bold">Shell</span>
                             <p class="text-neutral-400 text-sm mt-1">Roda testes</p>
@@ -292,48 +264,48 @@
                     <span class="text-amber-400 font-bold text-lg">3</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸Â§Â© ExtensêÂµes</h2>
-                    <p class="text-neutral-300 leading-relaxed">O sistema de extensêÂµes do Gemini CLI vai alêÂ©m de plugins simples ê¢â¬â empacota <span class="text-amber-400 font-semibold">MCP servers, prompts, comandos, hooks, sub-agents e skills</span> num êÂºnico modelo de distribuiêÂ§êÂ£o.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🧩 Extensões</h2>
+                    <p class="text-neutral-300 leading-relaxed">O sistema de extensões do Gemini CLI vai além de plugins simples — empacota <span class="text-amber-400 font-semibold">MCP servers, prompts, comandos, hooks, sub-agents e skills</span> num único modelo de distribuição.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="space-y-4">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider">O que uma extensêÂ£o empacota</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider">O que uma extensão empacota</h3>
                     <div class="relative border-l-2 border-amber-500/30 pl-6 space-y-6">
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
                             <p class="text-amber-400 font-bold text-sm">MCP Servers</p>
-                            <p class="text-neutral-300 text-sm">Servidores MCP que expêÂµem ferramentas adicionais ao agente ê¢â¬â acesso a bancos de dados, APIs externas, serviêÂ§os cloud.</p>
+                            <p class="text-neutral-300 text-sm">Servidores MCP que expõem ferramentas adicionais ao agente — acesso a bancos de dados, APIs externas, serviços cloud.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
                             <p class="text-amber-400 font-bold text-sm">Prompts customizados</p>
-                            <p class="text-neutral-300 text-sm">Templates de prompts prêÂ©-configurados para tarefas especêÂ­ficas ê¢â¬â review de cêÂ³digo, anêÂ¡lise de seguranêÂ§a, geraêÂ§êÂ£o de docs.</p>
+                            <p class="text-neutral-300 text-sm">Templates de prompts pré-configurados para tarefas específicas — review de código, análise de segurança, geração de docs.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
                             <p class="text-amber-400 font-bold text-sm">Comandos</p>
-                            <p class="text-neutral-300 text-sm">Novos comandos slash disponêÂ­veis no chat ê¢â¬â atalhos para workflows complexos.</p>
+                            <p class="text-neutral-300 text-sm">Novos comandos slash disponíveis no chat — atalhos para workflows complexos.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
                             <p class="text-amber-400 font-bold text-sm">Hooks</p>
-                            <p class="text-neutral-300 text-sm">Callbacks prêÂ©/pêÂ³s execuêÂ§êÂ£o de ferramentas ê¢â¬â logging, validaêÂ§êÂ£o, transformaêÂ§êÂ£o de output.</p>
+                            <p class="text-neutral-300 text-sm">Callbacks pré/pós execução de ferramentas — logging, validação, transformação de output.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
                             <p class="text-amber-400 font-bold text-sm">Sub-agents e Skills</p>
-                            <p class="text-neutral-300 text-sm">Agentes especializados e conjuntos de habilidades que o agente principal pode invocar para tarefas especêÂ­ficas.</p>
+                            <p class="text-neutral-300 text-sm">Agentes especializados e conjuntos de habilidades que o agente principal pode invocar para tarefas específicas.</p>
                         </div>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">A configuraêÂ§êÂ£o de extensêÂµes êÂ© feita via arquivo JSON no projeto ou globalmente. O ecossistema inclui extensêÂµes oficiais do Google, de parceiros e da comunidade. O blog oficial detalha o sistema de extensêÂµes e como criar as suas prêÂ³prias.</p>
+                <p class="text-neutral-300 leading-relaxed">A configuração de extensões é feita via arquivo JSON no projeto ou globalmente. O ecossistema inclui extensões oficiais do Google, de parceiros e da comunidade. O blog oficial detalha o sistema de extensões e como criar as suas próprias.</p>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Dica prêÂ¡tica</h3>
-                    <p class="text-neutral-200 leading-relaxed">Comece explorando extensêÂµes da comunidade antes de criar a sua. O ecossistema de extensêÂµes jêÂ¡ cobre os casos de uso mais comuns: GitHub, Jira, bancos de dados SQL, APIs REST. Criar extensêÂµes prêÂ³prias faz sentido para ferramentas internas e workflows especêÂ­ficos do seu time.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Dica prática</h3>
+                    <p class="text-neutral-200 leading-relaxed">Comece explorando extensões da comunidade antes de criar a sua. O ecossistema de extensões já cobre os casos de uso mais comuns: GitHub, Jira, bancos de dados SQL, APIs REST. Criar extensões próprias faz sentido para ferramentas internas e workflows específicos do seu time.</p>
                 </div>
             </div>
         </section>
@@ -345,49 +317,49 @@
                     <span class="text-amber-400 font-bold text-lg">4</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ Sandbox e seguranêÂ§a</h2>
-                    <p class="text-neutral-300 leading-relaxed">Um agente com acesso ao terminal êÂ© poderoso ê¢â¬â e perigoso. Gemini CLI implementa <span class="text-amber-400 font-semibold">sandbox e polêÂ­ticas configurêÂ¡veis</span> para controlar o que o agente pode e nêÂ£o pode fazer.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔒 Sandbox e segurança</h2>
+                    <p class="text-neutral-300 leading-relaxed">Um agente com acesso ao terminal é poderoso — e perigoso. Gemini CLI implementa <span class="text-amber-400 font-semibold">sandbox e políticas configuráveis</span> para controlar o que o agente pode e não pode fazer.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ Com sandbox</h3>
+                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Com sandbox</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Isolamento:</strong> comandos rodam em ambiente isolado, sem acesso irrestrito ao sistema</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>PolêÂ­ticas:</strong> regras configurêÂ¡veis definem quais diretêÂ³rios, comandos e recursos sêÂ£o acessêÂ­veis</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>AprovaêÂ§êÂ£o:</strong> comandos potencialmente perigosos requerem confirmaêÂ§êÂ£o do usuêÂ¡rio</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Auditoria:</strong> log detalhado de todas as aêÂ§êÂµes executadas pelo agente</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Isolamento:</strong> comandos rodam em ambiente isolado, sem acesso irrestrito ao sistema</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Políticas:</strong> regras configuráveis definem quais diretórios, comandos e recursos são acessíveis</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Aprovação:</strong> comandos potencialmente perigosos requerem confirmação do usuário</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Auditoria:</strong> log detalhado de todas as ações executadas pelo agente</span></li>
                         </ul>
                     </div>
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Å¡Â ê¯Â¸Â Riscos sem sandbox</h3>
+                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">⚠️ Riscos sem sandbox</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>rm -rf /:</strong> sem controle, um agente pode deletar arquivos crêÂ­ticos</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>ExfiltraêÂ§êÂ£o:</strong> pode enviar dados sensêÂ­veis para URLs externas</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>InstalaêÂ§êÂ£o:</strong> pode instalar software malicioso sem que o usuêÂ¡rio saiba</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>ConfiguraêÂ§êÂ£o:</strong> pode alterar configs do sistema, SSH keys, credenciais</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>rm -rf /:</strong> sem controle, um agente pode deletar arquivos críticos</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Exfiltração:</strong> pode enviar dados sensíveis para URLs externas</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Instalação:</strong> pode instalar software malicioso sem que o usuário saiba</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Configuração:</strong> pode alterar configs do sistema, SSH keys, credenciais</span></li>
                         </ul>
                     </div>
                 </div>
 
-                <p class="text-neutral-300 leading-relaxed">O modo sandbox êÂ© documentado em detalhe no repositêÂ³rio oficial. A documentaêÂ§êÂ£o de sandboxing do Gemini CLI descreve como configurar diferentes nêÂ­veis de isolamento dependendo do caso de uso ê¢â¬â desde desenvolvimento local atêÂ© ambientes de produêÂ§êÂ£o.</p>
+                <p class="text-neutral-300 leading-relaxed">O modo sandbox é documentado em detalhe no repositório oficial. A documentação de sandboxing do Gemini CLI descreve como configurar diferentes níveis de isolamento dependendo do caso de uso — desde desenvolvimento local até ambientes de produção.</p>
 
                 <div class="bg-gradient-to-r from-amber-900/30 to-transparent border border-amber-500/30 rounded-xl p-6">
-                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">NêÂ­veis de confianêÂ§a</h3>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-3">Níveis de confiança</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-emerald-400 font-bold text-sm">Restrito</span>
-                            <p class="text-neutral-400 text-xs mt-1">SêÂ³ leitura, sem shell</p>
+                            <p class="text-neutral-400 text-xs mt-1">Só leitura, sem shell</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
-                            <span class="text-amber-400 font-bold text-sm">PadrêÂ£o</span>
-                            <p class="text-neutral-400 text-xs mt-1">AprovaêÂ§êÂ£o por comando</p>
+                            <span class="text-amber-400 font-bold text-sm">Padrão</span>
+                            <p class="text-neutral-400 text-xs mt-1">Aprovação por comando</p>
                         </div>
                         <div class="bg-dark-800 rounded-lg p-3 border border-dark-600 text-center">
                             <span class="text-red-400 font-bold text-sm">Yolo</span>
-                            <p class="text-neutral-400 text-xs mt-1">ExecuêÂ§êÂ£o automêÂ¡tica</p>
+                            <p class="text-neutral-400 text-xs mt-1">Execução automática</p>
                         </div>
                     </div>
                 </div>
@@ -401,8 +373,8 @@
                     <span class="text-amber-400 font-bold text-lg">5</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê¢Å¡â¢ê¯Â¸Â ConfiguraêÂ§êÂ£o e setup</h2>
-                    <p class="text-neutral-300 leading-relaxed">Do zero ao primeiro uso: instalaêÂ§êÂ£o, autenticaêÂ§êÂ£o e configuraêÂ§êÂ£o do Gemini CLI <span class="text-amber-400 font-semibold">em poucos minutos</span>.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">⚙️ Configuração e setup</h2>
+                    <p class="text-neutral-300 leading-relaxed">Do zero ao primeiro uso: instalação, autenticação e configuração do Gemini CLI <span class="text-amber-400 font-semibold">em poucos minutos</span>.</p>
                 </div>
             </div>
 
@@ -412,37 +384,37 @@
                     <div class="relative border-l-2 border-amber-500/30 pl-6 space-y-6">
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">1. InstalaêÂ§êÂ£o via npm</p>
-                            <p class="text-neutral-300 text-sm"><code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">npm install -g @google/gemini-cli</code> ê¢â¬â requer Node.js 18+. TambêÂ©m disponêÂ­vel via npx para uso sem instalaêÂ§êÂ£o global.</p>
+                            <p class="text-amber-400 font-bold text-sm">1. Instalação via npm</p>
+                            <p class="text-neutral-300 text-sm"><code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">npm install -g @google/gemini-cli</code> — requer Node.js 18+. Também disponível via npx para uso sem instalação global.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">2. AutenticaêÂ§êÂ£o</p>
-                            <p class="text-neutral-300 text-sm">Login com conta Google. O CLI abre o navegador para OAuth. Suporta tambêÂ©m API key para uso programêÂ¡tico e em CI/CD.</p>
+                            <p class="text-amber-400 font-bold text-sm">2. Autenticação</p>
+                            <p class="text-neutral-300 text-sm">Login com conta Google. O CLI abre o navegador para OAuth. Suporta também API key para uso programático e em CI/CD.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
-                            <p class="text-amber-400 font-bold text-sm">3. ConfiguraêÂ§êÂ£o</p>
-                            <p class="text-neutral-300 text-sm">Arquivo de configuraêÂ§êÂ£o define modelo preferido, contexto padrêÂ£o, ferramentas habilitadas e extensêÂµes. Pode ser global ou por projeto.</p>
+                            <p class="text-amber-400 font-bold text-sm">3. Configuração</p>
+                            <p class="text-neutral-300 text-sm">Arquivo de configuração define modelo preferido, contexto padrão, ferramentas habilitadas e extensões. Pode ser global ou por projeto.</p>
                         </div>
                         <div class="relative">
                             <div class="absolute -left-8 w-4 h-4 rounded-full bg-amber-500 border-2 border-dark-900"></div>
                             <p class="text-amber-400 font-bold text-sm">4. Primeiro uso</p>
-                            <p class="text-neutral-300 text-sm">Execute <code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">gemini</code> no terminal. O agente carrega o contexto do diretêÂ³rio atual e estêÂ¡ pronto para receber instruêÂ§êÂµes.</p>
+                            <p class="text-neutral-300 text-sm">Execute <code class="bg-dark-700 px-2 py-0.5 rounded text-amber-400 text-sm">gemini</code> no terminal. O agente carrega o contexto do diretório atual e está pronto para receber instruções.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="bg-sky-500/10 border border-sky-500/30 rounded-xl p-6">
-                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÅ  Requisitos</h3>
+                    <h3 class="text-sky-400 font-bold text-sm uppercase tracking-wider mb-3">📊 Requisitos</h3>
                     <div class="space-y-3">
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Node.js:</span> versêÂ£o 18 ou superior</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Node.js:</span> versão 18 ou superior</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
-                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Conta Google:</span> necessêÂ¡ria para autenticaêÂ§êÂ£o OAuth</span>
+                            <span class="text-neutral-200"><span class="font-semibold text-sky-400">Conta Google:</span> necessária para autenticação OAuth</span>
                         </div>
                         <div class="flex items-center space-x-3">
                             <span class="w-2 h-2 rounded-full bg-sky-400"></span>
@@ -460,35 +432,35 @@
                     <span class="text-amber-400 font-bold text-lg">6</span>
                 </div>
                 <div>
-                    <h2 class="text-2xl font-bold text-white mb-2">ê°Å¸ââ Gemini CLI vs outros</h2>
-                    <p class="text-neutral-300 leading-relaxed">Como o Gemini CLI se posiciona no ecossistema de agentes CLI? <span class="text-amber-400 font-semibold">ForêÂ§as, fraquezas e quando escolhêÂª-lo</span> em relaêÂ§êÂ£o êÂ s alternativas.</p>
+                    <h2 class="text-2xl font-bold text-white mb-2">🔄 Gemini CLI vs outros</h2>
+                    <p class="text-neutral-300 leading-relaxed">Como o Gemini CLI se posiciona no ecossistema de agentes CLI? <span class="text-amber-400 font-semibold">Forças, fraquezas e quando escolhê-lo</span> em relação às alternativas.</p>
                 </div>
             </div>
 
             <div class="ml-0 sm:ml-17 space-y-6">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-6">
-                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Åâ¦ ForêÂ§as</h3>
+                        <h3 class="text-emerald-400 font-bold text-sm uppercase tracking-wider mb-4">✅ Forças</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>IntegraêÂ§êÂ£o Google:</strong> acesso nativo a Google Cloud, Workspace e serviêÂ§os</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>ExtensêÂµes ricas:</strong> ecossistema de extensêÂµes com MCP, hooks, sub-agents</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Modelo Gemini:</strong> contexto longo, multimodal, raciocêÂ­nio forte</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Open source:</strong> cêÂ³digo aberto, auditêÂ¡vel, extensêÂ­vel pela comunidade</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Integração Google:</strong> acesso nativo a Google Cloud, Workspace e serviços</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Extensões ricas:</strong> ecossistema de extensões com MCP, hooks, sub-agents</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Modelo Gemini:</strong> contexto longo, multimodal, raciocínio forte</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span><strong>Open source:</strong> código aberto, auditável, extensível pela comunidade</span></li>
                         </ul>
                     </div>
                     <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">ê¢Å¡Â ê¯Â¸Â Fraquezas</h3>
+                        <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider mb-4">⚠️ Fraquezas</h3>
                         <ul class="space-y-3 text-neutral-200 text-sm">
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>DependêÂªncia Google:</strong> requer conta Google para autenticaêÂ§êÂ£o</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Ecossistema mais novo:</strong> menos extensêÂµes e integraêÂ§êÂµes que concorrentes maduros</span></li>
-                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Lock-in parcial:</strong> extensêÂµes escritas para Gemini nêÂ£o rodam em outros CLIs diretamente</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Dependência Google:</strong> requer conta Google para autenticação</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Ecossistema mais novo:</strong> menos extensões e integrações que concorrentes maduros</span></li>
+                            <li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Lock-in parcial:</strong> extensões escritas para Gemini não rodam em outros CLIs diretamente</span></li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="bg-primary/10 border border-primary/30 rounded-xl p-6">
-                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">ê°Å¸âÂ¡ Quando escolher Gemini CLI</h3>
-                    <p class="text-neutral-200 leading-relaxed">Gemini CLI êÂ© a melhor escolha quando seu time jêÂ¡ opera no ecossistema Google: Google Cloud Platform, Google Workspace (Gmail, Drive, Calendar, Docs). A integraêÂ§êÂ£o nativa com esses serviêÂ§os ê¢â¬â especialmente via extensêÂµes como gws ê¢â¬â cria um fluxo de trabalho que nenhum outro agente CLI consegue igualar no contexto Google.</p>
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-wider mb-3">💡 Quando escolher Gemini CLI</h3>
+                    <p class="text-neutral-200 leading-relaxed">Gemini CLI é a melhor escolha quando seu time já opera no ecossistema Google: Google Cloud Platform, Google Workspace (Gmail, Drive, Calendar, Docs). A integração nativa com esses serviços — especialmente via extensões como gws — cria um fluxo de trabalho que nenhum outro agente CLI consegue igualar no contexto Google.</p>
                 </div>
             </div>
         </section>
@@ -499,37 +471,37 @@
                 <h2 class="text-2xl font-bold text-white mb-6">Resumo Final</h2>
                 <div class="space-y-4 mb-8">
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Gemini CLI êÂ© o agente terminal open source do Google ê¢â¬â coding, pesquisa, automaêÂ§êÂ£o e resoluêÂ§êÂ£o de problemas</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Gemini CLI é o agente terminal open source do Google — coding, pesquisa, automação e resolução de problemas</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Ferramentas embutidas (shell, files, web search, web fetch) sêÂ£o as "mêÂ£os" que permitem ao agente agir no mundo</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Ferramentas embutidas (shell, files, web search, web fetch) são as "mãos" que permitem ao agente agir no mundo</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">ExtensêÂµes empacotam MCP servers, prompts, comandos, hooks e sub-agents em um modelo de distribuiêÂ§êÂ£o unificado</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Extensões empacotam MCP servers, prompts, comandos, hooks e sub-agents em um modelo de distribuição unificado</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
-                        <span class="text-neutral-200">Sandbox e polêÂ­ticas configurêÂ¡veis controlam o que o agente pode executar ê¢â¬â seguranêÂ§a êÂ© prioridade</span>
+                        <span class="text-amber-400 font-bold">✓</span>
+                        <span class="text-neutral-200">Sandbox e políticas configuráveis controlam o que o agente pode executar — segurança é prioridade</span>
                     </div>
                     <div class="flex items-start space-x-3">
-                        <span class="text-amber-400 font-bold">ê¢Åâ</span>
+                        <span class="text-amber-400 font-bold">✓</span>
                         <span class="text-neutral-200">Melhor escolha para times que operam no ecossistema Google (Cloud, Workspace)</span>
                     </div>
                 </div>
 
                 <div class="bg-dark-800/50 rounded-xl p-4 mb-6 border border-dark-600">
-                    <p class="text-neutral-300"><span class="text-amber-400 font-semibold">PrêÂ³ximo mêÂ³dulo:</span> Vamos explorar o Claude Code ê¢â¬â a abordagem da Anthropic para desenvolvimento agêÂªntico no terminal, com foco em ediêÂ§êÂ£o de cêÂ³digo, contexto longo e MCP.</p>
+                    <p class="text-neutral-300"><span class="text-amber-400 font-semibold">Próximo módulo:</span> Vamos explorar o Claude Code — a abordagem da Anthropic para desenvolvimento agêntico no terminal, com foco em edição de código, contexto longo e MCP.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 hover:bg-dark-600 border border-dark-600 rounded-xl text-neutral-300 font-semibold transition-colors">
-                        ê¢â Â Voltar para Trilha
+                        ← Voltar para Trilha
                     </a>
                     <a href="modulo-4-2.html" class="flex-1 text-center px-6 py-3 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/30 rounded-xl text-amber-400 font-semibold transition-colors">
-                        PrêÂ³ximo MêÂ³dulo ê¢â â
+                        Próximo Módulo →
                     </a>
                 </div>
             </div>
